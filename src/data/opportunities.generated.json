@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "summary": {
     "kicker": "Generated Opportunities",
     "title": "Candidate pool and automation audit.",
@@ -20,7 +20,7 @@
     },
     {
       "source": "CFPList: Pedagogy",
-      "count": 15
+      "count": 14
     },
     {
       "source": "CFPList: Philosophy",
@@ -31,16 +31,12 @@
       "count": 11
     },
     {
-      "source": "CFPList",
-      "count": 11
-    },
-    {
       "source": "UPenn CFP: Fan Studies and Fandom",
       "count": 10
     },
     {
       "source": "UPenn CFP: Graduate Conferences",
-      "count": 9
+      "count": 10
     },
     {
       "source": "UPenn CFP: Cultural Studies",
@@ -51,12 +47,20 @@
       "count": 8
     },
     {
+      "source": "CFPList",
+      "count": 8
+    },
+    {
       "source": "CFPList: Graduate Conferences",
       "count": 7
     },
     {
       "source": "UPenn CFP: Theory",
       "count": 7
+    },
+    {
+      "source": "CFPList: Rhetoric & Composition",
+      "count": 6
     },
     {
       "source": "UPenn CFP: Professional Topics",
@@ -79,10 +83,6 @@
       "count": 5
     },
     {
-      "source": "CFPList: Rhetoric & Composition",
-      "count": 5
-    },
-    {
       "source": "UPenn CFP: Film and Television",
       "count": 5
     },
@@ -91,7 +91,7 @@
       "count": 4
     },
     {
-      "source": "UPenn CFP: African American",
+      "source": "UPenn CFP: Theatre and Performance Studies",
       "count": 4
     },
     {
@@ -119,7 +119,7 @@
       "count": 3
     },
     {
-      "source": "UPenn CFP: Theatre and Performance Studies",
+      "source": "UPenn CFP: African American",
       "count": 3
     },
     {
@@ -147,7 +147,7 @@
       "sourceUrl": "https://www.cfplist.com/CFP/49611",
       "type": "Conference CFP",
       "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-02",
+      "deadline": "2026-12-03",
       "eventDate": "2026-12-10",
       "location": "Ho Chi Minh City, Vietnam · RMIT Vietnam",
       "status": "open",
@@ -171,7 +171,7 @@
       "sourceUrl": "https://www.cfplist.com/CFP/50383",
       "type": "Conference CFP",
       "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-02",
+      "deadline": "2026-12-03",
       "eventDate": "2027-04-01",
       "location": "St. Louis, MO · College English Association (CEA)",
       "status": "open",
@@ -194,7 +194,7 @@
       "sourceUrl": "https://www.cfplist.com/CFP/50202",
       "type": "Conference CFP",
       "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-02",
+      "deadline": "2026-12-03",
       "eventDate": "2027-04-01",
       "location": "St. Louis, Missouri · College English Association",
       "status": "open",
@@ -217,7 +217,7 @@
       "sourceUrl": "https://www.cfplist.com/CFP/50201",
       "type": "Conference CFP",
       "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-02",
+      "deadline": "2026-12-03",
       "eventDate": "2027-04-01",
       "location": "St. Louis, MO · College English Association (CEA)",
       "status": "open",
@@ -240,7 +240,7 @@
       "sourceUrl": "https://www.cfplist.com/CFP/47101",
       "type": "Edited Collection",
       "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-02",
+      "deadline": "2026-12-03",
       "eventDate": "2027-03-31",
       "location": "· University of Madeira",
       "status": "open",
@@ -266,7 +266,7 @@
       "sourceUrl": "https://www.cfplist.com/CFP/49815",
       "type": "Conference CFP",
       "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-02",
+      "deadline": "2026-12-03",
       "eventDate": "2027-04-01",
       "location": "St. Louis, MO · College English Association/CEA",
       "status": "open",
@@ -289,7 +289,7 @@
       "sourceUrl": "https://www.cfplist.com/CFP/49243",
       "type": "Journal CFP",
       "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-02",
+      "deadline": "2026-12-03",
       "eventDate": "2027-06-01",
       "location": "CFPList",
       "status": "open",
@@ -610,10 +610,10 @@
       "publishMode": "auto",
       "score": 46,
       "fields": [
+        "Rhetoric",
         "Communication",
         "Digital Humanities / Design",
-        "Art / Media Practice",
-        "Rhetoric"
+        "Art / Media Practice"
       ],
       "excerpt": "Discourses is an annual two-day academic conference organized by the Department of Communication Studies at Mount Carmel (Deemed to be University). The Political Influencer: This conference is our attempt to examine this new subject outside their preferred habitat o",
       "fullDescription": "Discourses is an annual two-day academic conference organized by the Department of Communication Studies at Mount Carmel (Deemed to be University). The Political Influencer: This conference is our attempt to examine this new subject outside their preferred habitat o",
@@ -642,6 +642,30 @@
       "fullDescription": "Call For Abstracts: A Three-day International Conference on \"Intermediality and Cultural Translations: Texts, Media, and Practices",
       "relevance": "Automatically surfaced as a likely RCID fit across Publication.",
       "publish": true
+    },
+    {
+      "title": "MELUS 2027: Call for Papers Roundtable: Toni Morrison and Speculative Memory: Reclamation, Archive, and Black Futures",
+      "source": "CFPList",
+      "sourceName": "CFPList: Pedagogy",
+      "sourceUrl": "https://www.cfplist.com/CFP/51013",
+      "type": "Edited Collection",
+      "deadlineType": "ABSTRACT",
+      "deadline": "2026-12-10",
+      "eventDate": "2027-04-08",
+      "location": "· MELUS",
+      "status": "open",
+      "priority": "medium",
+      "confidence": "medium",
+      "publishMode": "auto",
+      "score": 24,
+      "fields": [
+        "Publication",
+        "Pedagogy"
+      ],
+      "excerpt": "This roundtable invites papers examining Toni Morrison's use of speculative and experimental forms to recover suppressed histories, challenge dominant narratives, and imagine collective futures. The session grows out of the proposed edited collection Recovering the Past",
+      "fullDescription": "This roundtable invites papers examining Toni Morrison's use of speculative and experimental forms to recover suppressed histories, challenge dominant narratives, and imagine collective futures. The session grows out of the proposed edited collection Recovering the Past",
+      "relevance": "Automatically surfaced as a possible RCID fit across Pedagogy, Publication.",
+      "publish": false
     },
     {
       "title": "The Enduring Relevance of _The Sun Also Rises_",
@@ -2547,6 +2571,32 @@
       "publish": true
     },
     {
+      "title": "CONTEMPORARY PERSPECTIVES ON ENGLISH LANGUAGE, LITERATURE, EDUCATION, AND SOCIAL SCIENCES",
+      "source": "CFPList",
+      "sourceName": "CFPList: Rhetoric & Composition",
+      "sourceUrl": "https://www.cfplist.com/CFP/51014",
+      "type": "Edited Collection",
+      "deadlineType": "ABSTRACT",
+      "deadline": "2027-01-04",
+      "eventDate": "2027-01-05",
+      "location": "https://sites.google.com/view/call-for-book-chapters/home/english-language-literature-education-and- · KY PUBLICATIONS",
+      "status": "open",
+      "priority": "medium",
+      "confidence": "medium",
+      "publishMode": "auto",
+      "score": 30,
+      "fields": [
+        "Rhetoric",
+        "Publication",
+        "Art / Media Practice",
+        "Pedagogy"
+      ],
+      "excerpt": "CALL FOR BOOK CHAPTERS Edited book title: \"CONTEMPORARY PERSPECTIVES ON ENGLISH LANGUAGE, LITERATURE, EDUCATION, AND SOCIAL SCIENCES\" Edited by Dr. K. Rajesh, Associate Professor & Head, Department of English, Central University of Jammu,",
+      "fullDescription": "CALL FOR BOOK CHAPTERS Edited book title: \"CONTEMPORARY PERSPECTIVES ON ENGLISH LANGUAGE, LITERATURE, EDUCATION, AND SOCIAL SCIENCES\" Edited by Dr. K. Rajesh, Associate Professor & Head, Department of English, Central University of Jammu,",
+      "relevance": "Automatically surfaced as a possible RCID fit across Rhetoric, Publication, Art / Media Practice.",
+      "publish": true
+    },
+    {
       "title": "CFP: Multilingualism in Language, Society, and Culture",
       "source": "CFPList",
       "sourceName": "CFPList: Professional Communication Search",
@@ -2596,7 +2646,7 @@
     {
       "title": "The Stories We Carry: African American Life Writing and Collective Memory",
       "source": "UPenn CFP",
-      "sourceName": "UPenn CFP: African American",
+      "sourceName": "UPenn CFP: Graduate Conferences",
       "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/110501",
       "type": "CFP",
       "deadlineType": "Submission",
@@ -3476,29 +3526,6 @@
       "publish": true
     },
     {
-      "title": "Negotiating Space(s) in Language, Literature and Media",
-      "source": "CFPList",
-      "sourceName": "CFPList",
-      "sourceUrl": "https://www.cfplist.com/CFP/50946",
-      "type": "Conference CFP",
-      "deadlineType": "ABSTRACT",
-      "deadline": "2027-01-15",
-      "eventDate": "2027-11-15",
-      "location": "Innsbruck, Austria",
-      "status": "open",
-      "priority": "medium",
-      "confidence": "medium",
-      "publishMode": "candidate",
-      "score": 30,
-      "fields": [
-        "Interdisciplinary"
-      ],
-      "excerpt": "CALL FOR PAPERS Negotiating Space(s) in Language, Literature and Media. Zusammenhänge zwischen Kommunikation und Raum International Conference University of Innsbruck, 15-17 November 2027 Communication and space are connected in many differen",
-      "fullDescription": "CALL FOR PAPERS Negotiating Space(s) in Language, Literature and Media. Zusammenhänge zwischen Kommunikation und Raum International Conference University of Innsbruck, 15-17 November 2027 Communication and space are connected in many differen",
-      "relevance": "Automatically surfaced as a possible RCID fit across Interdisciplinary.",
-      "publish": false
-    },
-    {
       "title": "Symposium on Micronational Arts & Humanities",
       "source": "CFPList",
       "sourceName": "CFPList: Philosophy",
@@ -4325,6 +4352,29 @@
       "publish": false
     },
     {
+      "title": "Media in Full Bloom: A Central Valley Interdisciplinary Conference for Graduate and Undergraduate Students on Film, Television, and Media Studies",
+      "source": "UPenn CFP",
+      "sourceName": "UPenn CFP: Theatre and Performance Studies",
+      "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/110375",
+      "type": "Conference CFP",
+      "deadlineType": "Submission",
+      "deadline": "2027-02-11",
+      "eventDate": "",
+      "location": "Warrior Bookworms & Wordsmiths, the English Club at Stanislaus State University",
+      "status": "open",
+      "priority": "high",
+      "confidence": "high",
+      "publishMode": "auto",
+      "score": 62,
+      "fields": [
+        "Film / Media"
+      ],
+      "excerpt": "Media in Full Bloom A Central Valley Interdisciplinary Conference for Graduate and Undergraduate Students on Film, Television, and Media Studies Sponsored by the Warrior Bookworms & Wordsmiths, the English Club at Stan State Contact Email: Warriorwordsmiths@gmail.com Conference Date: April 23rd, 2027 Location: Stanislaus State University, Turlock, CA Dead...",
+      "fullDescription": "Media in Full Bloom A Central Valley Interdisciplinary Conference for Graduate and Undergraduate Students on Film, Television, and Media Studies Sponsored by the Warrior Bookworms & Wordsmiths, the English Club at Stan State Contact Email: Warriorwordsmiths@gmail.com Conference Date: April 23rd, 2027 Location: Stanislaus State University, Turlock, CA Deadline for Submissions: February 11th, 2027",
+      "relevance": "Automatically surfaced as a strong RCID fit across Film / Media.",
+      "publish": true
+    },
+    {
       "title": "Postcolonial Futures, Artificial Intelligence, and the Decolonization of Knowledge",
       "source": "UPenn CFP",
       "sourceName": "UPenn CFP: Humanities Computing and the Internet",
@@ -4659,78 +4709,6 @@
       "excerpt": "On the occasion of the 135th birth anniversary of Pearl S. Buck, the winner of the Nobel Prize in Literature (1938), this international symposium seeks to revisit her life and writings from the perspective of exchanges and mutual learning among civilizations. Hailed as “the most influential Westerner to write about China since the 13th century’s Marco Pol...",
       "fullDescription": "On the occasion of the 135th birth anniversary of Pearl S. Buck, the winner of the Nobel Prize in Literature (1938), this international symposium seeks to revisit her life and writings from the perspective of exchanges and mutual learning among civilizations. Hailed as “the most influential Westerner to write about China since the 13th century’s Marco Polo”, Pearl S. Buck not only introduced Chinese literature and culture to global readers through her literary writings, but also participated actively in transnational cultural dialogue, humanitarian engagement, and the shaping of international understandings of China.",
       "relevance": "Automatically surfaced as a strong RCID fit across Pedagogy, Art / Media Practice.",
-      "publish": true
-    },
-    {
-      "title": "Synthetic Narrative: AI/XR + The Future of Storytelling",
-      "source": "CFPList",
-      "sourceName": "CFPList",
-      "sourceUrl": "https://www.cfplist.com/CFP/50930",
-      "type": "Conference CFP",
-      "deadlineType": "ABSTRACT",
-      "deadline": "2027-03-01",
-      "eventDate": "2027-04-17",
-      "location": "New York · Stevens Institute of Technology",
-      "status": "open",
-      "priority": "medium",
-      "confidence": "medium",
-      "publishMode": "candidate",
-      "score": 38,
-      "fields": [
-        "Film / Media",
-        "AI",
-        "Art / Media Practice"
-      ],
-      "excerpt": "Text for posting and image: We're excited to announce that Synthetic Narratives: AI / XR + The Future of Storytelling will return for its second conference on Saturday, April 17, 2027! Building on our first conference, we're bringing together artists, filmmaker",
-      "fullDescription": "Text for posting and image: We're excited to announce that Synthetic Narratives: AI / XR + The Future of Storytelling will return for its second conference on Saturday, April 17, 2027! Building on our first conference, we're bringing together artists, filmmaker",
-      "relevance": "Automatically surfaced as a likely RCID fit across Film / Media, AI, Art / Media Practice.",
-      "publish": false
-    },
-    {
-      "title": "CFP: AO3 Shutdown (Deadline March 1, 2027)",
-      "source": "CFPList",
-      "sourceName": "CFPList",
-      "sourceUrl": "https://www.cfplist.com/CFP/50932",
-      "type": "CFP",
-      "deadlineType": "ABSTRACT",
-      "deadline": "2027-03-01",
-      "eventDate": "2028-03-01",
-      "location": "N/A · Transformative Works and Cultures",
-      "status": "open",
-      "priority": "medium",
-      "confidence": "medium",
-      "publishMode": "candidate",
-      "score": 20,
-      "fields": [
-        "Interdisciplinary"
-      ],
-      "excerpt": "At the end of October 2026, Archive of Our Own (AO3) shut down for emergency maintenance—a process that the Organization of Transformative Works notified users could last up to 2 to 4 weeks. In response to AO3's shutdown, fans gathered across alternate sites and pl",
-      "fullDescription": "At the end of October 2026, Archive of Our Own (AO3) shut down for emergency maintenance—a process that the Organization of Transformative Works notified users could last up to 2 to 4 weeks. In response to AO3's shutdown, fans gathered across alternate sites and pl",
-      "relevance": "Automatically surfaced as a possible RCID fit across Interdisciplinary.",
-      "publish": false
-    },
-    {
-      "title": "Learning Experience Design Conference",
-      "source": "CFPList",
-      "sourceName": "CFPList: Pedagogy",
-      "sourceUrl": "https://www.cfplist.com/CFP/49226",
-      "type": "Conference CFP",
-      "deadlineType": "ABSTRACT",
-      "deadline": "2027-03-05",
-      "eventDate": "2027-04-16",
-      "location": "online · \"L&D initiatives\" Nataliia Gach Education Centre",
-      "status": "open",
-      "priority": "medium",
-      "confidence": "medium",
-      "publishMode": "auto",
-      "score": 42,
-      "fields": [
-        "Digital Humanities / Design",
-        "Pedagogy"
-      ],
-      "excerpt": "Our conference is a global online gathering of educators, instructional designers, learning innovators, researchers, and industry leaders dedicated to shaping the future of learning. LXD has emerged as a powerful bridge between learning design and educational technology, combi",
-      "fullDescription": "Our conference is a global online gathering of educators, instructional designers, learning innovators, researchers, and industry leaders dedicated to shaping the future of learning. LXD has emerged as a powerful bridge between learning design and educational technology, combi",
-      "relevance": "Automatically surfaced as a likely RCID fit across Digital Humanities / Design, Pedagogy.",
       "publish": true
     },
     {
@@ -5425,29 +5403,6 @@
       "fullDescription": "'Generational Alpha' are defined as those born between approximately 2010 and 2024 (McCrindle, 2008). In 2027, they will be aged between 2 and 17 years old. This generation of children and young people face a markedly different information landscape than previous g",
       "relevance": "Automatically surfaced as a likely RCID fit across Film / Media.",
       "publish": true
-    },
-    {
-      "title": "XXXIV Congreso Internacional sobre Aprendizaje",
-      "source": "CFPList",
-      "sourceName": "CFPList: Pedagogy",
-      "sourceUrl": "https://www.cfplist.com/CFP/49641",
-      "type": "CFP",
-      "deadlineType": "ABSTRACT",
-      "deadline": "2027-06-07",
-      "eventDate": "2027-07-07",
-      "location": "Universidad Aristóteles de Tesalónica, Grecia · Common Ground Research Networks",
-      "status": "open",
-      "priority": "medium",
-      "confidence": "medium",
-      "publishMode": "auto",
-      "score": 16,
-      "fields": [
-        "Pedagogy"
-      ],
-      "excerpt": "XXXIV Congreso Internacional sobre Aprendizaje, Universidad Arist&oacute;teles de Tesal&oacute;nica, Grecia, 7-9 de julio de 2027. Fundada en 1989, la Red de Investigaci&oacute;n de Aprendizaje se re&uacute;ne en torno a un interés com&uacute;n por el aprendizaj",
-      "fullDescription": "XXXIV Congreso Internacional sobre Aprendizaje, Universidad Arist&oacute;teles de Tesal&oacute;nica, Grecia, 7-9 de julio de 2027. Fundada en 1989, la Red de Investigaci&oacute;n de Aprendizaje se re&uacute;ne en torno a un interés com&uacute;n por el aprendizaj",
-      "relevance": "Automatically surfaced as a possible RCID fit across Pedagogy.",
-      "publish": false
     },
     {
       "title": "Second Ibero-American Congress on Authorship in the Age of Artificial Intelligence",
