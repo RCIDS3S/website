@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "summary": {
     "kicker": "Generated Opportunities",
     "title": "Candidate pool and automation audit.",
@@ -12,7 +12,7 @@
     },
     {
       "source": "CFPList: Film, TV & Media",
-      "count": 21
+      "count": 22
     },
     {
       "source": "UPenn CFP: Journals and Collections",
@@ -27,6 +27,10 @@
       "count": 13
     },
     {
+      "source": "UPenn CFP: Graduate Conferences",
+      "count": 11
+    },
+    {
       "source": "UPenn CFP: Rhetoric and Composition",
       "count": 11
     },
@@ -35,24 +39,16 @@
       "count": 10
     },
     {
-      "source": "UPenn CFP: Graduate Conferences",
-      "count": 10
+      "source": "UPenn CFP: Modernist Studies",
+      "count": 9
+    },
+    {
+      "source": "CFPList: Graduate Conferences",
+      "count": 8
     },
     {
       "source": "UPenn CFP: Cultural Studies",
       "count": 8
-    },
-    {
-      "source": "UPenn CFP: Modernist Studies",
-      "count": 8
-    },
-    {
-      "source": "CFPList",
-      "count": 8
-    },
-    {
-      "source": "CFPList: Graduate Conferences",
-      "count": 7
     },
     {
       "source": "UPenn CFP: Theory",
@@ -75,6 +71,10 @@
       "count": 6
     },
     {
+      "source": "CFPList",
+      "count": 6
+    },
+    {
       "source": "CFPList: Technical Communication Search",
       "count": 5
     },
@@ -88,10 +88,6 @@
     },
     {
       "source": "CFPList: Communication Studies Search",
-      "count": 4
-    },
-    {
-      "source": "UPenn CFP: Theatre and Performance Studies",
       "count": 4
     },
     {
@@ -116,6 +112,10 @@
     },
     {
       "source": "UPenn CFP: Interdisciplinary",
+      "count": 3
+    },
+    {
+      "source": "UPenn CFP: Theatre and Performance Studies",
       "count": 3
     },
     {
@@ -147,7 +147,7 @@
       "sourceUrl": "https://www.cfplist.com/CFP/49611",
       "type": "Conference CFP",
       "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-03",
+      "deadline": "2026-12-04",
       "eventDate": "2026-12-10",
       "location": "Ho Chi Minh City, Vietnam · RMIT Vietnam",
       "status": "open",
@@ -163,148 +163,6 @@
       "fullDescription": "About the Symposium The Weight of Mountains (TWOM) Symposium 2026 is an international academic symposium in film and media studies, with a primary focus on Vietnamese and Southeast Asian screen cultures and on how cinema documents, reimagines, and gives f",
       "relevance": "Automatically surfaced as a likely RCID fit across Technical Communication, Film / Media.",
       "publish": true
-    },
-    {
-      "title": "British Literature, pre-1660 (Due 11/1 for CEA 2027: Apr. 1-3)",
-      "source": "CFPList",
-      "sourceName": "CFPList: Technical Communication Search",
-      "sourceUrl": "https://www.cfplist.com/CFP/50383",
-      "type": "Conference CFP",
-      "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-03",
-      "eventDate": "2027-04-01",
-      "location": "St. Louis, MO · College English Association (CEA)",
-      "status": "open",
-      "priority": "medium",
-      "confidence": "medium",
-      "publishMode": "auto",
-      "score": 30,
-      "fields": [
-        "Technical Communication"
-      ],
-      "excerpt": "Call for Papers: British Literature, pre-1600 at CEA 2027 Apr. 1-3, 2027 | St. Louis, Missouri The Westin St. Louis Hotel https://cea-web.org/the-conference-hotel The College English Association, a gathering of sc",
-      "fullDescription": "Call for Papers: British Literature, pre-1600 at CEA 2027 Apr. 1-3, 2027 | St. Louis, Missouri The Westin St. Louis Hotel https://cea-web.org/the-conference-hotel The College English Association, a gathering of sc",
-      "relevance": "Automatically surfaced as a possible RCID fit across Technical Communication.",
-      "publish": true
-    },
-    {
-      "title": "Call for Papers: Children’s and Young Adult Literature at CEA 2027",
-      "source": "CFPList",
-      "sourceName": "CFPList: Technical Communication Search",
-      "sourceUrl": "https://www.cfplist.com/CFP/50202",
-      "type": "Conference CFP",
-      "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-03",
-      "eventDate": "2027-04-01",
-      "location": "St. Louis, Missouri · College English Association",
-      "status": "open",
-      "priority": "medium",
-      "confidence": "medium",
-      "publishMode": "auto",
-      "score": 30,
-      "fields": [
-        "Technical Communication"
-      ],
-      "excerpt": "Call for Papers: [Children's and Young Adult Literature] at CEA 2027 Apr. 1-3, 2027 | St. Louis, Missouri The Westin St. Louis Hotel https://cea-web.org/the-conference-hotel The College English Association, a gathering of scholar-teach",
-      "fullDescription": "Call for Papers: [Children's and Young Adult Literature] at CEA 2027 Apr. 1-3, 2027 | St. Louis, Missouri The Westin St. Louis Hotel https://cea-web.org/the-conference-hotel The College English Association, a gathering of scholar-teach",
-      "relevance": "Automatically surfaced as a possible RCID fit across Technical Communication.",
-      "publish": true
-    },
-    {
-      "title": "BIPOC & Asian American Literature (CEA 4/1-4/3/27)",
-      "source": "CFPList",
-      "sourceName": "CFPList: Technical Communication Search",
-      "sourceUrl": "https://www.cfplist.com/CFP/50201",
-      "type": "Conference CFP",
-      "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-03",
-      "eventDate": "2027-04-01",
-      "location": "St. Louis, MO · College English Association (CEA)",
-      "status": "open",
-      "priority": "medium",
-      "confidence": "medium",
-      "publishMode": "auto",
-      "score": 30,
-      "fields": [
-        "Technical Communication"
-      ],
-      "excerpt": "Call for Papers: BIPOC & Asian American Literature at CEA 2027 (4/1-4/3/27) Apr. 1-3, 2027 | St. Louis, Missouri The Westin St. Louis Hotel https://cea-web.org/the-conference-hotel The College English Association, a gather",
-      "fullDescription": "Call for Papers: BIPOC & Asian American Literature at CEA 2027 (4/1-4/3/27) Apr. 1-3, 2027 | St. Louis, Missouri The Westin St. Louis Hotel https://cea-web.org/the-conference-hotel The College English Association, a gather",
-      "relevance": "Automatically surfaced as a possible RCID fit across Technical Communication.",
-      "publish": true
-    },
-    {
-      "title": "Call for Chapters: Rhetoric and Communication. Interdisciplinary Studies in the Humanities",
-      "source": "CFPList",
-      "sourceName": "CFPList: Communication Studies Search",
-      "sourceUrl": "https://www.cfplist.com/CFP/47101",
-      "type": "Edited Collection",
-      "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-03",
-      "eventDate": "2027-03-31",
-      "location": "· University of Madeira",
-      "status": "open",
-      "priority": "medium",
-      "confidence": "medium",
-      "publishMode": "auto",
-      "score": 30,
-      "fields": [
-        "Rhetoric",
-        "Communication",
-        "Publication",
-        "Art / Media Practice"
-      ],
-      "excerpt": "Call for Chapters Rhetoric and Communication. Interdisciplinary Studies in the Humanities The intersection of Rhetoric and Communication continues to attract the interest of many scholars, particularly within the",
-      "fullDescription": "Call for Chapters Rhetoric and Communication. Interdisciplinary Studies in the Humanities The intersection of Rhetoric and Communication continues to attract the interest of many scholars, particularly within the",
-      "relevance": "Automatically surfaced as a possible RCID fit across Rhetoric, Communication, Publication, Art / Media Practice.",
-      "publish": true
-    },
-    {
-      "title": "CEA 2027 : COLLEGE ENGLISH ASSOCIATION ANNUAL CONFERENCE",
-      "source": "CFPList",
-      "sourceName": "CFPList: Technical Communication Search",
-      "sourceUrl": "https://www.cfplist.com/CFP/49815",
-      "type": "Conference CFP",
-      "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-03",
-      "eventDate": "2027-04-01",
-      "location": "St. Louis, MO · College English Association/CEA",
-      "status": "open",
-      "priority": "medium",
-      "confidence": "medium",
-      "publishMode": "auto",
-      "score": 26,
-      "fields": [
-        "Technical Communication"
-      ],
-      "excerpt": "56TH ANNUAL COLLEGE ENGLISH ASSOCIATION CONFERENCE CEA 2027/GATEWAYS WESTIN HOTEL/ST. LOUIS, MO. APRIL1-3,2027 CONFERENCE THEME:GATEWAYS PAPERS ON GENERAL TOPICS ALSO WELCOMED For its 2027 annual conference, the College English Association (",
-      "fullDescription": "56TH ANNUAL COLLEGE ENGLISH ASSOCIATION CONFERENCE CEA 2027/GATEWAYS WESTIN HOTEL/ST. LOUIS, MO. APRIL1-3,2027 CONFERENCE THEME:GATEWAYS PAPERS ON GENERAL TOPICS ALSO WELCOMED For its 2027 annual conference, the College English Association (",
-      "relevance": "Automatically surfaced as a possible RCID fit across Technical Communication.",
-      "publish": false
-    },
-    {
-      "title": "Litera: Journal of Language, Literature and Culture Studies-Call for Papers Volume 37, Issues 1 & 2, 2027",
-      "source": "CFPList",
-      "sourceName": "CFPList: Communication Studies Search",
-      "sourceUrl": "https://www.cfplist.com/CFP/49243",
-      "type": "Journal CFP",
-      "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-03",
-      "eventDate": "2027-06-01",
-      "location": "CFPList",
-      "status": "open",
-      "priority": "medium",
-      "confidence": "medium",
-      "publishMode": "auto",
-      "score": 16,
-      "fields": [
-        "Communication",
-        "Publication"
-      ],
-      "excerpt": "Call for Papers — Volume 37, Issue 1 & 2 (2027) Dear Colleagues, Litera: Journal of Language, Literature and Culture Studies,",
-      "fullDescription": "Call for Papers — Volume 37, Issue 1 & 2 (2027) Dear Colleagues, Litera: Journal of Language, Literature and Culture Studies,",
-      "relevance": "Automatically surfaced as a possible RCID fit across Communication, Publication.",
-      "publish": false
     },
     {
       "title": "Call for Chapter Abstracts: K-Pop and Philosophy",
@@ -354,6 +212,148 @@
       "publish": true
     },
     {
+      "title": "British Literature, pre-1660 (Due 11/1 for CEA 2027: Apr. 1-3)",
+      "source": "CFPList",
+      "sourceName": "CFPList: Technical Communication Search",
+      "sourceUrl": "https://www.cfplist.com/CFP/50383",
+      "type": "Conference CFP",
+      "deadlineType": "ABSTRACT",
+      "deadline": "2026-12-04",
+      "eventDate": "2027-04-01",
+      "location": "St. Louis, MO · College English Association (CEA)",
+      "status": "open",
+      "priority": "medium",
+      "confidence": "medium",
+      "publishMode": "auto",
+      "score": 30,
+      "fields": [
+        "Technical Communication"
+      ],
+      "excerpt": "Call for Papers: British Literature, pre-1600 at CEA 2027 Apr. 1-3, 2027 | St. Louis, Missouri The Westin St. Louis Hotel https://cea-web.org/the-conference-hotel The College English Association, a gathering of sc",
+      "fullDescription": "Call for Papers: British Literature, pre-1600 at CEA 2027 Apr. 1-3, 2027 | St. Louis, Missouri The Westin St. Louis Hotel https://cea-web.org/the-conference-hotel The College English Association, a gathering of sc",
+      "relevance": "Automatically surfaced as a possible RCID fit across Technical Communication.",
+      "publish": true
+    },
+    {
+      "title": "Call for Papers: Children’s and Young Adult Literature at CEA 2027",
+      "source": "CFPList",
+      "sourceName": "CFPList: Technical Communication Search",
+      "sourceUrl": "https://www.cfplist.com/CFP/50202",
+      "type": "Conference CFP",
+      "deadlineType": "ABSTRACT",
+      "deadline": "2026-12-04",
+      "eventDate": "2027-04-01",
+      "location": "St. Louis, Missouri · College English Association",
+      "status": "open",
+      "priority": "medium",
+      "confidence": "medium",
+      "publishMode": "auto",
+      "score": 30,
+      "fields": [
+        "Technical Communication"
+      ],
+      "excerpt": "Call for Papers: [Children's and Young Adult Literature] at CEA 2027 Apr. 1-3, 2027 | St. Louis, Missouri The Westin St. Louis Hotel https://cea-web.org/the-conference-hotel The College English Association, a gathering of scholar-teach",
+      "fullDescription": "Call for Papers: [Children's and Young Adult Literature] at CEA 2027 Apr. 1-3, 2027 | St. Louis, Missouri The Westin St. Louis Hotel https://cea-web.org/the-conference-hotel The College English Association, a gathering of scholar-teach",
+      "relevance": "Automatically surfaced as a possible RCID fit across Technical Communication.",
+      "publish": true
+    },
+    {
+      "title": "BIPOC & Asian American Literature (CEA 4/1-4/3/27)",
+      "source": "CFPList",
+      "sourceName": "CFPList: Technical Communication Search",
+      "sourceUrl": "https://www.cfplist.com/CFP/50201",
+      "type": "Conference CFP",
+      "deadlineType": "ABSTRACT",
+      "deadline": "2026-12-04",
+      "eventDate": "2027-04-01",
+      "location": "St. Louis, MO · College English Association (CEA)",
+      "status": "open",
+      "priority": "medium",
+      "confidence": "medium",
+      "publishMode": "auto",
+      "score": 30,
+      "fields": [
+        "Technical Communication"
+      ],
+      "excerpt": "Call for Papers: BIPOC & Asian American Literature at CEA 2027 (4/1-4/3/27) Apr. 1-3, 2027 | St. Louis, Missouri The Westin St. Louis Hotel https://cea-web.org/the-conference-hotel The College English Association, a gather",
+      "fullDescription": "Call for Papers: BIPOC & Asian American Literature at CEA 2027 (4/1-4/3/27) Apr. 1-3, 2027 | St. Louis, Missouri The Westin St. Louis Hotel https://cea-web.org/the-conference-hotel The College English Association, a gather",
+      "relevance": "Automatically surfaced as a possible RCID fit across Technical Communication.",
+      "publish": true
+    },
+    {
+      "title": "Call for Chapters: Rhetoric and Communication. Interdisciplinary Studies in the Humanities",
+      "source": "CFPList",
+      "sourceName": "CFPList: Communication Studies Search",
+      "sourceUrl": "https://www.cfplist.com/CFP/47101",
+      "type": "Edited Collection",
+      "deadlineType": "ABSTRACT",
+      "deadline": "2026-12-04",
+      "eventDate": "2027-03-31",
+      "location": "· University of Madeira",
+      "status": "open",
+      "priority": "medium",
+      "confidence": "medium",
+      "publishMode": "auto",
+      "score": 30,
+      "fields": [
+        "Rhetoric",
+        "Communication",
+        "Publication",
+        "Art / Media Practice"
+      ],
+      "excerpt": "Call for Chapters Rhetoric and Communication. Interdisciplinary Studies in the Humanities The intersection of Rhetoric and Communication continues to attract the interest of many scholars, particularly within the",
+      "fullDescription": "Call for Chapters Rhetoric and Communication. Interdisciplinary Studies in the Humanities The intersection of Rhetoric and Communication continues to attract the interest of many scholars, particularly within the",
+      "relevance": "Automatically surfaced as a possible RCID fit across Rhetoric, Communication, Publication, Art / Media Practice.",
+      "publish": true
+    },
+    {
+      "title": "CEA 2027 : COLLEGE ENGLISH ASSOCIATION ANNUAL CONFERENCE",
+      "source": "CFPList",
+      "sourceName": "CFPList: Technical Communication Search",
+      "sourceUrl": "https://www.cfplist.com/CFP/49815",
+      "type": "Conference CFP",
+      "deadlineType": "ABSTRACT",
+      "deadline": "2026-12-04",
+      "eventDate": "2027-04-01",
+      "location": "St. Louis, MO · College English Association/CEA",
+      "status": "open",
+      "priority": "medium",
+      "confidence": "medium",
+      "publishMode": "auto",
+      "score": 26,
+      "fields": [
+        "Technical Communication"
+      ],
+      "excerpt": "56TH ANNUAL COLLEGE ENGLISH ASSOCIATION CONFERENCE CEA 2027/GATEWAYS WESTIN HOTEL/ST. LOUIS, MO. APRIL1-3,2027 CONFERENCE THEME:GATEWAYS PAPERS ON GENERAL TOPICS ALSO WELCOMED For its 2027 annual conference, the College English Association (",
+      "fullDescription": "56TH ANNUAL COLLEGE ENGLISH ASSOCIATION CONFERENCE CEA 2027/GATEWAYS WESTIN HOTEL/ST. LOUIS, MO. APRIL1-3,2027 CONFERENCE THEME:GATEWAYS PAPERS ON GENERAL TOPICS ALSO WELCOMED For its 2027 annual conference, the College English Association (",
+      "relevance": "Automatically surfaced as a possible RCID fit across Technical Communication.",
+      "publish": false
+    },
+    {
+      "title": "Litera: Journal of Language, Literature and Culture Studies-Call for Papers Volume 37, Issues 1 & 2, 2027",
+      "source": "CFPList",
+      "sourceName": "CFPList: Communication Studies Search",
+      "sourceUrl": "https://www.cfplist.com/CFP/49243",
+      "type": "Journal CFP",
+      "deadlineType": "ABSTRACT",
+      "deadline": "2026-12-04",
+      "eventDate": "2027-06-01",
+      "location": "CFPList",
+      "status": "open",
+      "priority": "medium",
+      "confidence": "medium",
+      "publishMode": "auto",
+      "score": 16,
+      "fields": [
+        "Communication",
+        "Publication"
+      ],
+      "excerpt": "Call for Papers — Volume 37, Issue 1 & 2 (2027) Dear Colleagues, Litera: Journal of Language, Literature and Culture Studies,",
+      "fullDescription": "Call for Papers — Volume 37, Issue 1 & 2 (2027) Dear Colleagues, Litera: Journal of Language, Literature and Culture Studies,",
+      "relevance": "Automatically surfaced as a possible RCID fit across Communication, Publication.",
+      "publish": false
+    },
+    {
       "title": "Indian Cultural Heritage: Perspectives",
       "source": "UPenn CFP",
       "sourceName": "UPenn CFP: Ethnicity and National Identity",
@@ -375,30 +375,6 @@
       "excerpt": "About the Book Indian Cultural Heritage: Perspectives is an edited volume that invites interdisciplinary scholarship on the diverse and dynamic dimensions of India's cultural heritage. The volume welcomes original contributions exploring tangible and intangible heritage, indigenous knowledge systems, languages, literature, folklore, performing arts, archi...",
       "fullDescription": "About the Book Indian Cultural Heritage: Perspectives is an edited volume that invites interdisciplinary scholarship on the diverse and dynamic dimensions of India's cultural heritage. The volume welcomes original contributions exploring tangible and intangible heritage, indigenous knowledge systems, languages, literature, folklore, performing arts, architecture, material culture, cultural memory, museums, heritage conservation, digital heritage, and contemporary issues of identity, sustainability, and cultural preservation. By bringing together diverse academic perspectives, the volume seeks to advance critical understanding of India's rich cultural traditions and their continuing significance in a rapidly changing world.",
       "relevance": "Automatically surfaced as a strong RCID fit across Digital Humanities / Design, Art / Media Practice.",
-      "publish": true
-    },
-    {
-      "title": "Call for Articles: A World for All, in the Making | Vox Legis 10.0",
-      "source": "CFPList",
-      "sourceName": "CFPList: Philosophy",
-      "sourceUrl": "https://www.cfplist.com/CFP/50843",
-      "type": "CFP",
-      "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-06",
-      "eventDate": "2027-12-06",
-      "location": "· Vox Legis 10.0",
-      "status": "open",
-      "priority": "medium",
-      "confidence": "medium",
-      "publishMode": "auto",
-      "score": 30,
-      "fields": [
-        "Theory",
-        "Art / Media Practice"
-      ],
-      "excerpt": "Vox Legis , the annual student-faculty collaborative publication of the Faculty of Law, The Maharaja Sayajirao University of Baroda (India), invites submissions for its tenth edition on the theme \" A World for All, in the Making: Law, Rights, and th",
-      "fullDescription": "Vox Legis , the annual student-faculty collaborative publication of the Faculty of Law, The Maharaja Sayajirao University of Baroda (India), invites submissions for its tenth edition on the theme \" A World for All, in the Making: Law, Rights, and th",
-      "relevance": "Automatically surfaced as a possible RCID fit across Theory, Art / Media Practice.",
       "publish": true
     },
     {
@@ -1077,6 +1053,29 @@
       "publish": true
     },
     {
+      "title": "DFT Journal of Humanities and Social Sciences",
+      "source": "CFPList",
+      "sourceName": "CFPList",
+      "sourceUrl": "https://www.cfplist.com/CFP/51028",
+      "type": "Journal CFP",
+      "deadlineType": "ABSTRACT",
+      "deadline": "2026-12-15",
+      "eventDate": "2027-12-15",
+      "location": "· DFT Academic Press",
+      "status": "open",
+      "priority": "medium",
+      "confidence": "medium",
+      "publishMode": "candidate",
+      "score": 20,
+      "fields": [
+        "Publication"
+      ],
+      "excerpt": "ONGOING CALL FOR PAPERS DFT JOURNAL OF HUMANITIES AND SOCIAL SCIENCES Publisher: DFT Academic Press | Zambia DFT Journal of Humanities and Social Sciences invites original scholarly manuscripts from academics, researchers, postgraduate students and independen",
+      "fullDescription": "ONGOING CALL FOR PAPERS DFT JOURNAL OF HUMANITIES AND SOCIAL SCIENCES Publisher: DFT Academic Press | Zambia DFT Journal of Humanities and Social Sciences invites original scholarly manuscripts from academics, researchers, postgraduate students and independen",
+      "relevance": "Automatically surfaced as a possible RCID fit across Publication.",
+      "publish": false
+    },
+    {
       "title": "Inclusive Diversity in European Education: From Policy Frameworks to Classroom Practices",
       "source": "CFPList",
       "sourceName": "CFPList: Philosophy",
@@ -1347,6 +1346,30 @@
       "publish": true
     },
     {
+      "title": "Call for Papers — AI and Sovereignty",
+      "source": "UPenn CFP",
+      "sourceName": "UPenn CFP: Modernist Studies",
+      "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/109290",
+      "type": "CFP",
+      "deadlineType": "Submission",
+      "deadline": "2026-12-20",
+      "eventDate": "",
+      "location": "Exetasis",
+      "status": "open",
+      "priority": "high",
+      "confidence": "high",
+      "publishMode": "auto",
+      "score": 50,
+      "fields": [
+        "AI",
+        "Art / Media Practice"
+      ],
+      "excerpt": "AI and Sovereignty Artificial intelligence is transforming the conditions through which power is exercised, distributed, and legitimized. The development and deployment of AI systems involve not only technological questions, but also fundamental issues concerning language, communication, authority, identity, autonomy, control, and sovereignty.",
+      "fullDescription": "AI and Sovereignty Artificial intelligence is transforming the conditions through which power is exercised, distributed, and legitimized. The development and deployment of AI systems involve not only technological questions, but also fundamental issues concerning language, communication, authority, identity, autonomy, control, and sovereignty.",
+      "relevance": "Automatically surfaced as a strong RCID fit across AI, Art / Media Practice.",
+      "publish": true
+    },
+    {
       "title": "Anesthesia",
       "source": "UPenn CFP",
       "sourceName": "UPenn CFP: Theory",
@@ -1391,6 +1414,30 @@
       "excerpt": "Indigenous Worlds in Transition: Society, Ecology, and Justice Among Tribal and Marginalised Communities deadline for submission: 20 December, 2026 full name/ name of organization Dr. Sarita Pandey, Jananayak Chandrashekhar University, Ballia; Prof. Prabha Shankar Dwivedi, Banaras Hindu University contact email: indigenousworldscfp@gmail.com Call for Pape...",
       "fullDescription": "Indigenous Worlds in Transition: Society, Ecology, and Justice Among Tribal and Marginalised Communities deadline for submission: 20 December, 2026 full name/ name of organization Dr. Sarita Pandey, Jananayak Chandrashekhar University, Ballia; Prof. Prabha Shankar Dwivedi, Banaras Hindu University contact email: indigenousworldscfp@gmail.com Call for Papers for the Edited Volume: Indigenous Worlds in Transition: Society, Ecology, and Justice Among Tribal and Marginalised Communities",
       "relevance": "Automatically surfaced as a possible RCID fit across Interdisciplinary.",
+      "publish": true
+    },
+    {
+      "title": "Call for Articles: A World for All, in the Making | Vox Legis 10.0",
+      "source": "CFPList",
+      "sourceName": "CFPList: Philosophy",
+      "sourceUrl": "https://www.cfplist.com/CFP/50843",
+      "type": "CFP",
+      "deadlineType": "ABSTRACT",
+      "deadline": "2026-12-20",
+      "eventDate": "2027-12-20",
+      "location": "· Vox Legis 10.0",
+      "status": "open",
+      "priority": "medium",
+      "confidence": "medium",
+      "publishMode": "auto",
+      "score": 30,
+      "fields": [
+        "Theory",
+        "Art / Media Practice"
+      ],
+      "excerpt": "Vox Legis , the annual student-faculty collaborative publication of the Faculty of Law, The Maharaja Sayajirao University of Baroda (India), invites submissions for its tenth edition on the theme \" A World for All, in the Making: Law, Rights, and th",
+      "fullDescription": "Vox Legis , the annual student-faculty collaborative publication of the Faculty of Law, The Maharaja Sayajirao University of Baroda (India), invites submissions for its tenth edition on the theme \" A World for All, in the Making: Law, Rights, and th",
+      "relevance": "Automatically surfaced as a possible RCID fit across Theory, Art / Media Practice.",
       "publish": true
     },
     {
@@ -1997,31 +2044,6 @@
       "publish": true
     },
     {
-      "title": "Acta Ludologica (Vol. 10, No. 1, 2027)",
-      "source": "CFPList",
-      "sourceName": "CFPList: Pedagogy",
-      "sourceUrl": "https://www.cfplist.com/CFP/50061",
-      "type": "Journal CFP",
-      "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-31",
-      "eventDate": "2027-12-31",
-      "location": "N/A · Acta Ludologica",
-      "status": "open",
-      "priority": "medium",
-      "confidence": "medium",
-      "publishMode": "auto",
-      "score": 38,
-      "fields": [
-        "Digital Humanities / Design",
-        "Pedagogy",
-        "Publication"
-      ],
-      "excerpt": "Acta Ludologica (ISSN 2585-8599, e-ISSN 2585-9218) is a double-blind peer-reviewed scientific journal published twice a year in both online and print versions. It focuses on the comprehensive discourse of games and digital games, including theoretical and",
-      "fullDescription": "Acta Ludologica (ISSN 2585-8599, e-ISSN 2585-9218) is a double-blind peer-reviewed scientific journal published twice a year in both online and print versions. It focuses on the comprehensive discourse of games and digital games, including theoretical and",
-      "relevance": "Automatically surfaced as a likely RCID fit across Digital Humanities / Design, Pedagogy, Publication.",
-      "publish": true
-    },
-    {
       "title": "Media of Control Special Issue: Imagining Control",
       "source": "CFPList",
       "sourceName": "CFPList: Film, TV & Media",
@@ -2037,13 +2059,38 @@
       "publishMode": "auto",
       "score": 34,
       "fields": [
-        "Publication",
         "Film / Media",
+        "Publication",
         "Theory"
       ],
       "excerpt": "While the online journal Medien der Kontrolle | Media of Control is intended as a constant seismograph for observing and reflecting on the interplay between control or loss of control and media use in current as well as historical and culturally diverse contexts, we a",
       "fullDescription": "While the online journal Medien der Kontrolle | Media of Control is intended as a constant seismograph for observing and reflecting on the interplay between control or loss of control and media use in current as well as historical and culturally diverse contexts, we a",
       "relevance": "Automatically surfaced as a likely RCID fit across Film / Media, Publication.",
+      "publish": true
+    },
+    {
+      "title": "Call for Papers | Performing Culture Journal, Issue 3",
+      "source": "CFPList",
+      "sourceName": "CFPList: Pedagogy",
+      "sourceUrl": "https://www.cfplist.com/CFP/51021",
+      "type": "Journal CFP",
+      "deadlineType": "ABSTRACT",
+      "deadline": "2026-12-31",
+      "eventDate": "2027-01-15",
+      "location": "N/A · Performing Culture Journal",
+      "status": "open",
+      "priority": "medium",
+      "confidence": "medium",
+      "publishMode": "auto",
+      "score": 34,
+      "fields": [
+        "Pedagogy",
+        "Publication",
+        "Art / Media Practice"
+      ],
+      "excerpt": "We're inviting researchers and practitioners to submit original work on theatre, performance, arts management, and the creative industries. We're especially interested in articles that connect research to what happens onstage, behind the scenes, or in arts educatio",
+      "fullDescription": "We're inviting researchers and practitioners to submit original work on theatre, performance, arts management, and the creative industries. We're especially interested in articles that connect research to what happens onstage, behind the scenes, or in arts educatio",
+      "relevance": "Automatically surfaced as a likely RCID fit across Pedagogy, Publication, Art / Media Practice.",
       "publish": true
     },
     {
@@ -2741,6 +2788,30 @@
       "publish": true
     },
     {
+      "title": "DOLLS—Girlbots, Dolls and Other Artificial Women: Contemporary Feminism in the Age of Technofascism",
+      "source": "CFPList",
+      "sourceName": "CFPList: Graduate Conferences",
+      "sourceUrl": "https://www.cfplist.com/CFP/51018",
+      "type": "Conference CFP",
+      "deadlineType": "ABSTRACT",
+      "deadline": "2027-01-08",
+      "eventDate": "2027-03-04",
+      "location": "Toronto, Ontario, Canada · Cinema Studies Graduate Student Union, Cinema Studies Institute, University of Toronto",
+      "status": "open",
+      "priority": "medium",
+      "confidence": "medium",
+      "publishMode": "auto",
+      "score": 38,
+      "fields": [
+        "Film / Media",
+        "Art / Media Practice"
+      ],
+      "excerpt": "The University of Toronto Cinema Studies Graduate Conference invites graduate students to submit proposals for 'DOLLS-Girlbots, Dolls and Other Artificial Women: Contemporary Feminism in the Age of Technofascism' (March 4—6, 2027). Deadline: January 8, 2027",
+      "fullDescription": "The University of Toronto Cinema Studies Graduate Conference invites graduate students to submit proposals for 'DOLLS-Girlbots, Dolls and Other Artificial Women: Contemporary Feminism in the Age of Technofascism' (March 4—6, 2027). Deadline: January 8, 2027",
+      "relevance": "Automatically surfaced as a likely RCID fit across Film / Media, Art / Media Practice.",
+      "publish": true
+    },
+    {
       "title": "Literary Work(s): Labour Entanglements in Literature",
       "source": "UPenn CFP",
       "sourceName": "UPenn CFP: Graduate Conferences",
@@ -2785,29 +2856,6 @@
       "fullDescription": "EGSO at Cornell Conference 2027 : Trans Deadline for Submissions : January 8, 2027 Conference Date : March 5, 2027 Call for Academic and Creative Proposals :",
       "relevance": "Automatically surfaced as a possible RCID fit across Interdisciplinary.",
       "publish": true
-    },
-    {
-      "title": "Reclaiming Rage: Aesthetics and Affordances of Anger in Anglophone Literature",
-      "source": "CFPList",
-      "sourceName": "CFPList",
-      "sourceUrl": "https://www.cfplist.com/CFP/50960",
-      "type": "CFP",
-      "deadlineType": "ABSTRACT",
-      "deadline": "2027-01-08",
-      "eventDate": "2027-07-09",
-      "location": "Augsburg, Germany · University of Augsburg",
-      "status": "open",
-      "priority": "medium",
-      "confidence": "medium",
-      "publishMode": "candidate",
-      "score": 20,
-      "fields": [
-        "Interdisciplinary"
-      ],
-      "excerpt": "Call for Papers Reclaiming Rage Aesthetics and Affordances of Anger in Anglophone Literature 9 July — 10 July 2027, University of Augsburg Organisers: Eva Ries and Irene Valenti Keynote Speakers: Nicole King (University of Oxford), Orianne S",
-      "fullDescription": "Call for Papers Reclaiming Rage Aesthetics and Affordances of Anger in Anglophone Literature 9 July — 10 July 2027, University of Augsburg Organisers: Eva Ries and Irene Valenti Keynote Speakers: Nicole King (University of Oxford), Orianne S",
-      "relevance": "Automatically surfaced as a possible RCID fit across Interdisciplinary.",
-      "publish": false
     },
     {
       "title": "Masculine Femininity and Gender Politics in Global Media Platforms",
@@ -3219,6 +3267,30 @@
       "publish": true
     },
     {
+      "title": "The Films and Plays of Martin McDonagh",
+      "source": "UPenn CFP",
+      "sourceName": "UPenn CFP: Graduate Conferences",
+      "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/110487",
+      "type": "Conference CFP",
+      "deadlineType": "Submission",
+      "deadline": "2027-01-15",
+      "eventDate": "2027-07-07",
+      "location": "Comparative Drama Conference (LAMDA host)",
+      "status": "open",
+      "priority": "medium",
+      "confidence": "high",
+      "publishMode": "auto",
+      "score": 46,
+      "fields": [
+        "Film / Media",
+        "Art / Media Practice"
+      ],
+      "excerpt": "Comparative Drama Conference July 7-9, 2027 LAMDA (London Academy of Music and Dramatic Arts) London, UK With the release of Wild Horse Nine , Martin McDonagh has once again become the focus of international media coverage with profiles and interviews (with McDonagh and his two co-stars John Malkovich and Sam Rockwell). As usual, his film has generated th...",
+      "fullDescription": "Comparative Drama Conference July 7-9, 2027 LAMDA (London Academy of Music and Dramatic Arts) London, UK With the release of Wild Horse Nine , Martin McDonagh has once again become the focus of international media coverage with profiles and interviews (with McDonagh and his two co-stars John Malkovich and Sam Rockwell). As usual, his film has generated the usual award buzz that has surrounded his other films. With this re-emergence by McDonagh it is a perfect opportunity to hold a session at the Comparative Drama Conference that considers the oeuvre and influence of McDonagh. Possible topics (but not limited to): Overlaps between his films and his plays",
+      "relevance": "Automatically surfaced as a likely RCID fit across Film / Media, Art / Media Practice.",
+      "publish": true
+    },
+    {
       "title": "The Long Island Music & Entertainment Hall of Fame Comedy Symposium",
       "source": "UPenn CFP",
       "sourceName": "UPenn CFP: Fan Studies and Fandom",
@@ -3239,30 +3311,6 @@
       "excerpt": "CALL FOR PAPERS: The Long Island Music & Hall of Fame Comedy Symposium A Two-Day Academic Conference Presented by the Long Island Music & Entertainment Hall of Fame June 5–6, 2027 | Stony Brook, New York Featuring a special Saturday, June 6th evening reception and induction ceremony honoring Long Island comedian Bob Nelson. OVERVIEW The Long Island Music...",
       "fullDescription": "CALL FOR PAPERS: The Long Island Music & Hall of Fame Comedy Symposium A Two-Day Academic Conference Presented by the Long Island Music & Entertainment Hall of Fame June 5–6, 2027 | Stony Brook, New York Featuring a special Saturday, June 6th evening reception and induction ceremony honoring Long Island comedian Bob Nelson. OVERVIEW The Long Island Music & Entertainment Hall of Fame (LIMEHOF) invites proposals for presentations at the 2027 LIMEHOF Comedy Symposium, a two-day conference exploring the work, careers, cultural influence, and legacy of comedians with roots in geographical Long Island.",
       "relevance": "Automatically surfaced as a likely RCID fit across Interdisciplinary.",
-      "publish": true
-    },
-    {
-      "title": "The Films and Plays of Martin McDonagh",
-      "source": "UPenn CFP",
-      "sourceName": "UPenn CFP: Theatre and Performance Studies",
-      "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/110487",
-      "type": "Conference CFP",
-      "deadlineType": "Submission",
-      "deadline": "2027-01-15",
-      "eventDate": "2027-07-07",
-      "location": "Comparative Drama Conference (LAMDA host)",
-      "status": "open",
-      "priority": "medium",
-      "confidence": "high",
-      "publishMode": "auto",
-      "score": 46,
-      "fields": [
-        "Film / Media",
-        "Art / Media Practice"
-      ],
-      "excerpt": "Comparative Drama Conference July 7-9, 2027 LAMDA (London Academy of Music and Dramatic Arts) London, UK With the release of Wild Horse Nine , Martin McDonagh has once again become the focus of international media coverage with profiles and interviews (with McDonagh and his two co-stars John Malkovich and Sam Rockwell). As usual, his film has generated th...",
-      "fullDescription": "Comparative Drama Conference July 7-9, 2027 LAMDA (London Academy of Music and Dramatic Arts) London, UK With the release of Wild Horse Nine , Martin McDonagh has once again become the focus of international media coverage with profiles and interviews (with McDonagh and his two co-stars John Malkovich and Sam Rockwell). As usual, his film has generated the usual award buzz that has surrounded his other films. With this re-emergence by McDonagh it is a perfect opportunity to hold a session at the Comparative Drama Conference that considers the oeuvre and influence of McDonagh. Possible topics (but not limited to): Overlaps between his films and his plays",
-      "relevance": "Automatically surfaced as a likely RCID fit across Film / Media, Art / Media Practice.",
       "publish": true
     },
     {
@@ -4407,7 +4455,7 @@
       "type": "Edited Collection",
       "deadlineType": "Submission",
       "deadline": "2027-02-15",
-      "eventDate": "",
+      "eventDate": "2028-02-15",
       "location": "Noha Atef",
       "status": "open",
       "priority": "high",
@@ -4539,32 +4587,6 @@
       "excerpt": "The Revista Canaria de Estudios Ingleses (RCEI) seeks submissions for a special issue entitled “‘Dreaming Through the So-Called Day’: Speculative Worlds and Temporalities in Contemporary Poetry,” to be published in spring 2028. The monograph will be guest-edited by Dr. Martín Praga (Universidade da Coruña), member of the research group CLEU (Cultures and...",
       "fullDescription": "The Revista Canaria de Estudios Ingleses (RCEI) seeks submissions for a special issue entitled “‘Dreaming Through the So-Called Day’: Speculative Worlds and Temporalities in Contemporary Poetry,” to be published in spring 2028. The monograph will be guest-edited by Dr. Martín Praga (Universidade da Coruña), member of the research group CLEU (Cultures and Literatures of the United States), and Dr. Paula Currás-Prada (Universitat de Barcelona), member of the research center ADHUC (Research Center for Theory, Gender, Sexuality) and CLEU.",
       "relevance": "Automatically surfaced as a likely RCID fit across Theory, Publication, Art / Media Practice.",
-      "publish": true
-    },
-    {
-      "title": "Disability in Digital Technology and Artificial Intelligence: A Global South Perspective with Decolonial Insights",
-      "source": "CFPList",
-      "sourceName": "CFPList",
-      "sourceUrl": "https://www.cfplist.com/CFP/50962",
-      "type": "Edited Collection",
-      "deadlineType": "ABSTRACT",
-      "deadline": "2027-02-28",
-      "eventDate": "2027-03-05",
-      "location": "· Zimbabwe Open University",
-      "status": "open",
-      "priority": "high",
-      "confidence": "medium",
-      "publishMode": "candidate",
-      "score": 50,
-      "fields": [
-        "AI",
-        "Digital Humanities / Design",
-        "Publication",
-        "Art / Media Practice"
-      ],
-      "excerpt": "CALL FOR BOOK CHAPTERS Disability in Digital Technology and Artificial Intelligence: A Global South Perspective with Decolonial Insights Editors Tafadzwa Rugoho (PhD) 1, Ngozi Marion Emmanuel (PhD) 2 and Beth Haller (PhD) 3 AFFILIATIONS: 1",
-      "fullDescription": "CALL FOR BOOK CHAPTERS Disability in Digital Technology and Artificial Intelligence: A Global South Perspective with Decolonial Insights Editors Tafadzwa Rugoho (PhD) 1, Ngozi Marion Emmanuel (PhD) 2 and Beth Haller (PhD) 3 AFFILIATIONS: 1",
-      "relevance": "Automatically surfaced as a strong RCID fit across AI, Digital Humanities / Design, Publication, Art / Media Practice.",
       "publish": true
     },
     {
@@ -5053,6 +5075,29 @@
       "publish": true
     },
     {
+      "title": "The Auld Literary Alliance: Textual Dialogues between Scotland and the Lusosphere",
+      "source": "CFPList",
+      "sourceName": "CFPList: Film, TV & Media",
+      "sourceUrl": "https://www.cfplist.com/CFP/51019",
+      "type": "CFP",
+      "deadlineType": "ABSTRACT",
+      "deadline": "2027-03-31",
+      "eventDate": "2027-05-01",
+      "location": "N/A · Ilha do Desterro: A Journal of English Language, Literatures in English and Cultural Studies",
+      "status": "open",
+      "priority": "medium",
+      "confidence": "medium",
+      "publishMode": "auto",
+      "score": 30,
+      "fields": [
+        "Film / Media"
+      ],
+      "excerpt": "The Auld Literary Alliance: Textual Dialogues between Scotland and the Lusosphere Submission period: May 1st to August 1st, 2027 Submission deadline: August 1st, 2027 Guest editors: Th",
+      "fullDescription": "The Auld Literary Alliance: Textual Dialogues between Scotland and the Lusosphere Submission period: May 1st to August 1st, 2027 Submission deadline: August 1st, 2027 Guest editors: Th",
+      "relevance": "Automatically surfaced as a possible RCID fit across Film / Media.",
+      "publish": true
+    },
+    {
       "title": "Inclusion in Motion: Rethinking Policy and Pedagogy in Latin American and Caribbean Classrooms, Thirty Years on from Salamanca",
       "source": "CFPList",
       "sourceName": "CFPList: Pedagogy",
@@ -5428,30 +5473,6 @@
       "fullDescription": "Call for Papers II Ibero-American Congress on Authorship in the Age of AI What Does It Mean to Be an Author Today? Creation, Human Intervention, and Responsibility in the Age of Artificial Intelligence November 20—21, 2027 | Online (Zoom)",
       "relevance": "Automatically surfaced as a likely RCID fit across Rhetoric, AI, Art / Media Practice.",
       "publish": true
-    },
-    {
-      "title": "Representation and Values in Science and Art II.",
-      "source": "CFPList",
-      "sourceName": "CFPList",
-      "sourceUrl": "https://www.cfplist.com/CFP/50954",
-      "type": "CFP",
-      "deadlineType": "ABSTRACT",
-      "deadline": "2027-06-20",
-      "eventDate": "2027-09-13",
-      "location": "The State Scientific Library, Lazovná 9, Banská Bystrica, Slovakia · The Department of Philosophy at Matej Bel University in Banská Bystrica, Slovakia",
-      "status": "open",
-      "priority": "medium",
-      "confidence": "medium",
-      "publishMode": "candidate",
-      "score": 38,
-      "fields": [
-        "Theory",
-        "Art / Media Practice"
-      ],
-      "excerpt": "As part of two research projects The idea of representation, its place, and its role in the philosophy of science and art, and The new demarcation problem: How to maintain the integrity of value-laden science? the Department of Philosophy at Matej Bel University in Bansk&aacut",
-      "fullDescription": "As part of two research projects The idea of representation, its place, and its role in the philosophy of science and art, and The new demarcation problem: How to maintain the integrity of value-laden science? the Department of Philosophy at Matej Bel University in Bansk&aacut",
-      "relevance": "Automatically surfaced as a likely RCID fit across Theory, Art / Media Practice.",
-      "publish": false
     },
     {
       "title": "Human Learning in the Age of Artificial Intelligence",
