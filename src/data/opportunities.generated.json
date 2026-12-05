@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "summary": {
     "kicker": "Generated Opportunities",
     "title": "Candidate pool and automation audit.",
@@ -12,7 +12,7 @@
     },
     {
       "source": "CFPList: Film, TV & Media",
-      "count": 22
+      "count": 21
     },
     {
       "source": "UPenn CFP: Journals and Collections",
@@ -39,15 +39,15 @@
       "count": 10
     },
     {
-      "source": "UPenn CFP: Modernist Studies",
-      "count": 9
-    },
-    {
       "source": "CFPList: Graduate Conferences",
       "count": 8
     },
     {
       "source": "UPenn CFP: Cultural Studies",
+      "count": 8
+    },
+    {
+      "source": "UPenn CFP: Modernist Studies",
       "count": 8
     },
     {
@@ -119,15 +119,15 @@
       "count": 3
     },
     {
-      "source": "UPenn CFP: African American",
-      "count": 3
-    },
-    {
       "source": "CFPList: Professional Communication Search",
       "count": 2
     },
     {
       "source": "UPenn CFP: Online Conferences",
+      "count": 2
+    },
+    {
+      "source": "UPenn CFP: African American",
       "count": 2
     },
     {
@@ -147,7 +147,7 @@
       "sourceUrl": "https://www.cfplist.com/CFP/49611",
       "type": "Conference CFP",
       "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-04",
+      "deadline": "2026-12-05",
       "eventDate": "2026-12-10",
       "location": "Ho Chi Minh City, Vietnam · RMIT Vietnam",
       "status": "open",
@@ -165,60 +165,13 @@
       "publish": true
     },
     {
-      "title": "Call for Chapter Abstracts: K-Pop and Philosophy",
-      "source": "UPenn CFP",
-      "sourceName": "UPenn CFP: Journals and Collections",
-      "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/107784",
-      "type": "Edited Collection",
-      "deadlineType": "Submission",
-      "deadline": "2026-12-04",
-      "eventDate": "",
-      "location": "The Blackwell Philosophy and Pop Culture Series",
-      "status": "open",
-      "priority": "medium",
-      "confidence": "high",
-      "publishMode": "auto",
-      "score": 36,
-      "fields": [
-        "Theory",
-        "Publication"
-      ],
-      "excerpt": "Call for Abstracts K-Pop and Philosophy Edited by Catherine M. Robb, Natasha Haddal, and Gah-Kai Leung The Blackwell Philosophy and Pop Culture Series",
-      "fullDescription": "Call for Abstracts K-Pop and Philosophy Edited by Catherine M. Robb, Natasha Haddal, and Gah-Kai Leung The Blackwell Philosophy and Pop Culture Series",
-      "relevance": "Automatically surfaced as a likely RCID fit across Theory, Publication.",
-      "publish": true
-    },
-    {
-      "title": "Forms of Shakespeare's Diplomacy, Seminar Papers, European Shakespeare Research Association",
-      "source": "CFPList",
-      "sourceName": "CFPList: Film, TV & Media",
-      "sourceUrl": "https://www.cfplist.com/CFP/50372",
-      "type": "Conference CFP",
-      "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-04",
-      "eventDate": "2027-07-27",
-      "location": "Bangor, Wales, UK · ESRA",
-      "status": "open",
-      "priority": "medium",
-      "confidence": "medium",
-      "publishMode": "auto",
-      "score": 34,
-      "fields": [
-        "Film / Media"
-      ],
-      "excerpt": "EUROPEAN SHAKESPEARE RESEARCH ASSOCIATION Congress, Shakespeare and Form: 'To set a form upon desired change' Bangor University, Wales, 27-30 July 2027 CALL FOR PAPERS : Seminar 9, Forms of Shakespeare's Diplomacy Convenors: Na",
-      "fullDescription": "EUROPEAN SHAKESPEARE RESEARCH ASSOCIATION Congress, Shakespeare and Form: 'To set a form upon desired change' Bangor University, Wales, 27-30 July 2027 CALL FOR PAPERS : Seminar 9, Forms of Shakespeare's Diplomacy Convenors: Na",
-      "relevance": "Automatically surfaced as a likely RCID fit across Film / Media.",
-      "publish": true
-    },
-    {
       "title": "British Literature, pre-1660 (Due 11/1 for CEA 2027: Apr. 1-3)",
       "source": "CFPList",
       "sourceName": "CFPList: Technical Communication Search",
       "sourceUrl": "https://www.cfplist.com/CFP/50383",
       "type": "Conference CFP",
       "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-04",
+      "deadline": "2026-12-05",
       "eventDate": "2027-04-01",
       "location": "St. Louis, MO · College English Association (CEA)",
       "status": "open",
@@ -241,7 +194,7 @@
       "sourceUrl": "https://www.cfplist.com/CFP/50202",
       "type": "Conference CFP",
       "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-04",
+      "deadline": "2026-12-05",
       "eventDate": "2027-04-01",
       "location": "St. Louis, Missouri · College English Association",
       "status": "open",
@@ -264,7 +217,7 @@
       "sourceUrl": "https://www.cfplist.com/CFP/50201",
       "type": "Conference CFP",
       "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-04",
+      "deadline": "2026-12-05",
       "eventDate": "2027-04-01",
       "location": "St. Louis, MO · College English Association (CEA)",
       "status": "open",
@@ -287,7 +240,7 @@
       "sourceUrl": "https://www.cfplist.com/CFP/47101",
       "type": "Edited Collection",
       "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-04",
+      "deadline": "2026-12-05",
       "eventDate": "2027-03-31",
       "location": "· University of Madeira",
       "status": "open",
@@ -313,7 +266,7 @@
       "sourceUrl": "https://www.cfplist.com/CFP/49815",
       "type": "Conference CFP",
       "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-04",
+      "deadline": "2026-12-05",
       "eventDate": "2027-04-01",
       "location": "St. Louis, MO · College English Association/CEA",
       "status": "open",
@@ -336,7 +289,7 @@
       "sourceUrl": "https://www.cfplist.com/CFP/49243",
       "type": "Journal CFP",
       "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-04",
+      "deadline": "2026-12-05",
       "eventDate": "2027-06-01",
       "location": "CFPList",
       "status": "open",
@@ -1655,29 +1608,6 @@
       "publish": true
     },
     {
-      "title": "(Tentative) Conjure and Obeah Women: Revisiting African American and African Caribbean Literature",
-      "source": "UPenn CFP",
-      "sourceName": "UPenn CFP: African American",
-      "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/110700",
-      "type": "CFP",
-      "deadlineType": "Submission",
-      "deadline": "2026-12-29",
-      "eventDate": "",
-      "location": "Chetna Guglani",
-      "status": "open",
-      "priority": "low",
-      "confidence": "high",
-      "publishMode": "auto",
-      "score": 28,
-      "fields": [
-        "Interdisciplinary"
-      ],
-      "excerpt": "Every culture possesses a set of religious practices that remain unique to it. It is the role of religious custodians to ensure the survival of such practices and preserve them for future generations. Dragged out of their land, uprooted by force, and tied up in chains, the first enslaved Africans landed at the shores of the Atlantic coast during the perio...",
-      "fullDescription": "Every culture possesses a set of religious practices that remain unique to it. It is the role of religious custodians to ensure the survival of such practices and preserve them for future generations. Dragged out of their land, uprooted by force, and tied up in chains, the first enslaved Africans landed at the shores of the Atlantic coast during the period of seventeenth to nineteenth century. Most men and women that were captured and enslaved were predominantly from West Africa. According to Leslie Alexander, they brought with them cultural practices, labor systems as well as spiritual knowledge that was born in their homeland. It is for this reason that African American history finds its origins in pre colonial West Africa.",
-      "relevance": "Automatically surfaced as a possible RCID fit across Interdisciplinary.",
-      "publish": true
-    },
-    {
       "title": "DISCOURSES 2027 [The Political Influencer: Practices, Mediation and Effects in Digital Spaces",
       "source": "UPenn CFP",
       "sourceName": "UPenn CFP: Rhetoric and Composition",
@@ -1774,6 +1704,30 @@
       "excerpt": "NWALLT 2027 invites individuals from all over the world to participate in this hybrid conference which will focus specifically on various types of serious games for language learning that are used in an educational context as part of a curriculum, whether inside or outside the",
       "fullDescription": "NWALLT 2027 invites individuals from all over the world to participate in this hybrid conference which will focus specifically on various types of serious games for language learning that are used in an educational context as part of a curriculum, whether inside or outside the",
       "relevance": "Automatically surfaced as a likely RCID fit across Film / Media, Pedagogy, Art / Media Practice.",
+      "publish": true
+    },
+    {
+      "title": "(Tentative) Conjure and Obeah Women: Revisiting African American and African Caribbean Literature",
+      "source": "UPenn CFP",
+      "sourceName": "UPenn CFP: Journals and Collections",
+      "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/110700",
+      "type": "CFP",
+      "deadlineType": "Submission",
+      "deadline": "2026-12-30",
+      "eventDate": "",
+      "location": "Chetna Guglani",
+      "status": "open",
+      "priority": "low",
+      "confidence": "high",
+      "publishMode": "auto",
+      "score": 28,
+      "fields": [
+        "Publication",
+        "Interdisciplinary"
+      ],
+      "excerpt": "Every culture possesses a set of religious practices that remain unique to it. It is the role of religious custodians to ensure the survival of such practices and preserve them for future generations. Dragged out of their land, uprooted by force, and tied up in chains, the first enslaved Africans landed at the shores of the Atlantic coast during the perio...",
+      "fullDescription": "Every culture possesses a set of religious practices that remain unique to it. It is the role of religious custodians to ensure the survival of such practices and preserve them for future generations. Dragged out of their land, uprooted by force, and tied up in chains, the first enslaved Africans landed at the shores of the Atlantic coast during the period of seventeenth to nineteenth century. Most men and women that were captured and enslaved were predominantly from West Africa. According to Leslie Alexander, they brought with them cultural practices, labor systems as well as spiritual knowledge that was born in their homeland. It is for this reason that African American history finds its origins in pre colonial West Africa.",
+      "relevance": "Automatically surfaced as a possible RCID fit across Publication.",
       "publish": true
     },
     {
@@ -5235,31 +5189,6 @@
       "excerpt": "What is the role of morality in today's speculative narratives? What might they offer when faced with paradoxical contradictions of our times? AI and transhumanism, deepfakes and slop, schizoposting and rage storms, radical hope and activism, passivity and resignation… Can our fictional imaginings keep up with such a change in media, in media feeds, in me...",
       "fullDescription": "What is the role of morality in today's speculative narratives? What might they offer when faced with paradoxical contradictions of our times? AI and transhumanism, deepfakes and slop, schizoposting and rage storms, radical hope and activism, passivity and resignation… Can our fictional imaginings keep up with such a change in media, in media feeds, in media trends, when we – the intended users, are on the verge of endurance?",
       "relevance": "Automatically surfaced as a likely RCID fit across AI.",
-      "publish": true
-    },
-    {
-      "title": "CFP for upcoming volume of Anglica Wratislaviensia",
-      "source": "UPenn CFP",
-      "sourceName": "UPenn CFP: Modernist Studies",
-      "sourceUrl": "https://call-for-papers.sas.upenn.edu/cfp/2026/06/07/cfp-for-upcoming-volume-of-anglica-wratislaviensia",
-      "type": "Journal CFP",
-      "deadlineType": "Submission",
-      "deadline": "2027-04-25",
-      "eventDate": "",
-      "location": "Anglica Wratislaviensia of University of Wrocław",
-      "status": "open",
-      "priority": "high",
-      "confidence": "high",
-      "publishMode": "auto",
-      "score": 50,
-      "fields": [
-        "Pedagogy",
-        "Publication",
-        "Art / Media Practice"
-      ],
-      "excerpt": "Anglica Wratislaviensia 65.2/2027 Anglica Wratislaviensia invites scholarly submissions for its forthcoming issue, which focuses on Anglophone literary and cultural studies and related interdisciplinary fields. While the journal's scope encompasses linguistics, translation studies, and language teaching methodology, this issue welcomes contributions in li...",
-      "fullDescription": "Anglica Wratislaviensia 65.2/2027 Anglica Wratislaviensia invites scholarly submissions for its forthcoming issue, which focuses on Anglophone literary and cultural studies and related interdisciplinary fields. While the journal's scope encompasses linguistics, translation studies, and language teaching methodology, this issue welcomes contributions in literary and cultural studies specifically. We seek rigorous, critically engaged work that brings together diverse critical traditions and perspectives from around the world. Comparative and methodologically innovative contributions are particularly welcome. Submission Guidelines",
-      "relevance": "Automatically surfaced as a strong RCID fit across Pedagogy, Publication, Art / Media Practice.",
       "publish": true
     },
     {
