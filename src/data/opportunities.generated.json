@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "summary": {
     "kicker": "Generated Opportunities",
     "title": "Candidate pool and automation audit.",
@@ -19,12 +19,12 @@
       "count": 16
     },
     {
-      "source": "UPenn CFP: Rhetoric and Composition",
+      "source": "CFPList: Philosophy",
       "count": 14
     },
     {
-      "source": "CFPList: Philosophy",
-      "count": 13
+      "source": "UPenn CFP: Rhetoric and Composition",
+      "count": 14
     },
     {
       "source": "CFPList: Pedagogy",
@@ -32,19 +32,15 @@
     },
     {
       "source": "UPenn CFP: Modernist Studies",
+      "count": 12
+    },
+    {
+      "source": "CFPList: Graduate Conferences",
       "count": 11
     },
     {
       "source": "UPenn CFP: Fan Studies and Fandom",
       "count": 10
-    },
-    {
-      "source": "CFPList: Graduate Conferences",
-      "count": 10
-    },
-    {
-      "source": "UPenn CFP: Professional Topics",
-      "count": 8
     },
     {
       "source": "UPenn CFP: Theory",
@@ -64,6 +60,10 @@
     },
     {
       "source": "UPenn CFP: Graduate Conferences",
+      "count": 7
+    },
+    {
+      "source": "UPenn CFP: Professional Topics",
       "count": 7
     },
     {
@@ -95,10 +95,6 @@
       "count": 5
     },
     {
-      "source": "CFPList",
-      "count": 4
-    },
-    {
       "source": "ACLS Competitions and Deadlines",
       "count": 4
     },
@@ -112,6 +108,10 @@
     },
     {
       "source": "National Endowment for the Humanities Grants",
+      "count": 3
+    },
+    {
+      "source": "CFPList",
       "count": 3
     },
     {
@@ -145,13 +145,37 @@
   ],
   "items": [
     {
+      "title": "Apply to ToyLab, A Toy Scholar's Incubator",
+      "source": "UPenn CFP",
+      "sourceName": "UPenn CFP: Film and Television",
+      "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/109842",
+      "type": "CFP",
+      "deadlineType": "Submission",
+      "deadline": "2026-12-12",
+      "eventDate": "",
+      "location": "Jonathan Alexandratos/ToyLab",
+      "status": "open",
+      "priority": "high",
+      "confidence": "high",
+      "publishMode": "auto",
+      "score": 50,
+      "fields": [
+        "Film / Media",
+        "Theory"
+      ],
+      "excerpt": "ToyLab , a new scholarly incubator for academic papers about toys, seeks a group of 3-4 scholars interested in meeting once a month via Zoom for six months (Feb.-July 2027) via zoom in order to workshop, brainstorm, and revise academic papers that revolve around the analysis of toys, toy culture, toy history, and their intersections with other branches of...",
+      "fullDescription": "ToyLab , a new scholarly incubator for academic papers about toys, seeks a group of 3-4 scholars interested in meeting once a month via Zoom for six months (Feb.-July 2027) via zoom in order to workshop, brainstorm, and revise academic papers that revolve around the analysis of toys, toy culture, toy history, and their intersections with other branches of scholarly theory. Each meeting would last two hours, and would take place on the following Sundays, during the following times, all in Eastern (U.S.) time: Sun. Feb. 7 - 4:30-6:30pm Sun. Mar. 14 - 4:30-6:30pm Sun. Apr. 4 - 4:30-6:30pm Sun. May 2 - 4:30-6:30pm Sun. Jun. 6 - 4:30-6:30pm",
+      "relevance": "Automatically surfaced as a strong RCID fit across Film / Media, Theory.",
+      "publish": true
+    },
+    {
       "title": "The Political Influencer: Practices, Mediation and Effects in Digital Spaces",
       "source": "CFPList",
       "sourceName": "CFPList: Communication Studies Search",
       "sourceUrl": "https://www.cfplist.com/CFP/50937",
       "type": "Conference CFP",
       "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-11",
+      "deadline": "2026-12-12",
       "eventDate": "2027-01-18",
       "location": "Bangalore · Mount Carmel(Deemed to be University)",
       "status": "open",
@@ -170,59 +194,13 @@
       "publish": true
     },
     {
-      "title": "The Enduring Relevance of _The Sun Also Rises_",
-      "source": "UPenn CFP",
-      "sourceName": "UPenn CFP: Professional Topics",
-      "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/110131",
-      "type": "CFP",
-      "deadlineType": "Submission",
-      "deadline": "2026-12-11",
-      "eventDate": "",
-      "location": "Center for American Literary Studies",
-      "status": "open",
-      "priority": "low",
-      "confidence": "high",
-      "publishMode": "auto",
-      "score": 32,
-      "fields": [
-        "Interdisciplinary"
-      ],
-      "excerpt": "Penn State’s Center for American Literary Studies presents The Enduring Relevance of The Sun Also Rises Friday, December 11, 2026, Noon—1:00 p.m. EST via Zoom Register here https://psu.zoom.us/webinar/register/WN_bZk0HvdbSP28YZ6JVGTy-Q After registering, you will receive a confirmation email containing information about joining the webinar.",
-      "fullDescription": "Penn State’s Center for American Literary Studies presents The Enduring Relevance of The Sun Also Rises Friday, December 11, 2026, Noon—1:00 p.m. EST via Zoom Register here https://psu.zoom.us/webinar/register/WN_bZk0HvdbSP28YZ6JVGTy-Q After registering, you will receive a confirmation email containing information about joining the webinar.",
-      "relevance": "Automatically surfaced as a possible RCID fit across Interdisciplinary.",
-      "publish": true
-    },
-    {
-      "title": "Imagining the Impossible Vol. 6: Immersion and Emergence in the Fantastic",
-      "source": "CFPList",
-      "sourceName": "CFPList: Film, TV & Media",
-      "sourceUrl": "https://www.cfplist.com/CFP/50424",
-      "type": "CFP",
-      "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-11",
-      "eventDate": "2027-12-11",
-      "location": "· Imagining the Impossible: international journal for the fantastic in contemporary media",
-      "status": "open",
-      "priority": "medium",
-      "confidence": "medium",
-      "publishMode": "auto",
-      "score": 30,
-      "fields": [
-        "Film / Media"
-      ],
-      "excerpt": "Volume 6: Immersion and Emergence in the Fantastic (Fall 2027) Immersion is a key concept in the fantastic. From the 3D worlds of Avatar to the in-depth lore of The Lord of the Rings, fantastic narratives thrive on the idea of immersing us in worlds so",
-      "fullDescription": "Volume 6: Immersion and Emergence in the Fantastic (Fall 2027) Immersion is a key concept in the fantastic. From the 3D worlds of Avatar to the in-depth lore of The Lord of the Rings, fantastic narratives thrive on the idea of immersing us in worlds so",
-      "relevance": "Automatically surfaced as a possible RCID fit across Film / Media.",
-      "publish": true
-    },
-    {
       "title": "British Literature, pre-1660 (Due 11/1 for CEA 2027: Apr. 1-3)",
       "source": "CFPList",
       "sourceName": "CFPList: Technical Communication Search",
       "sourceUrl": "https://www.cfplist.com/CFP/50383",
       "type": "Conference CFP",
       "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-11",
+      "deadline": "2026-12-12",
       "eventDate": "2027-04-01",
       "location": "St. Louis, MO · College English Association (CEA)",
       "status": "open",
@@ -245,7 +223,7 @@
       "sourceUrl": "https://www.cfplist.com/CFP/50202",
       "type": "Conference CFP",
       "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-11",
+      "deadline": "2026-12-12",
       "eventDate": "2027-04-01",
       "location": "St. Louis, Missouri · College English Association",
       "status": "open",
@@ -268,7 +246,7 @@
       "sourceUrl": "https://www.cfplist.com/CFP/50201",
       "type": "Conference CFP",
       "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-11",
+      "deadline": "2026-12-12",
       "eventDate": "2027-04-01",
       "location": "St. Louis, MO · College English Association (CEA)",
       "status": "open",
@@ -291,7 +269,7 @@
       "sourceUrl": "https://www.cfplist.com/CFP/47101",
       "type": "Edited Collection",
       "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-11",
+      "deadline": "2026-12-12",
       "eventDate": "2027-03-31",
       "location": "· University of Madeira",
       "status": "open",
@@ -317,7 +295,7 @@
       "sourceUrl": "https://www.cfplist.com/CFP/49815",
       "type": "Conference CFP",
       "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-11",
+      "deadline": "2026-12-12",
       "eventDate": "2027-04-01",
       "location": "St. Louis, MO · College English Association/CEA",
       "status": "open",
@@ -334,36 +312,13 @@
       "publish": false
     },
     {
-      "title": "MELUS 2027: Call for Papers Roundtable: Toni Morrison and Speculative Memory: Reclamation, Archive, and Black Futures",
-      "source": "CFPList",
-      "sourceName": "CFPList",
-      "sourceUrl": "https://www.cfplist.com/CFP/51013",
-      "type": "Edited Collection",
-      "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-11",
-      "eventDate": "2027-04-08",
-      "location": "· MELUS",
-      "status": "open",
-      "priority": "medium",
-      "confidence": "medium",
-      "publishMode": "candidate",
-      "score": 20,
-      "fields": [
-        "Publication"
-      ],
-      "excerpt": "This roundtable invites papers examining Toni Morrison's use of speculative and experimental forms to recover suppressed histories, challenge dominant narratives, and imagine collective futures. The session grows out of the proposed edited collection Recovering the Past",
-      "fullDescription": "This roundtable invites papers examining Toni Morrison's use of speculative and experimental forms to recover suppressed histories, challenge dominant narratives, and imagine collective futures. The session grows out of the proposed edited collection Recovering the Past",
-      "relevance": "Automatically surfaced as a possible RCID fit across Publication.",
-      "publish": false
-    },
-    {
       "title": "Litera: Journal of Language, Literature and Culture Studies-Call for Papers Volume 37, Issues 1 & 2, 2027",
       "source": "CFPList",
       "sourceName": "CFPList: Communication Studies Search",
       "sourceUrl": "https://www.cfplist.com/CFP/49243",
       "type": "Journal CFP",
       "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-11",
+      "deadline": "2026-12-12",
       "eventDate": "2027-06-01",
       "location": "CFPList",
       "status": "open",
@@ -379,30 +334,6 @@
       "fullDescription": "Call for Papers — Volume 37, Issue 1 & 2 (2027) Dear Colleagues, Litera: Journal of Language, Literature and Culture Studies,",
       "relevance": "Automatically surfaced as a possible RCID fit across Communication, Publication.",
       "publish": false
-    },
-    {
-      "title": "Apply to ToyLab, A Toy Scholar's Incubator",
-      "source": "UPenn CFP",
-      "sourceName": "UPenn CFP: Film and Television",
-      "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/109842",
-      "type": "CFP",
-      "deadlineType": "Submission",
-      "deadline": "2026-12-12",
-      "eventDate": "",
-      "location": "Jonathan Alexandratos/ToyLab",
-      "status": "open",
-      "priority": "high",
-      "confidence": "high",
-      "publishMode": "auto",
-      "score": 50,
-      "fields": [
-        "Film / Media",
-        "Theory"
-      ],
-      "excerpt": "ToyLab , a new scholarly incubator for academic papers about toys, seeks a group of 3-4 scholars interested in meeting once a month via Zoom for six months (Feb.-July 2027) via zoom in order to workshop, brainstorm, and revise academic papers that revolve around the analysis of toys, toy culture, toy history, and their intersections with other branches of...",
-      "fullDescription": "ToyLab , a new scholarly incubator for academic papers about toys, seeks a group of 3-4 scholars interested in meeting once a month via Zoom for six months (Feb.-July 2027) via zoom in order to workshop, brainstorm, and revise academic papers that revolve around the analysis of toys, toy culture, toy history, and their intersections with other branches of scholarly theory. Each meeting would last two hours, and would take place on the following Sundays, during the following times, all in Eastern (U.S.) time: Sun. Feb. 7 - 4:30-6:30pm Sun. Mar. 14 - 4:30-6:30pm Sun. Apr. 4 - 4:30-6:30pm Sun. May 2 - 4:30-6:30pm Sun. Jun. 6 - 4:30-6:30pm",
-      "relevance": "Automatically surfaced as a strong RCID fit across Film / Media, Theory.",
-      "publish": true
     },
     {
       "title": "MELUS Roundtable: Toni Morrison and Speculative Memory: Reclamation, Archive, and Black Futures",
@@ -1370,6 +1301,31 @@
       "publish": true
     },
     {
+      "title": "UPCOMING DEADLINE: Graduate Symposium CFP: (De)Spatializing Sites: Art Out of Place",
+      "source": "CFPList",
+      "sourceName": "CFPList: Film, TV & Media",
+      "sourceUrl": "https://www.cfplist.com/CFP/51095",
+      "type": "Conference CFP",
+      "deadlineType": "ABSTRACT",
+      "deadline": "2026-12-21",
+      "eventDate": "2027-04-09",
+      "location": "Medford, MA · Tufts University, Department of the History of Art and Architecture",
+      "status": "open",
+      "priority": "medium",
+      "confidence": "medium",
+      "publishMode": "auto",
+      "score": 38,
+      "fields": [
+        "Art / Media Practice",
+        "Film / Media",
+        "Theory"
+      ],
+      "excerpt": "Call for Papers: (De)Spatializing Sites: Art Out of Place | April 9, 2027 Graduate Student Symposium | Keynote Speaker: Josh T. Franco The Department of the History of Art and Architecture at Tufts University invites graduate students to submit paper proposals",
+      "fullDescription": "Call for Papers: (De)Spatializing Sites: Art Out of Place | April 9, 2027 Graduate Student Symposium | Keynote Speaker: Josh T. Franco The Department of the History of Art and Architecture at Tufts University invites graduate students to submit paper proposals",
+      "relevance": "Automatically surfaced as a likely RCID fit across Film / Media, Art / Media Practice.",
+      "publish": true
+    },
+    {
       "title": "The Form of the Body",
       "source": "UPenn CFP",
       "sourceName": "UPenn CFP: Graduate Conferences",
@@ -2264,6 +2220,30 @@
       "fullDescription": "CALL FOR PAPERS Journal of The Faculty of Divinity of Dokuz Eylül University June 2027 Issue | International Call for English-Language Research Articles ISSN: 1303-3344 e-ISSN: 2717-8986 Submission Period: 1—30 January 2027",
       "relevance": "Automatically surfaced as a likely RCID fit across Theory, Publication, Art / Media Practice.",
       "publish": true
+    },
+    {
+      "title": "Loss and Absence, 1100-1800",
+      "source": "CFPList",
+      "sourceName": "CFPList: Philosophy",
+      "sourceUrl": "https://www.cfplist.com/CFP/51100",
+      "type": "Conference CFP",
+      "deadlineType": "ABSTRACT",
+      "deadline": "2027-01-01",
+      "eventDate": "2027-03-04",
+      "location": "University of California - Santa Barbara · University of California - Santa Barbara (Early Modern Center)",
+      "status": "open",
+      "priority": "medium",
+      "confidence": "medium",
+      "publishMode": "auto",
+      "score": 20,
+      "fields": [
+        "Interdisciplinary",
+        "Theory"
+      ],
+      "excerpt": "The Early Modern Center at the University of California, Santa Barbara is excited to announce our annual conference, \"Loss and Absence, 1100-1800, to be held from March 4-6, 2027. The conference is open globally to faculty, graduate students, and independent schol",
+      "fullDescription": "The Early Modern Center at the University of California, Santa Barbara is excited to announce our annual conference, \"Loss and Absence, 1100-1800, to be held from March 4-6, 2027. The conference is open globally to faculty, graduate students, and independent schol",
+      "relevance": "Automatically surfaced as a possible RCID fit across Theory.",
+      "publish": false
     },
     {
       "title": "A New Existentialism?",
@@ -3786,6 +3766,29 @@
       "excerpt": "Can the Subaltern Be Generated?: AI Literatures and the Global South Online Workshop Call for Papers",
       "fullDescription": "Can the Subaltern Be Generated?: AI Literatures and the Global South Online Workshop Call for Papers",
       "relevance": "Automatically surfaced as a likely RCID fit across AI.",
+      "publish": true
+    },
+    {
+      "title": "The Unnatural: Defying Norms, Disrupting Forms",
+      "source": "CFPList",
+      "sourceName": "CFPList: Graduate Conferences",
+      "sourceUrl": "https://www.cfplist.com/CFP/51076",
+      "type": "Conference CFP",
+      "deadlineType": "ABSTRACT",
+      "deadline": "2027-01-20",
+      "eventDate": "2027-04-02",
+      "location": "Binghamton, NY · Department of Comparative Literature - Binghamton University (SUNY)",
+      "status": "open",
+      "priority": "medium",
+      "confidence": "medium",
+      "publishMode": "auto",
+      "score": 30,
+      "fields": [
+        "Art / Media Practice"
+      ],
+      "excerpt": "The Unnatural: Defying Norms, Disrupting Forms The 14th Graduate Conference In Literature, Politics, and Aesthetics Department of Comparative Literature, Binghamton University April 2 & 3, 2027 In person in Binghamton,",
+      "fullDescription": "The Unnatural: Defying Norms, Disrupting Forms The 14th Graduate Conference In Literature, Politics, and Aesthetics Department of Comparative Literature, Binghamton University April 2 & 3, 2027 In person in Binghamton,",
+      "relevance": "Automatically surfaced as a possible RCID fit across Art / Media Practice.",
       "publish": true
     },
     {
@@ -5527,6 +5530,29 @@
       "fullDescription": "The third International Conference on Globalisation/Deglobalisation in Languages, Education, Culture and Communication (GLECC2027) is going to be held 27-29 July, 2027, Manchester, UK. The past two decades have witnessed remarkable advancements in the studies into",
       "relevance": "Automatically surfaced as a possible RCID fit across Pedagogy.",
       "publish": false
+    },
+    {
+      "title": "Eugene O’Neill: Adaptations, Mashups, and Companion Pieces",
+      "source": "UPenn CFP",
+      "sourceName": "UPenn CFP: Modernist Studies",
+      "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/110014",
+      "type": "CFP",
+      "deadlineType": "Submission",
+      "deadline": "2027-05-01",
+      "eventDate": "",
+      "location": "Eugene O'Neill Review",
+      "status": "open",
+      "priority": "medium",
+      "confidence": "high",
+      "publishMode": "auto",
+      "score": 42,
+      "fields": [
+        "Art / Media Practice"
+      ],
+      "excerpt": "Iceboy! or The Completely Untrue Story of How Eugene O’Neill Came to Write “The Iceman Cometh” garnered publicity and enthusiasm during its production at the Goodman Theatre in no small part because it starred Megan Mullally and Nick Offerman. Yet this musical’s tongue-and-cheek engagement with O’Neill’s1946 tragedy is part of a long tradition of adaptati...",
+      "fullDescription": "Iceboy! or The Completely Untrue Story of How Eugene O’Neill Came to Write “The Iceman Cometh” garnered publicity and enthusiasm during its production at the Goodman Theatre in no small part because it starred Megan Mullally and Nick Offerman. Yet this musical’s tongue-and-cheek engagement with O’Neill’s1946 tragedy is part of a long tradition of adaptation, mashups, and companion pieces that includes George Abbot and Bob Merrill’s New Girl in Town and Peter Myers and Ronald Cass’s Summer Holiday! , Gabe McKinley’s Long Days and Eric Fraisher Hayes’s A Wife for a Life: A Backstage Story, as well as Ronán Noone’s Thirst and Branden Jacobs-Jenkins’s Everybody .",
+      "relevance": "Automatically surfaced as a likely RCID fit across Art / Media Practice.",
+      "publish": true
     },
     {
       "title": "Journal Submissions: Indiana English",

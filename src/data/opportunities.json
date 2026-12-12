@@ -1,173 +1,6 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "items": [
-    {
-      "title": "Imagining the Impossible Vol. 6: Immersion and Emergence in the Fantastic",
-      "source": "UPenn CFP",
-      "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/108864",
-      "type": "Journal CFP",
-      "deadlineType": "Submission",
-      "deadline": "2026-12-11",
-      "eventDate": "2027-12-11",
-      "location": "Imagining the Impossible: international journal for the fantastic in contemporary media",
-      "status": "open",
-      "priority": "high",
-      "confidence": "high",
-      "score": 50,
-      "fields": [
-        "Film / Media",
-        "Publication"
-      ],
-      "excerpt": "Immersion is a key concept in the fantastic. From the 3D worlds of Avatar to the in-depth lore of The Lord of the Rings, fantastic narratives thrive on the idea of immersing us in worlds so detailed that we feel as if we are really there. Fantastic worlds often come with their own detailed maps, histories, languages, and cultures, creating the illusion of...",
-      "fullDescription": "Immersion is a key concept in the fantastic. From the 3D worlds of Avatar to the in-depth lore of The Lord of the Rings, fantastic narratives thrive on the idea of immersing us in worlds so detailed that we feel as if we are really there. Fantastic worlds often come with their own detailed maps, histories, languages, and cultures, creating the illusion of being a real place. Media industries invest heavily in producing technologies of immersion, such as 4D cinema or VR games. Immersion is one of Henry Jenkins’ “Seven Core Principles of Transmedia Storytelling”, while Mark J.P.",
-      "relevance": "Automatically surfaced as a strong RCID fit across Film / Media, Publication."
-    },
-    {
-      "title": "The Political Influencer: Practices, Mediation and Effects in Digital Spaces",
-      "source": "CFPList",
-      "sourceUrl": "https://www.cfplist.com/CFP/50937",
-      "type": "Conference CFP",
-      "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-11",
-      "eventDate": "2027-01-18",
-      "location": "Bangalore · Mount Carmel(Deemed to be University)",
-      "status": "open",
-      "priority": "medium",
-      "confidence": "medium",
-      "score": 46,
-      "fields": [
-        "Communication",
-        "Digital Humanities / Design",
-        "Art / Media Practice",
-        "Rhetoric"
-      ],
-      "excerpt": "Discourses is an annual two-day academic conference organized by the Department of Communication Studies at Mount Carmel (Deemed to be University). The Political Influencer: This conference is our attempt to examine this new subject outside their preferred habitat o",
-      "fullDescription": "Discourses is an annual two-day academic conference organized by the Department of Communication Studies at Mount Carmel (Deemed to be University). The Political Influencer: This conference is our attempt to examine this new subject outside their preferred habitat o",
-      "relevance": "Automatically surfaced as a likely RCID fit across Communication, Digital Humanities / Design, Art / Media Practice."
-    },
-    {
-      "title": "The Enduring Relevance of _The Sun Also Rises_",
-      "source": "UPenn CFP",
-      "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/110131",
-      "type": "CFP",
-      "deadlineType": "Submission",
-      "deadline": "2026-12-11",
-      "eventDate": "",
-      "location": "Center for American Literary Studies",
-      "status": "open",
-      "priority": "low",
-      "confidence": "high",
-      "score": 32,
-      "fields": [
-        "Interdisciplinary"
-      ],
-      "excerpt": "Penn State’s Center for American Literary Studies presents The Enduring Relevance of The Sun Also Rises Friday, December 11, 2026, Noon—1:00 p.m. EST via Zoom Register here https://psu.zoom.us/webinar/register/WN_bZk0HvdbSP28YZ6JVGTy-Q After registering, you will receive a confirmation email containing information about joining the webinar.",
-      "fullDescription": "Penn State’s Center for American Literary Studies presents The Enduring Relevance of The Sun Also Rises Friday, December 11, 2026, Noon—1:00 p.m. EST via Zoom Register here https://psu.zoom.us/webinar/register/WN_bZk0HvdbSP28YZ6JVGTy-Q After registering, you will receive a confirmation email containing information about joining the webinar.",
-      "relevance": "Automatically surfaced as a possible RCID fit across Interdisciplinary."
-    },
-    {
-      "title": "British Literature, pre-1660 (Due 11/1 for CEA 2027: Apr. 1-3)",
-      "source": "CFPList",
-      "sourceUrl": "https://www.cfplist.com/CFP/50383",
-      "type": "Conference CFP",
-      "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-11",
-      "eventDate": "2027-04-01",
-      "location": "St. Louis, MO · College English Association (CEA)",
-      "status": "open",
-      "priority": "medium",
-      "confidence": "medium",
-      "score": 30,
-      "fields": [
-        "Technical Communication"
-      ],
-      "excerpt": "Call for Papers: British Literature, pre-1600 at CEA 2027 Apr. 1-3, 2027 | St. Louis, Missouri The Westin St. Louis Hotel https://cea-web.org/the-conference-hotel The College English Association, a gathering of sc",
-      "fullDescription": "Call for Papers: British Literature, pre-1600 at CEA 2027 Apr. 1-3, 2027 | St. Louis, Missouri The Westin St. Louis Hotel https://cea-web.org/the-conference-hotel The College English Association, a gathering of sc",
-      "relevance": "Automatically surfaced as a possible RCID fit across Technical Communication."
-    },
-    {
-      "title": "Call for Papers: Children’s and Young Adult Literature at CEA 2027",
-      "source": "CFPList",
-      "sourceUrl": "https://www.cfplist.com/CFP/50202",
-      "type": "Conference CFP",
-      "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-11",
-      "eventDate": "2027-04-01",
-      "location": "St. Louis, Missouri · College English Association",
-      "status": "open",
-      "priority": "medium",
-      "confidence": "medium",
-      "score": 30,
-      "fields": [
-        "Technical Communication"
-      ],
-      "excerpt": "Call for Papers: [Children's and Young Adult Literature] at CEA 2027 Apr. 1-3, 2027 | St. Louis, Missouri The Westin St. Louis Hotel https://cea-web.org/the-conference-hotel The College English Association, a gathering of scholar-teach",
-      "fullDescription": "Call for Papers: [Children's and Young Adult Literature] at CEA 2027 Apr. 1-3, 2027 | St. Louis, Missouri The Westin St. Louis Hotel https://cea-web.org/the-conference-hotel The College English Association, a gathering of scholar-teach",
-      "relevance": "Automatically surfaced as a possible RCID fit across Technical Communication."
-    },
-    {
-      "title": "BIPOC & Asian American Literature (CEA 4/1-4/3/27)",
-      "source": "CFPList",
-      "sourceUrl": "https://www.cfplist.com/CFP/50201",
-      "type": "Conference CFP",
-      "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-11",
-      "eventDate": "2027-04-01",
-      "location": "St. Louis, MO · College English Association (CEA)",
-      "status": "open",
-      "priority": "medium",
-      "confidence": "medium",
-      "score": 30,
-      "fields": [
-        "Technical Communication"
-      ],
-      "excerpt": "Call for Papers: BIPOC & Asian American Literature at CEA 2027 (4/1-4/3/27) Apr. 1-3, 2027 | St. Louis, Missouri The Westin St. Louis Hotel https://cea-web.org/the-conference-hotel The College English Association, a gather",
-      "fullDescription": "Call for Papers: BIPOC & Asian American Literature at CEA 2027 (4/1-4/3/27) Apr. 1-3, 2027 | St. Louis, Missouri The Westin St. Louis Hotel https://cea-web.org/the-conference-hotel The College English Association, a gather",
-      "relevance": "Automatically surfaced as a possible RCID fit across Technical Communication."
-    },
-    {
-      "title": "Call for Chapters: Rhetoric and Communication. Interdisciplinary Studies in the Humanities",
-      "source": "CFPList",
-      "sourceUrl": "https://www.cfplist.com/CFP/47101",
-      "type": "Edited Collection",
-      "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-11",
-      "eventDate": "2027-03-31",
-      "location": "· University of Madeira",
-      "status": "open",
-      "priority": "medium",
-      "confidence": "medium",
-      "score": 30,
-      "fields": [
-        "Rhetoric",
-        "Communication",
-        "Publication",
-        "Art / Media Practice"
-      ],
-      "excerpt": "Call for Chapters Rhetoric and Communication. Interdisciplinary Studies in the Humanities The intersection of Rhetoric and Communication continues to attract the interest of many scholars, particularly within the",
-      "fullDescription": "Call for Chapters Rhetoric and Communication. Interdisciplinary Studies in the Humanities The intersection of Rhetoric and Communication continues to attract the interest of many scholars, particularly within the",
-      "relevance": "Automatically surfaced as a possible RCID fit across Rhetoric, Communication, Publication, Art / Media Practice."
-    },
-    {
-      "title": "Loss and Absence, 1100-1800",
-      "source": "UPenn CFP",
-      "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/109387",
-      "type": "Conference CFP",
-      "deadlineType": "Submission",
-      "deadline": "2026-12-11",
-      "eventDate": "2027-03-04",
-      "location": "University of California - Santa Barbara (Early Modern Center)",
-      "status": "open",
-      "priority": "low",
-      "confidence": "high",
-      "score": 28,
-      "fields": [
-        "Interdisciplinary"
-      ],
-      "excerpt": "The Early Modern Center at the University of California, Santa Barbara is excited to announce our annual conference, “Loss and Absence, 1100-1800,” to be held from March 4-6, 2027. The conference is open globally to faculty, graduate students, and independent scholars across a broad spectrum of disciplines working across the medieval period to the long ei...",
-      "fullDescription": "The Early Modern Center at the University of California, Santa Barbara is excited to announce our annual conference, “Loss and Absence, 1100-1800,” to be held from March 4-6, 2027. The conference is open globally to faculty, graduate students, and independent scholars across a broad spectrum of disciplines working across the medieval period to the long eighteenth century.",
-      "relevance": "Automatically surfaced as a possible RCID fit across Interdisciplinary."
-    },
     {
       "title": "Apply to ToyLab, A Toy Scholar's Incubator",
       "source": "UPenn CFP",
@@ -188,6 +21,111 @@
       "excerpt": "ToyLab , a new scholarly incubator for academic papers about toys, seeks a group of 3-4 scholars interested in meeting once a month via Zoom for six months (Feb.-July 2027) via zoom in order to workshop, brainstorm, and revise academic papers that revolve around the analysis of toys, toy culture, toy history, and their intersections with other branches of...",
       "fullDescription": "ToyLab , a new scholarly incubator for academic papers about toys, seeks a group of 3-4 scholars interested in meeting once a month via Zoom for six months (Feb.-July 2027) via zoom in order to workshop, brainstorm, and revise academic papers that revolve around the analysis of toys, toy culture, toy history, and their intersections with other branches of scholarly theory. Each meeting would last two hours, and would take place on the following Sundays, during the following times, all in Eastern (U.S.) time: Sun. Feb. 7 - 4:30-6:30pm Sun. Mar. 14 - 4:30-6:30pm Sun. Apr. 4 - 4:30-6:30pm Sun. May 2 - 4:30-6:30pm Sun. Jun. 6 - 4:30-6:30pm",
       "relevance": "Automatically surfaced as a strong RCID fit across Film / Media, Theory."
+    },
+    {
+      "title": "The Political Influencer: Practices, Mediation and Effects in Digital Spaces",
+      "source": "CFPList",
+      "sourceUrl": "https://www.cfplist.com/CFP/50937",
+      "type": "Conference CFP",
+      "deadlineType": "ABSTRACT",
+      "deadline": "2026-12-12",
+      "eventDate": "2027-01-18",
+      "location": "Bangalore · Mount Carmel(Deemed to be University)",
+      "status": "open",
+      "priority": "medium",
+      "confidence": "medium",
+      "score": 42,
+      "fields": [
+        "Communication",
+        "Digital Humanities / Design",
+        "Art / Media Practice"
+      ],
+      "excerpt": "Discourses is an annual two-day academic conference organized by the Department of Communication Studies at Mount Carmel (Deemed to be University). The Political Influencer: This conference is our attempt to examine this new subject outside their preferred habitat o",
+      "fullDescription": "Discourses is an annual two-day academic conference organized by the Department of Communication Studies at Mount Carmel (Deemed to be University). The Political Influencer: This conference is our attempt to examine this new subject outside their preferred habitat o",
+      "relevance": "Automatically surfaced as a likely RCID fit across Communication, Digital Humanities / Design, Art / Media Practice."
+    },
+    {
+      "title": "British Literature, pre-1660 (Due 11/1 for CEA 2027: Apr. 1-3)",
+      "source": "CFPList",
+      "sourceUrl": "https://www.cfplist.com/CFP/50383",
+      "type": "Conference CFP",
+      "deadlineType": "ABSTRACT",
+      "deadline": "2026-12-12",
+      "eventDate": "2027-04-01",
+      "location": "St. Louis, MO · College English Association (CEA)",
+      "status": "open",
+      "priority": "medium",
+      "confidence": "medium",
+      "score": 30,
+      "fields": [
+        "Technical Communication"
+      ],
+      "excerpt": "Call for Papers: British Literature, pre-1600 at CEA 2027 Apr. 1-3, 2027 | St. Louis, Missouri The Westin St. Louis Hotel https://cea-web.org/the-conference-hotel The College English Association, a gathering of sc",
+      "fullDescription": "Call for Papers: British Literature, pre-1600 at CEA 2027 Apr. 1-3, 2027 | St. Louis, Missouri The Westin St. Louis Hotel https://cea-web.org/the-conference-hotel The College English Association, a gathering of sc",
+      "relevance": "Automatically surfaced as a possible RCID fit across Technical Communication."
+    },
+    {
+      "title": "Call for Papers: Children’s and Young Adult Literature at CEA 2027",
+      "source": "CFPList",
+      "sourceUrl": "https://www.cfplist.com/CFP/50202",
+      "type": "Conference CFP",
+      "deadlineType": "ABSTRACT",
+      "deadline": "2026-12-12",
+      "eventDate": "2027-04-01",
+      "location": "St. Louis, Missouri · College English Association",
+      "status": "open",
+      "priority": "medium",
+      "confidence": "medium",
+      "score": 30,
+      "fields": [
+        "Technical Communication"
+      ],
+      "excerpt": "Call for Papers: [Children's and Young Adult Literature] at CEA 2027 Apr. 1-3, 2027 | St. Louis, Missouri The Westin St. Louis Hotel https://cea-web.org/the-conference-hotel The College English Association, a gathering of scholar-teach",
+      "fullDescription": "Call for Papers: [Children's and Young Adult Literature] at CEA 2027 Apr. 1-3, 2027 | St. Louis, Missouri The Westin St. Louis Hotel https://cea-web.org/the-conference-hotel The College English Association, a gathering of scholar-teach",
+      "relevance": "Automatically surfaced as a possible RCID fit across Technical Communication."
+    },
+    {
+      "title": "BIPOC & Asian American Literature (CEA 4/1-4/3/27)",
+      "source": "CFPList",
+      "sourceUrl": "https://www.cfplist.com/CFP/50201",
+      "type": "Conference CFP",
+      "deadlineType": "ABSTRACT",
+      "deadline": "2026-12-12",
+      "eventDate": "2027-04-01",
+      "location": "St. Louis, MO · College English Association (CEA)",
+      "status": "open",
+      "priority": "medium",
+      "confidence": "medium",
+      "score": 30,
+      "fields": [
+        "Technical Communication"
+      ],
+      "excerpt": "Call for Papers: BIPOC & Asian American Literature at CEA 2027 (4/1-4/3/27) Apr. 1-3, 2027 | St. Louis, Missouri The Westin St. Louis Hotel https://cea-web.org/the-conference-hotel The College English Association, a gather",
+      "fullDescription": "Call for Papers: BIPOC & Asian American Literature at CEA 2027 (4/1-4/3/27) Apr. 1-3, 2027 | St. Louis, Missouri The Westin St. Louis Hotel https://cea-web.org/the-conference-hotel The College English Association, a gather",
+      "relevance": "Automatically surfaced as a possible RCID fit across Technical Communication."
+    },
+    {
+      "title": "Call for Chapters: Rhetoric and Communication. Interdisciplinary Studies in the Humanities",
+      "source": "CFPList",
+      "sourceUrl": "https://www.cfplist.com/CFP/47101",
+      "type": "Edited Collection",
+      "deadlineType": "ABSTRACT",
+      "deadline": "2026-12-12",
+      "eventDate": "2027-03-31",
+      "location": "· University of Madeira",
+      "status": "open",
+      "priority": "medium",
+      "confidence": "medium",
+      "score": 30,
+      "fields": [
+        "Rhetoric",
+        "Communication",
+        "Publication",
+        "Art / Media Practice"
+      ],
+      "excerpt": "Call for Chapters Rhetoric and Communication. Interdisciplinary Studies in the Humanities The intersection of Rhetoric and Communication continues to attract the interest of many scholars, particularly within the",
+      "fullDescription": "Call for Chapters Rhetoric and Communication. Interdisciplinary Studies in the Humanities The intersection of Rhetoric and Communication continues to attract the interest of many scholars, particularly within the",
+      "relevance": "Automatically surfaced as a possible RCID fit across Rhetoric, Communication, Publication, Art / Media Practice."
     },
     {
       "title": "Imagining the Impossible Vol. 6: Immersion and Emergence in the Fantastic",
@@ -1272,6 +1210,28 @@
       "excerpt": "DH 2.0: Transdisciplinary Conversations on Digital Humanities A Hybrid International Conference organized by AIESR, Amity University, Noida Pre-Conference Workshops on 02 March 2027 Conference on 03-05 March 2027 (Online and In-Person)",
       "fullDescription": "DH 2.0: Transdisciplinary Conversations on Digital Humanities A Hybrid International Conference organized by AIESR, Amity University, Noida Pre-Conference Workshops on 02 March 2027 Conference on 03-05 March 2027 (Online and In-Person)",
       "relevance": "Automatically surfaced as a likely RCID fit across Digital Humanities / Design, Pedagogy."
+    },
+    {
+      "title": "UPCOMING DEADLINE: Graduate Symposium CFP: (De)Spatializing Sites: Art Out of Place",
+      "source": "CFPList",
+      "sourceUrl": "https://www.cfplist.com/CFP/51095",
+      "type": "Conference CFP",
+      "deadlineType": "ABSTRACT",
+      "deadline": "2026-12-21",
+      "eventDate": "2027-04-09",
+      "location": "Medford, MA · Tufts University, Department of the History of Art and Architecture",
+      "status": "open",
+      "priority": "medium",
+      "confidence": "medium",
+      "score": 38,
+      "fields": [
+        "Art / Media Practice",
+        "Film / Media",
+        "Theory"
+      ],
+      "excerpt": "Call for Papers: (De)Spatializing Sites: Art Out of Place | April 9, 2027 Graduate Student Symposium | Keynote Speaker: Josh T. Franco The Department of the History of Art and Architecture at Tufts University invites graduate students to submit paper proposals",
+      "fullDescription": "Call for Papers: (De)Spatializing Sites: Art Out of Place | April 9, 2027 Graduate Student Symposium | Keynote Speaker: Josh T. Franco The Department of the History of Art and Architecture at Tufts University invites graduate students to submit paper proposals",
+      "relevance": "Automatically surfaced as a likely RCID fit across Film / Media, Art / Media Practice."
     },
     {
       "title": "Call for Articles: A World for All, in the Making | Vox Legis 10.0",
@@ -4584,6 +4544,26 @@
       "relevance": "Automatically surfaced as a likely RCID fit across AI."
     },
     {
+      "title": "The Unnatural: Defying Norms, Disrupting Forms",
+      "source": "CFPList",
+      "sourceUrl": "https://www.cfplist.com/CFP/51076",
+      "type": "Conference CFP",
+      "deadlineType": "ABSTRACT",
+      "deadline": "2027-01-20",
+      "eventDate": "2027-04-02",
+      "location": "Binghamton, NY · Department of Comparative Literature - Binghamton University (SUNY)",
+      "status": "open",
+      "priority": "medium",
+      "confidence": "medium",
+      "score": 30,
+      "fields": [
+        "Art / Media Practice"
+      ],
+      "excerpt": "The Unnatural: Defying Norms, Disrupting Forms The 14th Graduate Conference In Literature, Politics, and Aesthetics Department of Comparative Literature, Binghamton University April 2 & 3, 2027 In person in Binghamton,",
+      "fullDescription": "The Unnatural: Defying Norms, Disrupting Forms The 14th Graduate Conference In Literature, Politics, and Aesthetics Department of Comparative Literature, Binghamton University April 2 & 3, 2027 In person in Binghamton,",
+      "relevance": "Automatically surfaced as a possible RCID fit across Art / Media Practice."
+    },
+    {
       "title": "CALL FOR SUBMISSIONS | The Soliloquist Journal | WINTER 2027 ISSUE",
       "source": "UPenn CFP",
       "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/109470",
@@ -5480,6 +5460,26 @@
       "excerpt": "CALL FOR PAPERS 6th INTERNATIONAL ONLINE CONFERENCE Media in America, America in Media 18-19 March 2027 Rhetoric of Herstories We invite the submission of abstracts for the 6th edition of the Media in America, America in Media inte",
       "fullDescription": "CALL FOR PAPERS 6th INTERNATIONAL ONLINE CONFERENCE Media in America, America in Media 18-19 March 2027 Rhetoric of Herstories We invite the submission of abstracts for the 6th edition of the Media in America, America in Media inte",
       "relevance": "Automatically surfaced as a likely RCID fit across Rhetoric, Communication."
+    },
+    {
+      "title": "Between Theology and Physiology: Religious, Secular, and Post-Secular Health Imaginaries in the Long Nineteenth Century",
+      "source": "UPenn CFP",
+      "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/110479",
+      "type": "Conference CFP",
+      "deadlineType": "Submission",
+      "deadline": "2027-02-15",
+      "eventDate": "2027-10-07",
+      "location": "Caroline Hildebrandt / Université Grenoble Alpes",
+      "status": "open",
+      "priority": "low",
+      "confidence": "high",
+      "score": 28,
+      "fields": [
+        "Interdisciplinary"
+      ],
+      "excerpt": "International conference Organization: Caroline Hildebrandt and Nicholas Manning Institut des langues et cultures d'Europe, Amérique, Afrique, Asie et Australie (ILCEA4); Grenoble Alpes Medical Humanities (GAMES); Institut Universitaire de France (IUF) Maison de la Création et de l’Innovation (MACI), Université Grenoble Alpes October 7 –8, 2027",
+      "fullDescription": "International conference Organization: Caroline Hildebrandt and Nicholas Manning Institut des langues et cultures d'Europe, Amérique, Afrique, Asie et Australie (ILCEA4); Grenoble Alpes Medical Humanities (GAMES); Institut Universitaire de France (IUF) Maison de la Création et de l’Innovation (MACI), Université Grenoble Alpes October 7 –8, 2027",
+      "relevance": "Automatically surfaced as a possible RCID fit across Interdisciplinary."
     }
   ]
 }
