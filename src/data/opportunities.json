@@ -1,34 +1,13 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "items": [
-    {
-      "title": "Apply to ToyLab, A Toy Scholar's Incubator",
-      "source": "UPenn CFP",
-      "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/109842",
-      "type": "CFP",
-      "deadlineType": "Submission",
-      "deadline": "2026-12-12",
-      "eventDate": "",
-      "location": "Jonathan Alexandratos/ToyLab",
-      "status": "open",
-      "priority": "high",
-      "confidence": "high",
-      "score": 50,
-      "fields": [
-        "Film / Media",
-        "Theory"
-      ],
-      "excerpt": "ToyLab , a new scholarly incubator for academic papers about toys, seeks a group of 3-4 scholars interested in meeting once a month via Zoom for six months (Feb.-July 2027) via zoom in order to workshop, brainstorm, and revise academic papers that revolve around the analysis of toys, toy culture, toy history, and their intersections with other branches of...",
-      "fullDescription": "ToyLab , a new scholarly incubator for academic papers about toys, seeks a group of 3-4 scholars interested in meeting once a month via Zoom for six months (Feb.-July 2027) via zoom in order to workshop, brainstorm, and revise academic papers that revolve around the analysis of toys, toy culture, toy history, and their intersections with other branches of scholarly theory. Each meeting would last two hours, and would take place on the following Sundays, during the following times, all in Eastern (U.S.) time: Sun. Feb. 7 - 4:30-6:30pm Sun. Mar. 14 - 4:30-6:30pm Sun. Apr. 4 - 4:30-6:30pm Sun. May 2 - 4:30-6:30pm Sun. Jun. 6 - 4:30-6:30pm",
-      "relevance": "Automatically surfaced as a strong RCID fit across Film / Media, Theory."
-    },
     {
       "title": "The Political Influencer: Practices, Mediation and Effects in Digital Spaces",
       "source": "CFPList",
       "sourceUrl": "https://www.cfplist.com/CFP/50937",
       "type": "Conference CFP",
       "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-12",
+      "deadline": "2026-12-13",
       "eventDate": "2027-01-18",
       "location": "Bangalore · Mount Carmel(Deemed to be University)",
       "status": "open",
@@ -50,7 +29,7 @@
       "sourceUrl": "https://www.cfplist.com/CFP/50383",
       "type": "Conference CFP",
       "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-12",
+      "deadline": "2026-12-13",
       "eventDate": "2027-04-01",
       "location": "St. Louis, MO · College English Association (CEA)",
       "status": "open",
@@ -70,7 +49,7 @@
       "sourceUrl": "https://www.cfplist.com/CFP/50202",
       "type": "Conference CFP",
       "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-12",
+      "deadline": "2026-12-13",
       "eventDate": "2027-04-01",
       "location": "St. Louis, Missouri · College English Association",
       "status": "open",
@@ -90,7 +69,7 @@
       "sourceUrl": "https://www.cfplist.com/CFP/50201",
       "type": "Conference CFP",
       "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-12",
+      "deadline": "2026-12-13",
       "eventDate": "2027-04-01",
       "location": "St. Louis, MO · College English Association (CEA)",
       "status": "open",
@@ -110,7 +89,7 @@
       "sourceUrl": "https://www.cfplist.com/CFP/47101",
       "type": "Edited Collection",
       "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-12",
+      "deadline": "2026-12-13",
       "eventDate": "2027-03-31",
       "location": "· University of Madeira",
       "status": "open",
@@ -126,26 +105,6 @@
       "excerpt": "Call for Chapters Rhetoric and Communication. Interdisciplinary Studies in the Humanities The intersection of Rhetoric and Communication continues to attract the interest of many scholars, particularly within the",
       "fullDescription": "Call for Chapters Rhetoric and Communication. Interdisciplinary Studies in the Humanities The intersection of Rhetoric and Communication continues to attract the interest of many scholars, particularly within the",
       "relevance": "Automatically surfaced as a possible RCID fit across Rhetoric, Communication, Publication, Art / Media Practice."
-    },
-    {
-      "title": "Imagining the Impossible Vol. 6: Immersion and Emergence in the Fantastic",
-      "source": "CFPList",
-      "sourceUrl": "https://www.cfplist.com/CFP/50424",
-      "type": "CFP",
-      "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-12",
-      "eventDate": "2027-12-11",
-      "location": "· Imagining the Impossible: international journal for the fantastic in contemporary media",
-      "status": "open",
-      "priority": "medium",
-      "confidence": "medium",
-      "score": 30,
-      "fields": [
-        "Film / Media"
-      ],
-      "excerpt": "Volume 6: Immersion and Emergence in the Fantastic (Fall 2027) Immersion is a key concept in the fantastic. From the 3D worlds of Avatar to the in-depth lore of The Lord of the Rings, fantastic narratives thrive on the idea of immersing us in worlds so",
-      "fullDescription": "Volume 6: Immersion and Emergence in the Fantastic (Fall 2027) Immersion is a key concept in the fantastic. From the 3D worlds of Avatar to the in-depth lore of The Lord of the Rings, fantastic narratives thrive on the idea of immersing us in worlds so",
-      "relevance": "Automatically surfaced as a possible RCID fit across Film / Media."
     },
     {
       "title": "MELUS Roundtable: Toni Morrison and Speculative Memory: Reclamation, Archive, and Black Futures",
@@ -1297,6 +1256,28 @@
       "relevance": "Automatically surfaced as a strong RCID fit across Film / Media, Art / Media Practice."
     },
     {
+      "title": "UPCOMING DEADLINE: Graduate Symposium CFP: (De)Spatializing Sites: Art Out of Place",
+      "source": "CFPList",
+      "sourceUrl": "https://www.cfplist.com/CFP/51095",
+      "type": "Conference CFP",
+      "deadlineType": "ABSTRACT",
+      "deadline": "2026-12-22",
+      "eventDate": "2027-04-09",
+      "location": "Medford, MA · Tufts University, Department of the History of Art and Architecture",
+      "status": "open",
+      "priority": "medium",
+      "confidence": "medium",
+      "score": 38,
+      "fields": [
+        "Art / Media Practice",
+        "Film / Media",
+        "Theory"
+      ],
+      "excerpt": "Call for Papers: (De)Spatializing Sites: Art Out of Place | April 9, 2027 Graduate Student Symposium | Keynote Speaker: Josh T. Franco The Department of the History of Art and Architecture at Tufts University invites graduate students to submit paper proposals",
+      "fullDescription": "Call for Papers: (De)Spatializing Sites: Art Out of Place | April 9, 2027 Graduate Student Symposium | Keynote Speaker: Josh T. Franco The Department of the History of Art and Architecture at Tufts University invites graduate students to submit paper proposals",
+      "relevance": "Automatically surfaced as a likely RCID fit across Film / Media, Art / Media Practice."
+    },
+    {
       "title": "Call for Papers — Digital Culture and Education in the December 2026 IRP Issue",
       "source": "UPenn CFP",
       "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/110738",
@@ -1979,6 +1960,28 @@
       "relevance": "Automatically surfaced as a likely RCID fit across Digital Humanities / Design."
     },
     {
+      "title": "Serious Games for Language Learning in Educational Contexts (NWALLT 2027)",
+      "source": "CFPList",
+      "sourceUrl": "https://www.cfplist.com/CFP/50957",
+      "type": "Conference CFP",
+      "deadlineType": "ABSTRACT",
+      "deadline": "2026-12-31",
+      "eventDate": "2027-07-09",
+      "location": "Seattle, WA, USA · University of Washington",
+      "status": "open",
+      "priority": "medium",
+      "confidence": "medium",
+      "score": 34,
+      "fields": [
+        "Film / Media",
+        "Pedagogy",
+        "Art / Media Practice"
+      ],
+      "excerpt": "NWALLT 2027 invites individuals from all over the world to participate in this hybrid conference which will focus specifically on various types of serious games for language learning that are used in an educational context as part of a curriculum, whether inside or outside the",
+      "fullDescription": "NWALLT 2027 invites individuals from all over the world to participate in this hybrid conference which will focus specifically on various types of serious games for language learning that are used in an educational context as part of a curriculum, whether inside or outside the",
+      "relevance": "Automatically surfaced as a likely RCID fit across Film / Media, Pedagogy, Art / Media Practice."
+    },
+    {
       "title": "Media of Control Special Issue: Imagining Control",
       "source": "CFPList",
       "sourceUrl": "https://www.cfplist.com/CFP/50958",
@@ -2021,28 +2024,6 @@
       "excerpt": "We're inviting researchers and practitioners to submit original work on theatre, performance, arts management, and the creative industries. We're especially interested in articles that connect research to what happens onstage, behind the scenes, or in arts educatio",
       "fullDescription": "We're inviting researchers and practitioners to submit original work on theatre, performance, arts management, and the creative industries. We're especially interested in articles that connect research to what happens onstage, behind the scenes, or in arts educatio",
       "relevance": "Automatically surfaced as a likely RCID fit across Pedagogy, Publication, Art / Media Practice."
-    },
-    {
-      "title": "Serious Games for Language Learning in Educational Contexts (NWALLT 2027)",
-      "source": "CFPList",
-      "sourceUrl": "https://www.cfplist.com/CFP/50957",
-      "type": "Conference CFP",
-      "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-31",
-      "eventDate": "2027-07-09",
-      "location": "Seattle, WA, USA · University of Washington",
-      "status": "open",
-      "priority": "medium",
-      "confidence": "medium",
-      "score": 34,
-      "fields": [
-        "Film / Media",
-        "Pedagogy",
-        "Art / Media Practice"
-      ],
-      "excerpt": "NWALLT 2027 invites individuals from all over the world to participate in this hybrid conference which will focus specifically on various types of serious games for language learning that are used in an educational context as part of a curriculum, whether inside or outside the",
-      "fullDescription": "NWALLT 2027 invites individuals from all over the world to participate in this hybrid conference which will focus specifically on various types of serious games for language learning that are used in an educational context as part of a curriculum, whether inside or outside the",
-      "relevance": "Automatically surfaced as a likely RCID fit across Film / Media, Pedagogy, Art / Media Practice."
     },
     {
       "title": "Social Moments: A Student Journal of Social Relations",
@@ -2423,27 +2404,6 @@
       "relevance": "Automatically surfaced as a likely RCID fit across Digital Humanities / Design, Pedagogy."
     },
     {
-      "title": "Memory, Forgetting and Creating - 10th International Interdisciplinary Conference",
-      "source": "CFPList",
-      "sourceUrl": "https://www.cfplist.com/CFP/50856",
-      "type": "Conference CFP",
-      "deadlineType": "ABSTRACT",
-      "deadline": "2027-01-01",
-      "eventDate": "2027-01-21",
-      "location": "Gdansk/online · InMind Support",
-      "status": "open",
-      "priority": "medium",
-      "confidence": "medium",
-      "score": 38,
-      "fields": [
-        "Film / Media",
-        "Interdisciplinary"
-      ],
-      "excerpt": "Coference online (via Zoom) CFP: In our increasingly fast-paced societies, where information is abundant and its reception is superficial, human memory appears to be an endangered phenomenon. This is why we would like to take a closer look at t",
-      "fullDescription": "Coference online (via Zoom) CFP: In our increasingly fast-paced societies, where information is abundant and its reception is superficial, human memory appears to be an endangered phenomenon. This is why we would like to take a closer look at t",
-      "relevance": "Automatically surfaced as a likely RCID fit across Film / Media."
-    },
-    {
       "title": "Acta Ludologica (Vol. 10, No. 1, 2027)",
       "source": "CFPList",
       "sourceUrl": "https://www.cfplist.com/CFP/50061",
@@ -2466,6 +2426,27 @@
       "relevance": "Automatically surfaced as a likely RCID fit across Digital Humanities / Design, Pedagogy, Publication."
     },
     {
+      "title": "Memory, Forgetting and Creating - 10th International Interdisciplinary Conference",
+      "source": "CFPList",
+      "sourceUrl": "https://www.cfplist.com/CFP/50856",
+      "type": "Conference CFP",
+      "deadlineType": "ABSTRACT",
+      "deadline": "2027-01-01",
+      "eventDate": "2027-01-21",
+      "location": "Gdansk/online · InMind Support",
+      "status": "open",
+      "priority": "medium",
+      "confidence": "medium",
+      "score": 38,
+      "fields": [
+        "Film / Media",
+        "Interdisciplinary"
+      ],
+      "excerpt": "Coference online (via Zoom) CFP: In our increasingly fast-paced societies, where information is abundant and its reception is superficial, human memory appears to be an endangered phenomenon. This is why we would like to take a closer look at t",
+      "fullDescription": "Coference online (via Zoom) CFP: In our increasingly fast-paced societies, where information is abundant and its reception is superficial, human memory appears to be an endangered phenomenon. This is why we would like to take a closer look at t",
+      "relevance": "Automatically surfaced as a likely RCID fit across Film / Media."
+    },
+    {
       "title": "Claude McKay, ALA Conference, Chicago, May 26-29, 2027",
       "source": "UPenn CFP",
       "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/108654",
@@ -2484,28 +2465,6 @@
       "excerpt": "The Claude McKay Society (CMKS) plans to convene one or two panels at the American Literature Association 38th Annual Conference at the Westin Copley Place, Boston, May 26-29, 2027. CMKS seeks proposals on any aspect of McKay’s writing. The conference registration is $200, $125 for graduate students, independent scholars, and retired faculty (the ALA requ...",
       "fullDescription": "The Claude McKay Society (CMKS) plans to convene one or two panels at the American Literature Association 38th Annual Conference at the Westin Copley Place, Boston, May 26-29, 2027. CMKS seeks proposals on any aspect of McKay’s writing. The conference registration is $200, $125 for graduate students, independent scholars, and retired faculty (the ALA requires no membership fee). Contact Gary Holcomb, holcomb@ohio.edu by January 1st, 2027. Send a title, abstract, and brief biographical information.",
       "relevance": "Automatically surfaced as a likely RCID fit across Interdisciplinary."
-    },
-    {
-      "title": "Call for Papers by the Journal of The Faculty of Divinity of Dokuz Eylül University",
-      "source": "CFPList",
-      "sourceUrl": "https://www.cfplist.com/CFP/50833",
-      "type": "Journal CFP",
-      "deadlineType": "ABSTRACT",
-      "deadline": "2027-01-01",
-      "eventDate": "2028-01-01",
-      "location": "CFPList",
-      "status": "open",
-      "priority": "medium",
-      "confidence": "medium",
-      "score": 34,
-      "fields": [
-        "Theory",
-        "Publication",
-        "Art / Media Practice"
-      ],
-      "excerpt": "CALL FOR PAPERS Journal of The Faculty of Divinity of Dokuz Eylül University June 2027 Issue | International Call for English-Language Research Articles ISSN: 1303-3344 e-ISSN: 2717-8986 Submission Period: 1—30 January 2027",
-      "fullDescription": "CALL FOR PAPERS Journal of The Faculty of Divinity of Dokuz Eylül University June 2027 Issue | International Call for English-Language Research Articles ISSN: 1303-3344 e-ISSN: 2717-8986 Submission Period: 1—30 January 2027",
-      "relevance": "Automatically surfaced as a likely RCID fit across Theory, Publication, Art / Media Practice."
     },
     {
       "title": "Media of Control Special Issue: Imagining Control",
@@ -2550,6 +2509,28 @@
       "excerpt": "We're inviting researchers and practitioners to submit original work on theatre, performance, arts management, and the creative industries. We're especially interested in articles that connect research to what happens onstage, behind the scenes, or in arts educatio",
       "fullDescription": "We're inviting researchers and practitioners to submit original work on theatre, performance, arts management, and the creative industries. We're especially interested in articles that connect research to what happens onstage, behind the scenes, or in arts educatio",
       "relevance": "Automatically surfaced as a likely RCID fit across Pedagogy, Publication, Art / Media Practice."
+    },
+    {
+      "title": "Call for Papers by the Journal of The Faculty of Divinity of Dokuz Eylül University",
+      "source": "CFPList",
+      "sourceUrl": "https://www.cfplist.com/CFP/50833",
+      "type": "Journal CFP",
+      "deadlineType": "ABSTRACT",
+      "deadline": "2027-01-01",
+      "eventDate": "2028-01-01",
+      "location": "CFPList",
+      "status": "open",
+      "priority": "medium",
+      "confidence": "medium",
+      "score": 34,
+      "fields": [
+        "Theory",
+        "Publication",
+        "Art / Media Practice"
+      ],
+      "excerpt": "CALL FOR PAPERS Journal of The Faculty of Divinity of Dokuz Eylül University June 2027 Issue | International Call for English-Language Research Articles ISSN: 1303-3344 e-ISSN: 2717-8986 Submission Period: 1—30 January 2027",
+      "fullDescription": "CALL FOR PAPERS Journal of The Faculty of Divinity of Dokuz Eylül University June 2027 Issue | International Call for English-Language Research Articles ISSN: 1303-3344 e-ISSN: 2717-8986 Submission Period: 1—30 January 2027",
+      "relevance": "Automatically surfaced as a likely RCID fit across Theory, Publication, Art / Media Practice."
     },
     {
       "title": "Social Moments: A Student Journal of Social Relations",
@@ -4584,6 +4565,26 @@
       "relevance": "Automatically surfaced as a possible RCID fit across Publication."
     },
     {
+      "title": "The Unnatural: Defying Norms, Disrupting Forms",
+      "source": "CFPList",
+      "sourceUrl": "https://www.cfplist.com/CFP/51076",
+      "type": "Conference CFP",
+      "deadlineType": "ABSTRACT",
+      "deadline": "2027-01-21",
+      "eventDate": "2027-04-02",
+      "location": "Binghamton, NY · Department of Comparative Literature - Binghamton University (SUNY)",
+      "status": "open",
+      "priority": "medium",
+      "confidence": "medium",
+      "score": 30,
+      "fields": [
+        "Art / Media Practice"
+      ],
+      "excerpt": "The Unnatural: Defying Norms, Disrupting Forms The 14th Graduate Conference In Literature, Politics, and Aesthetics Department of Comparative Literature, Binghamton University April 2 & 3, 2027 In person in Binghamton,",
+      "fullDescription": "The Unnatural: Defying Norms, Disrupting Forms The 14th Graduate Conference In Literature, Politics, and Aesthetics Department of Comparative Literature, Binghamton University April 2 & 3, 2027 In person in Binghamton,",
+      "relevance": "Automatically surfaced as a possible RCID fit across Art / Media Practice."
+    },
+    {
       "title": "Alice Cary and the (Re-) Making of American Literature (Alice Cary Society Roundtable @ ALA 2027)",
       "source": "UPenn CFP",
       "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/110945",
@@ -5315,6 +5316,27 @@
       "relevance": "Automatically surfaced as a likely RCID fit across Art / Media Practice."
     },
     {
+      "title": "Media of Control Special Issue - Silicon Valley: Discourses, Practices, Products",
+      "source": "CFPList",
+      "sourceUrl": "https://www.cfplist.com/CFP/50985",
+      "type": "Journal CFP",
+      "deadlineType": "ABSTRACT",
+      "deadline": "2027-02-01",
+      "eventDate": "2027-04-15",
+      "location": "CFPList",
+      "status": "open",
+      "priority": "medium",
+      "confidence": "medium",
+      "score": 38,
+      "fields": [
+        "Film / Media",
+        "Publication"
+      ],
+      "excerpt": "This special issue of Medien der Kontrolle | Media of Control aims to investigate Silicon Valley as one of the most important producers of and advocates for media of control in the current moment. Where Silicon Valley originally referred to a specific region in Northe",
+      "fullDescription": "This special issue of Medien der Kontrolle | Media of Control aims to investigate Silicon Valley as one of the most important producers of and advocates for media of control in the current moment. Where Silicon Valley originally referred to a specific region in Northe",
+      "relevance": "Automatically surfaced as a likely RCID fit across Film / Media, Publication."
+    },
+    {
       "title": "The Robert H. N. Ho Family Foundation New Professorships in Buddhist Studies",
       "source": "ACLS",
       "sourceUrl": "https://www.acls.org/competitions-and-deadlines/",
@@ -5335,12 +5357,54 @@
       "relevance": "Automatically surfaced as a likely RCID fit across Funding."
     },
     {
+      "title": "Glamouring, Grooming and Dark Ideologies in the Vampire Milieu - A collection",
+      "source": "CFPList",
+      "sourceUrl": "https://www.cfplist.com/CFP/50997",
+      "type": "Edited Collection",
+      "deadlineType": "ABSTRACT",
+      "deadline": "2027-02-01",
+      "eventDate": "2028-01-31",
+      "location": "N/A · Teresa Cutler-Broyles",
+      "status": "open",
+      "priority": "medium",
+      "confidence": "medium",
+      "score": 30,
+      "fields": [
+        "Film / Media",
+        "Publication"
+      ],
+      "excerpt": "Glamouring, Grooming and Dark Ideologies in the Vampire Milieu A collection We are thrilled to announce that we are looking for chapter abstracts for an edited collection titled Glamouring, Grooming and Dark Ideologies in the Vampire Milieu. Originally conceive",
+      "fullDescription": "Glamouring, Grooming and Dark Ideologies in the Vampire Milieu A collection We are thrilled to announce that we are looking for chapter abstracts for an edited collection titled Glamouring, Grooming and Dark Ideologies in the Vampire Milieu. Originally conceive",
+      "relevance": "Automatically surfaced as a possible RCID fit across Film / Media, Publication."
+    },
+    {
       "title": "The Handbook of Witchcraft and Sorcery",
       "source": "CFPList",
       "sourceUrl": "https://www.cfplist.com/CFP/50918",
       "type": "Edited Collection",
       "deadlineType": "ABSTRACT",
       "deadline": "2027-02-01",
+      "eventDate": "2027-09-01",
+      "location": "N/A · N/A",
+      "status": "open",
+      "priority": "medium",
+      "confidence": "medium",
+      "score": 30,
+      "fields": [
+        "Film / Media",
+        "Publication"
+      ],
+      "excerpt": "Call for Book Chapters: The Handbook of Witchcraft and Sorcery Volume Editors: Assoc. Prof. Cenk Tan (Pamukkale University, Türkiye) Assoc. Prof. Milena &Scaron;kobo (Sinergija University, Bosnia and Herzegovina) Assoc. Prof. Nazan Y?ld?z &Cce",
+      "fullDescription": "Call for Book Chapters: The Handbook of Witchcraft and Sorcery Volume Editors: Assoc. Prof. Cenk Tan (Pamukkale University, Türkiye) Assoc. Prof. Milena &Scaron;kobo (Sinergija University, Bosnia and Herzegovina) Assoc. Prof. Nazan Y?ld?z &Cce",
+      "relevance": "Automatically surfaced as a possible RCID fit across Film / Media, Publication."
+    },
+    {
+      "title": "The Handbook of Witchcraft and Sorcery",
+      "source": "CFPList",
+      "sourceUrl": "https://www.cfplist.com/CFP/50918",
+      "type": "Edited Collection",
+      "deadlineType": "ABSTRACT",
+      "deadline": "2027-02-02",
       "eventDate": "2027-09-01",
       "location": "N/A · N/A",
       "status": "open",
@@ -5378,6 +5442,28 @@
       "relevance": "Automatically surfaced as a likely RCID fit across Theory, Pedagogy, Art / Media Practice."
     },
     {
+      "title": "Call for Proposals: NIVA Spring Virtual Conference (online, February 12-14, 2027)",
+      "source": "CFPList",
+      "sourceUrl": "https://www.cfplist.com/CFP/51040",
+      "type": "Conference CFP",
+      "deadlineType": "ABSTRACT",
+      "deadline": "2027-02-06",
+      "eventDate": "2027-02-12",
+      "location": "Online · New International Virtual Association (NIVA)",
+      "status": "open",
+      "priority": "medium",
+      "confidence": "medium",
+      "score": 42,
+      "fields": [
+        "Theory",
+        "Art / Media Practice",
+        "Pedagogy"
+      ],
+      "excerpt": "The New International Virtual Association (NIVA) invites proposals from faculty, graduate students and independent scholars in all disciplines for its Spring Virtual Conference, held live online February 12-14, 2027. Proposals in literature, history, philosophy, the arts and h",
+      "fullDescription": "The New International Virtual Association (NIVA) invites proposals from faculty, graduate students and independent scholars in all disciplines for its Spring Virtual Conference, held live online February 12-14, 2027. Proposals in literature, history, philosophy, the arts and h",
+      "relevance": "Automatically surfaced as a likely RCID fit across Theory, Pedagogy, Art / Media Practice."
+    },
+    {
       "title": "Postcolonial Futures, Artificial Intelligence, and the Decolonization of Knowledge",
       "source": "UPenn CFP",
       "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/110598",
@@ -5398,88 +5484,6 @@
       "excerpt": "PSA Newsletter #36 Postcolonial Futures, Artificial Intelligence, and the Decolonization of Knowledge Artificial intelligence has rapidly emerged as one of the defining technologies of the twenty-first century. Celebrated by some as a transformative force for innovation and global connectivity, AI has simultaneously intensified concerns about surveillance...",
       "fullDescription": "PSA Newsletter #36 Postcolonial Futures, Artificial Intelligence, and the Decolonization of Knowledge Artificial intelligence has rapidly emerged as one of the defining technologies of the twenty-first century. Celebrated by some as a transformative force for innovation and global connectivity, AI has simultaneously intensified concerns about surveillance, extractive capitalism, environmental degradation, algorithmic bias, labor exploitation, and the consolidation of power within a small number of transnational corporations. These concerns are particularly urgent from a postcolonial perspective.",
       "relevance": "Automatically surfaced as a strong RCID fit across AI, Digital Humanities / Design, Art / Media Practice."
-    },
-    {
-      "title": "CFP- Trivial Cinema (Edited Collection)",
-      "source": "UPenn CFP",
-      "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/110627",
-      "type": "Edited Collection",
-      "deadlineType": "Submission",
-      "deadline": "2027-02-15",
-      "eventDate": "2028-02-15",
-      "location": "Noha Atef",
-      "status": "open",
-      "priority": "high",
-      "confidence": "high",
-      "score": 54,
-      "fields": [
-        "Film / Media",
-        "Publication"
-      ],
-      "excerpt": "Every cinema produces films that leave no mark on its history. Critics do not praise them and audiences do not celebrate them. People watch them to pass the time, or laugh at their shortcomings. Arabic film discourse, for example, calls such a film al-film al-hābiṭ (literally \"the descending film\"). This collection proposes trivial cinema as a term for th...",
-      "fullDescription": "Every cinema produces films that leave no mark on its history. Critics do not praise them and audiences do not celebrate them. People watch them to pass the time, or laugh at their shortcomings. Arabic film discourse, for example, calls such a film al-film al-hābiṭ (literally \"the descending film\"). This collection proposes trivial cinema as a term for this global phenomenon.",
-      "relevance": "Automatically surfaced as a strong RCID fit across Film / Media, Publication."
-    },
-    {
-      "title": "Linguistic Imaginairies in Cinema: Knowledge, Practice and Politics",
-      "source": "CFPList",
-      "sourceUrl": "https://www.cfplist.com/CFP/50999",
-      "type": "CFP",
-      "deadlineType": "ABSTRACT",
-      "deadline": "2027-02-15",
-      "eventDate": "2028-02-15",
-      "location": "N/A · Regards (USJ Journals)",
-      "status": "open",
-      "priority": "medium",
-      "confidence": "medium",
-      "score": 42,
-      "fields": [
-        "Film / Media"
-      ],
-      "excerpt": "Call for Papers — Regards, Issue No. 39, Forthcoming March 2028 Linguistic Imaginairies in Cinema: Knowledge, Practice and Politics Parallel to the exponential growth of Translation Studies since the 1990s, audiovisual tr",
-      "fullDescription": "Call for Papers — Regards, Issue No. 39, Forthcoming March 2028 Linguistic Imaginairies in Cinema: Knowledge, Practice and Politics Parallel to the exponential growth of Translation Studies since the 1990s, audiovisual tr",
-      "relevance": "Automatically surfaced as a likely RCID fit across Film / Media."
-    },
-    {
-      "title": "6th International Online Conference Media in America, America in Media: Rhetoric of Herstories",
-      "source": "CFPList",
-      "sourceUrl": "https://www.cfplist.com/CFP/50765",
-      "type": "Conference CFP",
-      "deadlineType": "ABSTRACT",
-      "deadline": "2027-02-15",
-      "eventDate": "2027-03-18",
-      "location": "online · Maria Curie-Sk?odowska University and John Paul II Catholic University of Lublin, Poland",
-      "status": "open",
-      "priority": "medium",
-      "confidence": "medium",
-      "score": 34,
-      "fields": [
-        "Rhetoric",
-        "Communication"
-      ],
-      "excerpt": "CALL FOR PAPERS 6th INTERNATIONAL ONLINE CONFERENCE Media in America, America in Media 18-19 March 2027 Rhetoric of Herstories We invite the submission of abstracts for the 6th edition of the Media in America, America in Media inte",
-      "fullDescription": "CALL FOR PAPERS 6th INTERNATIONAL ONLINE CONFERENCE Media in America, America in Media 18-19 March 2027 Rhetoric of Herstories We invite the submission of abstracts for the 6th edition of the Media in America, America in Media inte",
-      "relevance": "Automatically surfaced as a likely RCID fit across Rhetoric, Communication."
-    },
-    {
-      "title": "Between Theology and Physiology: Religious, Secular, and Post-Secular Health Imaginaries in the Long Nineteenth Century",
-      "source": "UPenn CFP",
-      "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/110479",
-      "type": "Conference CFP",
-      "deadlineType": "Submission",
-      "deadline": "2027-02-15",
-      "eventDate": "2027-10-07",
-      "location": "Caroline Hildebrandt / Université Grenoble Alpes",
-      "status": "open",
-      "priority": "low",
-      "confidence": "high",
-      "score": 28,
-      "fields": [
-        "Interdisciplinary"
-      ],
-      "excerpt": "International conference Organization: Caroline Hildebrandt and Nicholas Manning Institut des langues et cultures d'Europe, Amérique, Afrique, Asie et Australie (ILCEA4); Grenoble Alpes Medical Humanities (GAMES); Institut Universitaire de France (IUF) Maison de la Création et de l’Innovation (MACI), Université Grenoble Alpes October 7 –8, 2027",
-      "fullDescription": "International conference Organization: Caroline Hildebrandt and Nicholas Manning Institut des langues et cultures d'Europe, Amérique, Afrique, Asie et Australie (ILCEA4); Grenoble Alpes Medical Humanities (GAMES); Institut Universitaire de France (IUF) Maison de la Création et de l’Innovation (MACI), Université Grenoble Alpes October 7 –8, 2027",
-      "relevance": "Automatically surfaced as a possible RCID fit across Interdisciplinary."
     }
   ]
 }
