@@ -1,233 +1,13 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "items": [
-    {
-      "title": "Media Fields 10th Conference 2027 Call for Papers: Survey",
-      "source": "UPenn CFP",
-      "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/110257",
-      "type": "Journal CFP",
-      "deadlineType": "Submission",
-      "deadline": "2026-12-15",
-      "eventDate": "",
-      "location": "Media Fields Journal",
-      "status": "open",
-      "priority": "high",
-      "confidence": "high",
-      "score": 66,
-      "fields": [
-        "Film / Media",
-        "Digital Humanities / Design",
-        "Publication"
-      ],
-      "excerpt": "Call for Papers: Media Fields X Conference Survey Film and Media Studies, University of California, Santa Barbara April 8th and 9th, 2027 Submission deadline : Dec 15, 2026 Keynote speakers: Brian Jacobson and Hillary Mushkin (California Institute of Technology)",
-      "fullDescription": "Call for Papers: Media Fields X Conference Survey Film and Media Studies, University of California, Santa Barbara April 8th and 9th, 2027 Submission deadline : Dec 15, 2026 Keynote speakers: Brian Jacobson and Hillary Mushkin (California Institute of Technology)",
-      "relevance": "Automatically surfaced as a strong RCID fit across Film / Media, Digital Humanities / Design, Publication."
-    },
-    {
-      "title": "CFP: Oxford, UK – Teaching & Research 2027: Understanding the Modern Academy",
-      "source": "UPenn CFP",
-      "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/109121",
-      "type": "Journal CFP",
-      "deadlineType": "Submission",
-      "deadline": "2026-12-15",
-      "eventDate": "",
-      "location": "Architecture Media Politics Society Research",
-      "status": "open",
-      "priority": "high",
-      "confidence": "high",
-      "score": 66,
-      "fields": [
-        "AI",
-        "Digital Humanities / Design",
-        "Pedagogy",
-        "Publication",
-        "Art / Media Practice"
-      ],
-      "excerpt": "Set in historic Oxford, UK, this interdisciplinary conference explores teaching, learning and practices in a time of rapid changes in academia the world over. From AI and digital learning to studio teaching, community engagement and student support, it examines education in the modern academy. Oxford’s centuries-old academic traditions, renowned colleges...",
-      "fullDescription": "Set in historic Oxford, UK, this interdisciplinary conference explores teaching, learning and practices in a time of rapid changes in academia the world over. From AI and digital learning to studio teaching, community engagement and student support, it examines education in the modern academy. Oxford’s centuries-old academic traditions, renowned colleges and vibrant intellectual life provide a fitting context for the debates it outlines. Bringing together diverse disciplines, the conference will showcase innovative and best practice pedagogy globally. Part of the international Focus on Pedagogy Series. Books by Routledge | Journal Special Issue by UCL Press",
-      "relevance": "Automatically surfaced as a strong RCID fit across AI, Digital Humanities / Design, Pedagogy, Publication, Art / Media Practice."
-    },
-    {
-      "title": "Call for Chapters: Cinematography and Aesthetics in Independent Digital Cinema",
-      "source": "UPenn CFP",
-      "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/110736",
-      "type": "Edited Collection",
-      "deadlineType": "Submission",
-      "deadline": "2026-12-15",
-      "eventDate": "",
-      "location": "Dr. Nithin Kalorth / Bahrain `Polytechnic",
-      "status": "open",
-      "priority": "high",
-      "confidence": "high",
-      "score": 62,
-      "fields": [
-        "Film / Media",
-        "Digital Humanities / Design",
-        "Publication",
-        "Art / Media Practice"
-      ],
-      "excerpt": "While studio supported blockbusters rely on expansive budgets, high-end cinema packages, and extensive technical crews, independent filmmaking continues to grow within the creative space of material and financial constraint. Far from acting merely as a limitation, budget restrictions, tight shooting schedules, and skeletal crew structures frequently serve...",
-      "fullDescription": "While studio supported blockbusters rely on expansive budgets, high-end cinema packages, and extensive technical crews, independent filmmaking continues to grow within the creative space of material and financial constraint. Far from acting merely as a limitation, budget restrictions, tight shooting schedules, and skeletal crew structures frequently serve as catalysts for radical visual invention. In low-budget contexts, the inability to control every aspect of a set forces filmmakers to turn everyday challenges into distinctive aesthetic styles which based on natural light, guerrilla camera setups, to articulate narrative depth.",
-      "relevance": "Automatically surfaced as a strong RCID fit across Film / Media, Digital Humanities / Design, Publication, Art / Media Practice."
-    },
-    {
-      "title": "The Ghost in the Machine Learns to Speak for the Dead: AI, Rhetorical Resurrection, the the Injustice of Synthetic Voice",
-      "source": "UPenn CFP",
-      "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/108579",
-      "type": "Edited Collection",
-      "deadlineType": "Submission",
-      "deadline": "2026-12-15",
-      "eventDate": "2027-02-10",
-      "location": "University of Memphis",
-      "status": "open",
-      "priority": "high",
-      "confidence": "high",
-      "score": 62,
-      "fields": [
-        "Rhetoric",
-        "AI",
-        "Publication",
-        "Technical Communication",
-        "Digital Humanities / Design"
-      ],
-      "excerpt": "CALL FOR CHAPTER PROPOSAL The Ghost in the Machine Learns to Speak for the Dead: AI, Rhetorical Resurrection, the Injustice of Synthetic Voice An edited Collection, edited by Shiva Hari Mainaly, PhD, University of Memphis Abstracts due December 15, 2026 The Dead are Speaking. Who Gave Them Their Words?",
-      "fullDescription": "CALL FOR CHAPTER PROPOSAL The Ghost in the Machine Learns to Speak for the Dead: AI, Rhetorical Resurrection, the Injustice of Synthetic Voice An edited Collection, edited by Shiva Hari Mainaly, PhD, University of Memphis Abstracts due December 15, 2026 The Dead are Speaking. Who Gave Them Their Words?",
-      "relevance": "Automatically surfaced as a strong RCID fit across Rhetoric, AI, Digital Humanities / Design, Publication."
-    },
-    {
-      "title": "Angelaki Theme Issue: Baudrillard Reconsidered (Call for Abstracts)",
-      "source": "UPenn CFP",
-      "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/108943",
-      "type": "Journal CFP",
-      "deadlineType": "Submission",
-      "deadline": "2026-12-15",
-      "eventDate": "",
-      "location": "Angelaki: Journal of the Theoretical Humanities",
-      "status": "open",
-      "priority": "high",
-      "confidence": "high",
-      "score": 58,
-      "fields": [
-        "Digital Humanities / Design",
-        "Theory",
-        "Publication",
-        "Art / Media Practice"
-      ],
-      "excerpt": "CALL FOR ABSTRACTS: BAUDRILLARD RECONSIDERED This journal collection (c. 90,000 words) will be published as a theme issue of Angelaki: Journal of the Theoretical Humanities in January 2029 (34.1). Angelaki (established 1993, based in Oxford, UK) is an internationally known journal of European philosophy and literary and cultural theory and criticism publi...",
-      "fullDescription": "CALL FOR ABSTRACTS: BAUDRILLARD RECONSIDERED This journal collection (c. 90,000 words) will be published as a theme issue of Angelaki: Journal of the Theoretical Humanities in January 2029 (34.1). Angelaki (established 1993, based in Oxford, UK) is an internationally known journal of European philosophy and literary and cultural theory and criticism published by Routledge. Since 2025 the journal is online only. Open access material allowing, all Angelaki theme issues are considered for publication as books in the Angelaki: New Work in the Theoretical Humanities series. 2025: 160,000 full-article downloads.",
-      "relevance": "Automatically surfaced as a strong RCID fit across Digital Humanities / Design, Theory, Publication, Art / Media Practice."
-    },
-    {
-      "title": "Performing the Past, Witnessing (for) the Future: Memory in the Posthumanist Era",
-      "source": "UPenn CFP",
-      "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/108170",
-      "type": "Conference CFP",
-      "deadlineType": "Submission",
-      "deadline": "2026-12-15",
-      "eventDate": "",
-      "location": "Wilfrid Laurier University - Department of English and Film Studies, and Futures of Memory",
-      "status": "open",
-      "priority": "high",
-      "confidence": "high",
-      "score": 58,
-      "fields": [
-        "Film / Media",
-        "Digital Humanities / Design",
-        "Art / Media Practice"
-      ],
-      "excerpt": "CFP for Futures of Memory Conference 2027 Performing the Past, Witnessing (for) the Future: Memory in the Posthumanist Era",
-      "fullDescription": "CFP for Futures of Memory Conference 2027 Performing the Past, Witnessing (for) the Future: Memory in the Posthumanist Era",
-      "relevance": "Automatically surfaced as a strong RCID fit across Film / Media, Digital Humanities / Design, Art / Media Practice."
-    },
-    {
-      "title": "CFP: TECHGNOSIS, Critical Themes 2027 (Graduate Student Conference)",
-      "source": "UPenn CFP",
-      "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/109205",
-      "type": "Conference CFP",
-      "deadlineType": "Submission",
-      "deadline": "2026-12-15",
-      "eventDate": "2027-03-26",
-      "location": "Critical Themes in Media Studies (The New School)",
-      "status": "open",
-      "priority": "high",
-      "confidence": "high",
-      "score": 54,
-      "fields": [
-        "Theory",
-        "Interdisciplinary"
-      ],
-      "excerpt": "Critical Themes 2027 Call For Papers / Submit here Graduate Student Conference @ MA Media Studies, The New School Tech-gnosis | March 26-27, 2027 KEYNOTE SPEAKERS: Luciana Parisi (Duke University), Zach Blas (University of Toronto) “Belief is the wound that knowledge heals.” ― Ursula K. Le Guin",
-      "fullDescription": "Critical Themes 2027 Call For Papers / Submit here Graduate Student Conference @ MA Media Studies, The New School Tech-gnosis | March 26-27, 2027 KEYNOTE SPEAKERS: Luciana Parisi (Duke University), Zach Blas (University of Toronto) “Belief is the wound that knowledge heals.” ― Ursula K. Le Guin",
-      "relevance": "Automatically surfaced as a strong RCID fit across Theory."
-    },
-    {
-      "title": "TIMES: Temporality, Interpretation, Meaning, Evolution and Society",
-      "source": "UPenn CFP",
-      "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/109708",
-      "type": "Conference CFP",
-      "deadlineType": "Submission",
-      "deadline": "2026-12-15",
-      "eventDate": "2027-05-21",
-      "location": "University of Gdańsk",
-      "status": "open",
-      "priority": "high",
-      "confidence": "high",
-      "score": 50,
-      "fields": [
-        "Digital Humanities / Design"
-      ],
-      "excerpt": "International Conference on Language, Culture, Media and Temporal Meaning Dates: 21-22 May 2027 Venue: Faculty of Languages - Institute of English and American Studies, University of Gdańsk",
-      "fullDescription": "International Conference on Language, Culture, Media and Temporal Meaning Dates: 21-22 May 2027 Venue: Faculty of Languages - Institute of English and American Studies, University of Gdańsk",
-      "relevance": "Automatically surfaced as a strong RCID fit across Digital Humanities / Design."
-    },
-    {
-      "title": "Rethinking AI in Post-Secondary Language and Culture Teaching and Learning: Pedagogy, Coloniality, and Epistemic Futures",
-      "source": "UPenn CFP",
-      "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/110147",
-      "type": "Conference CFP",
-      "deadlineType": "Submission",
-      "deadline": "2026-12-15",
-      "eventDate": "2027-04-01",
-      "location": "Centre for Research on Language and Culture Contact (Glendon College, York University)",
-      "status": "open",
-      "priority": "medium",
-      "confidence": "high",
-      "score": 46,
-      "fields": [
-        "AI",
-        "Pedagogy"
-      ],
-      "excerpt": "International Conference Rethinking AI in Post-Secondary Language and Culture Teaching and Learning: Pedagogy, Coloniality, and Epistemic Futures April 1–2, 2027 Centre for Research on Language and Culture Contact ( www.yorku.ca/glendon/research-centres/crlcc/ ) Glendon College - York University (Toronto, Canada)",
-      "fullDescription": "International Conference Rethinking AI in Post-Secondary Language and Culture Teaching and Learning: Pedagogy, Coloniality, and Epistemic Futures April 1–2, 2027 Centre for Research on Language and Culture Contact ( www.yorku.ca/glendon/research-centres/crlcc/ ) Glendon College - York University (Toronto, Canada)",
-      "relevance": "Automatically surfaced as a likely RCID fit across AI, Pedagogy."
-    },
-    {
-      "title": "**DEADLINE EXTENDED** “Across Time and Space” - Stony Brook University English/WGSS CFP, New York Graduate Conference",
-      "source": "UPenn CFP",
-      "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/109238",
-      "type": "Conference CFP",
-      "deadlineType": "Submission",
-      "deadline": "2026-12-15",
-      "eventDate": "2027-02-26",
-      "location": "Stony Brook University",
-      "status": "open",
-      "priority": "medium",
-      "confidence": "high",
-      "score": 46,
-      "fields": [
-        "Art / Media Practice"
-      ],
-      "excerpt": "Stony Brook University’s English Graduate Department, in collaboration with the Women’s, Gender, & Sexuality Studies Department, invites abstracts and proposals from current graduate students and independent scholars across different disciplines and theoretical backgrounds for its annual spring conference on Friday, Feb. 26, 2027, at Stony Brook Universit...",
-      "fullDescription": "Stony Brook University’s English Graduate Department, in collaboration with the Women’s, Gender, & Sexuality Studies Department, invites abstracts and proposals from current graduate students and independent scholars across different disciplines and theoretical backgrounds for its annual spring conference on Friday, Feb. 26, 2027, at Stony Brook University in Stony Brook, NY. This year’s conference theme is “Across Time and Space.”",
-      "relevance": "Automatically surfaced as a likely RCID fit across Art / Media Practice."
-    },
     {
       "title": "The Political Influencer: Practices, Mediation and Effects in Digital Spaces",
       "source": "CFPList",
       "sourceUrl": "https://www.cfplist.com/CFP/50937",
       "type": "Conference CFP",
       "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-15",
+      "deadline": "2026-12-16",
       "eventDate": "2027-01-18",
       "location": "Bangalore · Mount Carmel(Deemed to be University)",
       "status": "open",
@@ -244,211 +24,6 @@
       "relevance": "Automatically surfaced as a likely RCID fit across Communication, Digital Humanities / Design, Art / Media Practice."
     },
     {
-      "title": "British Literature, pre-1660 (Due 11/1 for CEA 2027: Apr. 1-3)",
-      "source": "CFPList",
-      "sourceUrl": "https://www.cfplist.com/CFP/50383",
-      "type": "Conference CFP",
-      "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-15",
-      "eventDate": "2027-04-01",
-      "location": "St. Louis, MO · College English Association (CEA)",
-      "status": "open",
-      "priority": "medium",
-      "confidence": "medium",
-      "score": 30,
-      "fields": [
-        "Technical Communication"
-      ],
-      "excerpt": "Call for Papers: British Literature, pre-1600 at CEA 2027 Apr. 1-3, 2027 | St. Louis, Missouri The Westin St. Louis Hotel https://cea-web.org/the-conference-hotel The College English Association, a gathering of sc",
-      "fullDescription": "Call for Papers: British Literature, pre-1600 at CEA 2027 Apr. 1-3, 2027 | St. Louis, Missouri The Westin St. Louis Hotel https://cea-web.org/the-conference-hotel The College English Association, a gathering of sc",
-      "relevance": "Automatically surfaced as a possible RCID fit across Technical Communication."
-    },
-    {
-      "title": "Call for Papers: Children’s and Young Adult Literature at CEA 2027",
-      "source": "CFPList",
-      "sourceUrl": "https://www.cfplist.com/CFP/50202",
-      "type": "Conference CFP",
-      "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-15",
-      "eventDate": "2027-04-01",
-      "location": "St. Louis, Missouri · College English Association",
-      "status": "open",
-      "priority": "medium",
-      "confidence": "medium",
-      "score": 30,
-      "fields": [
-        "Technical Communication"
-      ],
-      "excerpt": "Call for Papers: [Children's and Young Adult Literature] at CEA 2027 Apr. 1-3, 2027 | St. Louis, Missouri The Westin St. Louis Hotel https://cea-web.org/the-conference-hotel The College English Association, a gathering of scholar-teach",
-      "fullDescription": "Call for Papers: [Children's and Young Adult Literature] at CEA 2027 Apr. 1-3, 2027 | St. Louis, Missouri The Westin St. Louis Hotel https://cea-web.org/the-conference-hotel The College English Association, a gathering of scholar-teach",
-      "relevance": "Automatically surfaced as a possible RCID fit across Technical Communication."
-    },
-    {
-      "title": "BIPOC & Asian American Literature (CEA 4/1-4/3/27)",
-      "source": "CFPList",
-      "sourceUrl": "https://www.cfplist.com/CFP/50201",
-      "type": "Conference CFP",
-      "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-15",
-      "eventDate": "2027-04-01",
-      "location": "St. Louis, MO · College English Association (CEA)",
-      "status": "open",
-      "priority": "medium",
-      "confidence": "medium",
-      "score": 30,
-      "fields": [
-        "Technical Communication"
-      ],
-      "excerpt": "Call for Papers: BIPOC & Asian American Literature at CEA 2027 (4/1-4/3/27) Apr. 1-3, 2027 | St. Louis, Missouri The Westin St. Louis Hotel https://cea-web.org/the-conference-hotel The College English Association, a gather",
-      "fullDescription": "Call for Papers: BIPOC & Asian American Literature at CEA 2027 (4/1-4/3/27) Apr. 1-3, 2027 | St. Louis, Missouri The Westin St. Louis Hotel https://cea-web.org/the-conference-hotel The College English Association, a gather",
-      "relevance": "Automatically surfaced as a possible RCID fit across Technical Communication."
-    },
-    {
-      "title": "Call for Chapters: Rhetoric and Communication. Interdisciplinary Studies in the Humanities",
-      "source": "CFPList",
-      "sourceUrl": "https://www.cfplist.com/CFP/47101",
-      "type": "Edited Collection",
-      "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-15",
-      "eventDate": "2027-03-31",
-      "location": "· University of Madeira",
-      "status": "open",
-      "priority": "medium",
-      "confidence": "medium",
-      "score": 30,
-      "fields": [
-        "Rhetoric",
-        "Communication",
-        "Publication",
-        "Art / Media Practice"
-      ],
-      "excerpt": "Call for Chapters Rhetoric and Communication. Interdisciplinary Studies in the Humanities The intersection of Rhetoric and Communication continues to attract the interest of many scholars, particularly within the",
-      "fullDescription": "Call for Chapters Rhetoric and Communication. Interdisciplinary Studies in the Humanities The intersection of Rhetoric and Communication continues to attract the interest of many scholars, particularly within the",
-      "relevance": "Automatically surfaced as a possible RCID fit across Rhetoric, Communication, Publication, Art / Media Practice."
-    },
-    {
-      "title": "Literatura y cine contemporáneos en Centroamérica: de cara a la realidad",
-      "source": "CFPList",
-      "sourceUrl": "https://www.cfplist.com/CFP/50853",
-      "type": "CFP",
-      "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-15",
-      "eventDate": "2027-06-21",
-      "location": "Universidad de las Américas, Puebla · Asociación Canadiense de Hispanistas",
-      "status": "open",
-      "priority": "medium",
-      "confidence": "medium",
-      "score": 30,
-      "fields": [
-        "Film / Media"
-      ],
-      "excerpt": "La literatura centroamericana se caracteriza por responder a la realidad que viven los pa&iacute;ses centroamericanos en los que nace y a los que representa en sus historias o creaciones literarias. Lo mismo se puede decir del cine, aunque el grado en que un(a) autor(a) o dire",
-      "fullDescription": "La literatura centroamericana se caracteriza por responder a la realidad que viven los pa&iacute;ses centroamericanos en los que nace y a los que representa en sus historias o creaciones literarias. Lo mismo se puede decir del cine, aunque el grado en que un(a) autor(a) o dire",
-      "relevance": "Automatically surfaced as a possible RCID fit across Film / Media."
-    },
-    {
-      "title": "\"Creativity, Resistance and Social Change\" International Conference",
-      "source": "CFPList",
-      "sourceUrl": "https://www.cfplist.com/CFP/50625",
-      "type": "Conference CFP",
-      "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-15",
-      "eventDate": "2027-02-27",
-      "location": "London / Online · London Centre for Interdisciplinary Research",
-      "status": "open",
-      "priority": "medium",
-      "confidence": "medium",
-      "score": 30,
-      "fields": [
-        "Film / Media",
-        "Theory"
-      ],
-      "excerpt": "\"Creativity, Resistance and Social Change International Conference 27-28 February 2027 St Anne's College, University of Oxford & Online organised by London Centre for Interdisciplinary Research Across history and cultures, crea",
-      "fullDescription": "\"Creativity, Resistance and Social Change International Conference 27-28 February 2027 St Anne's College, University of Oxford & Online organised by London Centre for Interdisciplinary Research Across history and cultures, crea",
-      "relevance": "Automatically surfaced as a possible RCID fit across Film / Media."
-    },
-    {
-      "title": "14th International Milton Symposium",
-      "source": "UPenn CFP",
-      "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/110996",
-      "type": "Conference CFP",
-      "deadlineType": "Submission",
-      "deadline": "2026-12-15",
-      "eventDate": "",
-      "location": "Károli Gáspár University, Budapest, Hungary",
-      "status": "open",
-      "priority": "low",
-      "confidence": "high",
-      "score": 28,
-      "fields": [
-        "Interdisciplinary"
-      ],
-      "excerpt": "The Fourteenth International Milton Symposium will take place in Budapest, at the Institute of English Studies at Károli Gáspár University, from 21 to 25 June 2027. Proposals for presentations are welcome in all areas of Milton Studies and should be submitted by 15 December 2026 through the form available on the conference website: https://ims14.org . You...",
-      "fullDescription": "The Fourteenth International Milton Symposium will take place in Budapest, at the Institute of English Studies at Károli Gáspár University, from 21 to 25 June 2027. Proposals for presentations are welcome in all areas of Milton Studies and should be submitted by 15 December 2026 through the form available on the conference website: https://ims14.org . You can also visit the conference's facebook page: https://www.facebook.com/events/1560273035822635 Our dedicated team of organisers — made up of faculty members and students at the Institute of English Studies — is very much looking forward to welcoming you in Budapest next year!",
-      "relevance": "Automatically surfaced as a possible RCID fit across Interdisciplinary."
-    },
-    {
-      "title": "Collections Stewardship",
-      "source": "NEH",
-      "sourceUrl": "https://www.neh.gov/program/collections-stewardship",
-      "type": "Grant / Fellowship",
-      "deadlineType": "Application",
-      "deadline": "2026-12-15",
-      "eventDate": "",
-      "location": "Division of Collections & Infrastructure",
-      "status": "open",
-      "priority": "low",
-      "confidence": "high",
-      "score": 28,
-      "fields": [
-        "Publication",
-        "Funding"
-      ],
-      "excerpt": "Collections Stewardship is an NEH funding opportunity from Division of Collections & Infrastructure. NEH lists this under upcoming application deadlines.",
-      "fullDescription": "Collections Stewardship is an NEH funding opportunity from Division of Collections & Infrastructure. NEH lists this under upcoming application deadlines.",
-      "relevance": "Automatically surfaced as a possible RCID fit across Publication, Funding."
-    },
-    {
-      "title": "Dark Comedy in the Middle Ages and Renaissance",
-      "source": "UPenn CFP",
-      "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/110374",
-      "type": "Conference CFP",
-      "deadlineType": "Submission",
-      "deadline": "2026-12-15",
-      "eventDate": "2027-06-14",
-      "location": "Symposium on Medieval and Renaissance Studies",
-      "status": "open",
-      "priority": "low",
-      "confidence": "high",
-      "score": 28,
-      "fields": [
-        "Interdisciplinary"
-      ],
-      "excerpt": "Symposium on Medieval and Renaissance Studies – St. Louis, June 14-16, 2027 When does something serious, morbid, or uncomfortable become funny? In times of endemic calamity, religious crises, and political upheaval, writers throughout history have turned to dark comedy, also known as black comedy or humour noir, to respond to the troubling world around th...",
-      "fullDescription": "Symposium on Medieval and Renaissance Studies – St. Louis, June 14-16, 2027 When does something serious, morbid, or uncomfortable become funny? In times of endemic calamity, religious crises, and political upheaval, writers throughout history have turned to dark comedy, also known as black comedy or humour noir, to respond to the troubling world around them. This session invites paper proposals that consider the aesthetic and political work of dark humor in the Middle Ages and Renaissance, from satirical representations of virtue and vice to the social function of gallows humor.",
-      "relevance": "Automatically surfaced as a possible RCID fit across Interdisciplinary."
-    },
-    {
-      "title": "(Tentative) Conjure and Obeah Women: Revisiting African American and African Caribbean Literature",
-      "source": "UPenn CFP",
-      "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/110240",
-      "type": "CFP",
-      "deadlineType": "Submission",
-      "deadline": "2026-12-15",
-      "eventDate": "",
-      "location": "Chetna Guglani",
-      "status": "open",
-      "priority": "low",
-      "confidence": "high",
-      "score": 28,
-      "fields": [
-        "Interdisciplinary"
-      ],
-      "excerpt": "Every culture possesses a set of religious practices that remain unique to it. It is the role of religious custodians to ensure the survival of such practices and preserve them for future generations. Dragged out of their land, uprooted by force, and tied up in chains, the first enslaved Africans landed at the shores of the Atlantic coast during the perio...",
-      "fullDescription": "Every culture possesses a set of religious practices that remain unique to it. It is the role of religious custodians to ensure the survival of such practices and preserve them for future generations. Dragged out of their land, uprooted by force, and tied up in chains, the first enslaved Africans landed at the shores of the Atlantic coast during the period of seventeenth to nineteenth century. Most men and women that were captured and enslaved were predominantly from West Africa. According to Leslie Alexander, they brought with them cultural practices, labor systems as well as spiritual knowledge that was born in their homeland. It is for this reason that African American history finds its origins in pre colonial West Africa.",
-      "relevance": "Automatically surfaced as a possible RCID fit across Interdisciplinary."
-    },
-    {
       "title": "The Ghost in the Machine Learns to Speak for the Dead: AI, Rhetorical Resurrection, the the Injustice of Synthetic Voice",
       "source": "CFPList",
       "sourceUrl": "https://www.cfplist.com/CFP/50366",
@@ -463,9 +38,9 @@
       "score": 38,
       "fields": [
         "Rhetoric",
+        "Technical Communication",
         "AI",
-        "Publication",
-        "Technical Communication"
+        "Publication"
       ],
       "excerpt": "CALL FOR CHAPTER PROPOSAL The Ghost in the Machine Learns to Speak for the Dead: AI, Rhetorical Resurrection, the the Injustice of Synthetic Voice An edited Collection, edited by Shiva Hari Mainaly, PhD, University of Memphis",
       "fullDescription": "CALL FOR CHAPTER PROPOSAL The Ghost in the Machine Learns to Speak for the Dead: AI, Rhetorical Resurrection, the the Injustice of Synthetic Voice An edited Collection, edited by Shiva Hari Mainaly, PhD, University of Memphis",
@@ -491,6 +66,89 @@
       "excerpt": "Public Humanities Projects is an NEH funding opportunity from Division of Lifelong Learning. NEH lists this under upcoming application deadlines.",
       "fullDescription": "Public Humanities Projects is an NEH funding opportunity from Division of Lifelong Learning. NEH lists this under upcoming application deadlines.",
       "relevance": "Automatically surfaced as a likely RCID fit across Pedagogy, Funding."
+    },
+    {
+      "title": "British Literature, pre-1660 (Due 11/1 for CEA 2027: Apr. 1-3)",
+      "source": "CFPList",
+      "sourceUrl": "https://www.cfplist.com/CFP/50383",
+      "type": "Conference CFP",
+      "deadlineType": "ABSTRACT",
+      "deadline": "2026-12-16",
+      "eventDate": "2027-04-01",
+      "location": "St. Louis, MO · College English Association (CEA)",
+      "status": "open",
+      "priority": "medium",
+      "confidence": "medium",
+      "score": 30,
+      "fields": [
+        "Technical Communication"
+      ],
+      "excerpt": "Call for Papers: British Literature, pre-1600 at CEA 2027 Apr. 1-3, 2027 | St. Louis, Missouri The Westin St. Louis Hotel https://cea-web.org/the-conference-hotel The College English Association, a gathering of sc",
+      "fullDescription": "Call for Papers: British Literature, pre-1600 at CEA 2027 Apr. 1-3, 2027 | St. Louis, Missouri The Westin St. Louis Hotel https://cea-web.org/the-conference-hotel The College English Association, a gathering of sc",
+      "relevance": "Automatically surfaced as a possible RCID fit across Technical Communication."
+    },
+    {
+      "title": "Call for Papers: Children’s and Young Adult Literature at CEA 2027",
+      "source": "CFPList",
+      "sourceUrl": "https://www.cfplist.com/CFP/50202",
+      "type": "Conference CFP",
+      "deadlineType": "ABSTRACT",
+      "deadline": "2026-12-16",
+      "eventDate": "2027-04-01",
+      "location": "St. Louis, Missouri · College English Association",
+      "status": "open",
+      "priority": "medium",
+      "confidence": "medium",
+      "score": 30,
+      "fields": [
+        "Technical Communication"
+      ],
+      "excerpt": "Call for Papers: [Children's and Young Adult Literature] at CEA 2027 Apr. 1-3, 2027 | St. Louis, Missouri The Westin St. Louis Hotel https://cea-web.org/the-conference-hotel The College English Association, a gathering of scholar-teach",
+      "fullDescription": "Call for Papers: [Children's and Young Adult Literature] at CEA 2027 Apr. 1-3, 2027 | St. Louis, Missouri The Westin St. Louis Hotel https://cea-web.org/the-conference-hotel The College English Association, a gathering of scholar-teach",
+      "relevance": "Automatically surfaced as a possible RCID fit across Technical Communication."
+    },
+    {
+      "title": "BIPOC & Asian American Literature (CEA 4/1-4/3/27)",
+      "source": "CFPList",
+      "sourceUrl": "https://www.cfplist.com/CFP/50201",
+      "type": "Conference CFP",
+      "deadlineType": "ABSTRACT",
+      "deadline": "2026-12-16",
+      "eventDate": "2027-04-01",
+      "location": "St. Louis, MO · College English Association (CEA)",
+      "status": "open",
+      "priority": "medium",
+      "confidence": "medium",
+      "score": 30,
+      "fields": [
+        "Technical Communication"
+      ],
+      "excerpt": "Call for Papers: BIPOC & Asian American Literature at CEA 2027 (4/1-4/3/27) Apr. 1-3, 2027 | St. Louis, Missouri The Westin St. Louis Hotel https://cea-web.org/the-conference-hotel The College English Association, a gather",
+      "fullDescription": "Call for Papers: BIPOC & Asian American Literature at CEA 2027 (4/1-4/3/27) Apr. 1-3, 2027 | St. Louis, Missouri The Westin St. Louis Hotel https://cea-web.org/the-conference-hotel The College English Association, a gather",
+      "relevance": "Automatically surfaced as a possible RCID fit across Technical Communication."
+    },
+    {
+      "title": "Call for Chapters: Rhetoric and Communication. Interdisciplinary Studies in the Humanities",
+      "source": "CFPList",
+      "sourceUrl": "https://www.cfplist.com/CFP/47101",
+      "type": "Edited Collection",
+      "deadlineType": "ABSTRACT",
+      "deadline": "2026-12-16",
+      "eventDate": "2027-03-31",
+      "location": "· University of Madeira",
+      "status": "open",
+      "priority": "medium",
+      "confidence": "medium",
+      "score": 30,
+      "fields": [
+        "Rhetoric",
+        "Communication",
+        "Publication",
+        "Art / Media Practice"
+      ],
+      "excerpt": "Call for Chapters Rhetoric and Communication. Interdisciplinary Studies in the Humanities The intersection of Rhetoric and Communication continues to attract the interest of many scholars, particularly within the",
+      "fullDescription": "Call for Chapters Rhetoric and Communication. Interdisciplinary Studies in the Humanities The intersection of Rhetoric and Communication continues to attract the interest of many scholars, particularly within the",
+      "relevance": "Automatically surfaced as a possible RCID fit across Rhetoric, Communication, Publication, Art / Media Practice."
     },
     {
       "title": "Make it Messy! Interdisciplinary Graduate Student Conference",
@@ -1068,6 +726,27 @@
       "excerpt": "Call for Papers: (De)Spatializing Sites: Art Out of Place | April 9, 2027 Graduate Student Symposium | Keynote Speaker: Josh T. Franco The Department of the History of Art and Architecture at Tufts University invites graduate students to submit paper proposals",
       "fullDescription": "Call for Papers: (De)Spatializing Sites: Art Out of Place | April 9, 2027 Graduate Student Symposium | Keynote Speaker: Josh T. Franco The Department of the History of Art and Architecture at Tufts University invites graduate students to submit paper proposals",
       "relevance": "Automatically surfaced as a likely RCID fit across Film / Media, Art / Media Practice."
+    },
+    {
+      "title": "The Canadian Game Studies Association Conference 2027 // L’Association canadienne d’études des jeux 2027 colloque annuel",
+      "source": "CFPList",
+      "sourceUrl": "https://www.cfplist.com/CFP/51066",
+      "type": "Conference CFP",
+      "deadlineType": "ABSTRACT",
+      "deadline": "2026-12-21",
+      "eventDate": "2027-06-17",
+      "location": "University of Alberta",
+      "status": "open",
+      "priority": "medium",
+      "confidence": "medium",
+      "score": 38,
+      "fields": [
+        "Technical Communication",
+        "Film / Media"
+      ],
+      "excerpt": "The 2027 CGSA/AC&Eacute;J annual conference will be a hybrid event hosted at the University of Alberta in Edmonton, Alberta from Thursday, June 17 through Sunday, June 20, 2027. We invite contributors from all disciplines and researchers working on or around games, including d",
+      "fullDescription": "The 2027 CGSA/AC&Eacute;J annual conference will be a hybrid event hosted at the University of Alberta in Edmonton, Alberta from Thursday, June 17 through Sunday, June 20, 2027. We invite contributors from all disciplines and researchers working on or around games, including d",
+      "relevance": "Automatically surfaced as a likely RCID fit across Technical Communication, Film / Media."
     },
     {
       "title": "Call for Articles: A World for All, in the Making | Vox Legis 10.0",
@@ -2011,6 +1690,26 @@
       "relevance": "Automatically surfaced as a possible RCID fit across Film / Media, Art / Media Practice."
     },
     {
+      "title": "Re-energizing the EU’s Enlargement: Governance, Solidarity, and Strategic Partnerships",
+      "source": "CFPList",
+      "sourceUrl": "https://www.cfplist.com/CFP/50819",
+      "type": "Conference CFP",
+      "deadlineType": "ABSTRACT",
+      "deadline": "2026-12-31",
+      "eventDate": "2027-06-10",
+      "location": "Athens, Greece · Panteion University and University of Bologna",
+      "status": "open",
+      "priority": "medium",
+      "confidence": "medium",
+      "score": 30,
+      "fields": [
+        "Art / Media Practice"
+      ],
+      "excerpt": "Call for papers for the 2nd ENLARGE International Conference Re-energizing the EU's Enlargement: Governance, Solidarity, and Strategic Partnerships Panteion University of Social & Political Sciences,",
+      "fullDescription": "Call for papers for the 2nd ENLARGE International Conference Re-energizing the EU's Enlargement: Governance, Solidarity, and Strategic Partnerships Panteion University of Social & Political Sciences,",
+      "relevance": "Automatically surfaced as a possible RCID fit across Art / Media Practice."
+    },
+    {
       "title": "“Feel the Force”: The first 50 years of Star Wars",
       "source": "CFPList",
       "sourceUrl": "https://www.cfplist.com/CFP/47628",
@@ -2031,24 +1730,25 @@
       "relevance": "Automatically surfaced as a possible RCID fit across Film / Media."
     },
     {
-      "title": "Re-energizing the EU’s Enlargement: Governance, Solidarity, and Strategic Partnerships",
-      "source": "CFPList",
-      "sourceUrl": "https://www.cfplist.com/CFP/50819",
-      "type": "Conference CFP",
-      "deadlineType": "ABSTRACT",
+      "title": "(Tentative) Conjure and Obeah Women: Revisiting African American and African Caribbean Literature",
+      "source": "UPenn CFP",
+      "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/110700",
+      "type": "CFP",
+      "deadlineType": "Submission",
       "deadline": "2026-12-31",
-      "eventDate": "2027-06-10",
-      "location": "Athens, Greece · Panteion University and University of Bologna",
+      "eventDate": "",
+      "location": "Chetna Guglani",
       "status": "open",
-      "priority": "medium",
-      "confidence": "medium",
-      "score": 30,
+      "priority": "low",
+      "confidence": "high",
+      "score": 28,
       "fields": [
-        "Art / Media Practice"
+        "Publication",
+        "Interdisciplinary"
       ],
-      "excerpt": "Call for papers for the 2nd ENLARGE International Conference Re-energizing the EU's Enlargement: Governance, Solidarity, and Strategic Partnerships Panteion University of Social & Political Sciences,",
-      "fullDescription": "Call for papers for the 2nd ENLARGE International Conference Re-energizing the EU's Enlargement: Governance, Solidarity, and Strategic Partnerships Panteion University of Social & Political Sciences,",
-      "relevance": "Automatically surfaced as a possible RCID fit across Art / Media Practice."
+      "excerpt": "Every culture possesses a set of religious practices that remain unique to it. It is the role of religious custodians to ensure the survival of such practices and preserve them for future generations. Dragged out of their land, uprooted by force, and tied up in chains, the first enslaved Africans landed at the shores of the Atlantic coast during the perio...",
+      "fullDescription": "Every culture possesses a set of religious practices that remain unique to it. It is the role of religious custodians to ensure the survival of such practices and preserve them for future generations. Dragged out of their land, uprooted by force, and tied up in chains, the first enslaved Africans landed at the shores of the Atlantic coast during the period of seventeenth to nineteenth century. Most men and women that were captured and enslaved were predominantly from West Africa. According to Leslie Alexander, they brought with them cultural practices, labor systems as well as spiritual knowledge that was born in their homeland. It is for this reason that African American history finds its origins in pre colonial West Africa.",
+      "relevance": "Automatically surfaced as a possible RCID fit across Publication."
     },
     {
       "title": "Contribute (sign-up included) to a Society for the Study of Unconventional Prose Fiction from the US, 1950-2001.",
@@ -2656,8 +2356,8 @@
       "score": 54,
       "fields": [
         "Digital Humanities / Design",
-        "Film / Media",
-        "Interdisciplinary"
+        "Interdisciplinary",
+        "Film / Media"
       ],
       "excerpt": "Call for PapersEnvironmental Studies: Nature, Culture and Society in a Changing World Environmental challenges have become among the most pressing concerns of contemporary societies, profoundly affecting ecological systems, cultural practices, political structures and human relationships with the natural world. Climate change, biodiversity loss, environme...",
       "fullDescription": "Call for PapersEnvironmental Studies: Nature, Culture and Society in a Changing World Environmental challenges have become among the most pressing concerns of contemporary societies, profoundly affecting ecological systems, cultural practices, political structures and human relationships with the natural world. Climate change, biodiversity loss, environmental degradation, resource depletion and increasing ecological inequalities have transformed the ways in which humanity understands its position within the environment. These developments call for critical reflection that extends beyond the natural sciences and considers the cultural, historical, philosophical, ethical and social dimensions of environmental change.",
@@ -3482,6 +3182,27 @@
       "relevance": "Automatically surfaced as a possible RCID fit across Art / Media Practice."
     },
     {
+      "title": "Endowments for Advancing the Humanities",
+      "source": "NEH",
+      "sourceUrl": "https://www.neh.gov/program/endowments-advancing-humanities",
+      "type": "Grant / Fellowship",
+      "deadlineType": "Application",
+      "deadline": "2027-01-13",
+      "eventDate": "",
+      "location": "Division of Collections & Infrastructure",
+      "status": "open",
+      "priority": "low",
+      "confidence": "high",
+      "score": 28,
+      "fields": [
+        "Publication",
+        "Funding"
+      ],
+      "excerpt": "Endowments for Advancing the Humanities is an NEH funding opportunity from Division of Collections & Infrastructure. NEH lists this under upcoming application deadlines.",
+      "fullDescription": "Endowments for Advancing the Humanities is an NEH funding opportunity from Division of Collections & Infrastructure. NEH lists this under upcoming application deadlines.",
+      "relevance": "Automatically surfaced as a possible RCID fit across Publication, Funding."
+    },
+    {
       "title": "Literary and Cultural Spatio-temporalities",
       "source": "CFPList",
       "sourceUrl": "https://www.cfplist.com/CFP/50847",
@@ -3919,6 +3640,27 @@
       "excerpt": "The Canadian Society for Renaissance Studies / Société canadienne d’études de la Renaissance is an intellectual community dedicated to the study of the history, cultures, and literatures of the Renaissance. We welcome papers on premodern critical race studies, critical Indigenous studies, early modern trans studies, adaptation studies, and the full range...",
       "fullDescription": "The Canadian Society for Renaissance Studies / Société canadienne d’études de la Renaissance is an intellectual community dedicated to the study of the history, cultures, and literatures of the Renaissance. We welcome papers on premodern critical race studies, critical Indigenous studies, early modern trans studies, adaptation studies, and the full range of topics on and approaches to the era. The 2027 CSRS/SCÉR conference will be held in person at Victoria University, University of Toronto (Toronto, ON) from Friday May 21 to Sunday May 23, 2027 in partnership with the Centre for Renaissance and Reformation Studies.",
       "relevance": "Automatically surfaced as a likely RCID fit across Art / Media Practice."
+    },
+    {
+      "title": "The Routledge Handbook to Star Wars",
+      "source": "CFPList",
+      "sourceUrl": "https://www.cfplist.com/CFP/51144",
+      "type": "Edited Collection",
+      "deadlineType": "ABSTRACT",
+      "deadline": "2027-01-15",
+      "eventDate": "2027-02-15",
+      "location": "CFPList",
+      "status": "open",
+      "priority": "medium",
+      "confidence": "medium",
+      "score": 38,
+      "fields": [
+        "Publication",
+        "Film / Media"
+      ],
+      "excerpt": "Targeted Call for Chapter Contributions The Routledge Handbook to Star Wars Edited by Lorna Piatti-Farnell, Angelique Nairn, and Justin Matthews The Editors invite proposals for additional chapters for The Routledge Handbook to Star Wars, a forthcoming",
+      "fullDescription": "Targeted Call for Chapter Contributions The Routledge Handbook to Star Wars Edited by Lorna Piatti-Farnell, Angelique Nairn, and Justin Matthews The Editors invite proposals for additional chapters for The Routledge Handbook to Star Wars, a forthcoming",
+      "relevance": "Automatically surfaced as a likely RCID fit across Film / Media, Publication."
     },
     {
       "title": "Black Is...Black Is: Story as Construction and Celebration of Identity",
@@ -4888,26 +4630,6 @@
       "relevance": "Automatically surfaced as a likely RCID fit across Film / Media, Publication."
     },
     {
-      "title": "Identity (and) Politics",
-      "source": "UPenn CFP",
-      "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/110795",
-      "type": "Conference CFP",
-      "deadlineType": "Submission",
-      "deadline": "2027-01-31",
-      "eventDate": "",
-      "location": "The 29th Annual University of Florida Critical Theory Reading Group Conference",
-      "status": "open",
-      "priority": "medium",
-      "confidence": "high",
-      "score": 36,
-      "fields": [
-        "Theory"
-      ],
-      "excerpt": "The University of Florida Critical Theory Reading Group Conference presents: The 29th Annual University of Florida Critical Theory Reading Group Conference Identity (and) Politics April 22nd-24th, Gainesville (FL) Keynote speakers: Todd McGwan, Zoe Samudzi Nicole LaRose Alumni Keynote Speaker: Michael Mayne Deadline for Submission: 01/31/2027",
-      "fullDescription": "The University of Florida Critical Theory Reading Group Conference presents: The 29th Annual University of Florida Critical Theory Reading Group Conference Identity (and) Politics April 22nd-24th, Gainesville (FL) Keynote speakers: Todd McGwan, Zoe Samudzi Nicole LaRose Alumni Keynote Speaker: Michael Mayne Deadline for Submission: 01/31/2027",
-      "relevance": "Automatically surfaced as a likely RCID fit across Theory."
-    },
-    {
       "title": "CALL FOR SUBMISSIONS: EIC 2027 ECOFEMINISIT FICTION ANTHOLOGY",
       "source": "UPenn CFP",
       "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/110837",
@@ -4926,6 +4648,26 @@
       "excerpt": "Researchers, scholars, practitioners, creative writers, and postgraduate students are invited to submit original short stories exploring ecofeminist challenges in Africa and the Global South. Submissions may engage themes such as gendered environmental labour, extractivism, climate displacement, water and land struggles, Indigenous ecological knowledge, m...",
       "fullDescription": "Researchers, scholars, practitioners, creative writers, and postgraduate students are invited to submit original short stories exploring ecofeminist challenges in Africa and the Global South. Submissions may engage themes such as gendered environmental labour, extractivism, climate displacement, water and land struggles, Indigenous ecological knowledge, more-than-human relationships, environmental justice, and sustainable futures. The anthology seeks imaginative, accessible, and intellectually engaged fiction that foregrounds African and Global South perspectives on the relationships among gender, ecology, power, and survival.",
       "relevance": "Automatically surfaced as a likely RCID fit across Interdisciplinary."
+    },
+    {
+      "title": "Identity (and) Politics",
+      "source": "UPenn CFP",
+      "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/110795",
+      "type": "Conference CFP",
+      "deadlineType": "Submission",
+      "deadline": "2027-01-31",
+      "eventDate": "",
+      "location": "The 29th Annual University of Florida Critical Theory Reading Group Conference",
+      "status": "open",
+      "priority": "medium",
+      "confidence": "high",
+      "score": 36,
+      "fields": [
+        "Theory"
+      ],
+      "excerpt": "The University of Florida Critical Theory Reading Group Conference presents: The 29th Annual University of Florida Critical Theory Reading Group Conference Identity (and) Politics April 22nd-24th, Gainesville (FL) Keynote speakers: Todd McGwan, Zoe Samudzi Nicole LaRose Alumni Keynote Speaker: Michael Mayne Deadline for Submission: 01/31/2027",
+      "fullDescription": "The University of Florida Critical Theory Reading Group Conference presents: The 29th Annual University of Florida Critical Theory Reading Group Conference Identity (and) Politics April 22nd-24th, Gainesville (FL) Keynote speakers: Todd McGwan, Zoe Samudzi Nicole LaRose Alumni Keynote Speaker: Michael Mayne Deadline for Submission: 01/31/2027",
+      "relevance": "Automatically surfaced as a likely RCID fit across Theory."
     },
     {
       "title": "CFP: Suelo y sol / Soil and Sun: Hispanic Appalachian Musings",
@@ -5320,6 +5062,47 @@
       "relevance": "Automatically surfaced as a likely RCID fit across Theory, Pedagogy, Art / Media Practice."
     },
     {
+      "title": "High School Classical Curriculum Chairman's Grant",
+      "source": "NEH",
+      "sourceUrl": "https://www.neh.gov/program/high-school-classical-curriculum-chairmans-grant",
+      "type": "Grant / Fellowship",
+      "deadlineType": "Application",
+      "deadline": "2027-02-10",
+      "eventDate": "",
+      "location": "National Endowment for the Humanities",
+      "status": "open",
+      "priority": "medium",
+      "confidence": "high",
+      "score": 40,
+      "fields": [
+        "Pedagogy",
+        "Funding"
+      ],
+      "excerpt": "High School Classical Curriculum Chairman's Grant is an NEH funding opportunity from National Endowment for the Humanities. NEH lists this under upcoming application deadlines.",
+      "fullDescription": "High School Classical Curriculum Chairman's Grant is an NEH funding opportunity from National Endowment for the Humanities. NEH lists this under upcoming application deadlines.",
+      "relevance": "Automatically surfaced as a likely RCID fit across Pedagogy, Funding."
+    },
+    {
+      "title": "Media in Full Bloom: A Central Valley Interdisciplinary Conference for Graduate and Undergraduate Students on Film, Television, and Media Studies",
+      "source": "UPenn CFP",
+      "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/110375",
+      "type": "Conference CFP",
+      "deadlineType": "Submission",
+      "deadline": "2027-02-11",
+      "eventDate": "",
+      "location": "Warrior Bookworms & Wordsmiths, the English Club at Stanislaus State University",
+      "status": "open",
+      "priority": "high",
+      "confidence": "high",
+      "score": 62,
+      "fields": [
+        "Film / Media"
+      ],
+      "excerpt": "Media in Full Bloom A Central Valley Interdisciplinary Conference for Graduate and Undergraduate Students on Film, Television, and Media Studies Sponsored by the Warrior Bookworms & Wordsmiths, the English Club at Stan State Contact Email: Warriorwordsmiths@gmail.com Conference Date: April 23rd, 2027 Location: Stanislaus State University, Turlock, CA Dead...",
+      "fullDescription": "Media in Full Bloom A Central Valley Interdisciplinary Conference for Graduate and Undergraduate Students on Film, Television, and Media Studies Sponsored by the Warrior Bookworms & Wordsmiths, the English Club at Stan State Contact Email: Warriorwordsmiths@gmail.com Conference Date: April 23rd, 2027 Location: Stanislaus State University, Turlock, CA Deadline for Submissions: February 11th, 2027",
+      "relevance": "Automatically surfaced as a strong RCID fit across Film / Media."
+    },
+    {
       "title": "Postcolonial Futures, Artificial Intelligence, and the Decolonization of Knowledge",
       "source": "UPenn CFP",
       "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/110598",
@@ -5381,6 +5164,26 @@
       "excerpt": "Call for Papers — Regards, Issue No. 39, Forthcoming March 2028 Linguistic Imaginairies in Cinema: Knowledge, Practice and Politics Parallel to the exponential growth of Translation Studies since the 1990s, audiovisual tr",
       "fullDescription": "Call for Papers — Regards, Issue No. 39, Forthcoming March 2028 Linguistic Imaginairies in Cinema: Knowledge, Practice and Politics Parallel to the exponential growth of Translation Studies since the 1990s, audiovisual tr",
       "relevance": "Automatically surfaced as a likely RCID fit across Film / Media."
+    },
+    {
+      "title": "Identity (and) Politics",
+      "source": "UPenn CFP",
+      "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/110795",
+      "type": "Conference CFP",
+      "deadlineType": "Submission",
+      "deadline": "2027-02-15",
+      "eventDate": "",
+      "location": "The 29th Annual University of Florida Critical Theory Reading Group Conference",
+      "status": "open",
+      "priority": "medium",
+      "confidence": "high",
+      "score": 36,
+      "fields": [
+        "Theory"
+      ],
+      "excerpt": "The University of Florida Critical Theory Reading Group Conference presents: The 29th Annual University of Florida Critical Theory Reading Group Conference Identity (and) Politics April 22nd-24th, Gainesville (FL) Keynote speakers: Todd McGwan, Zoe Samudzi Nicole LaRose Alumni Keynote Speaker: Michael Mayne Deadline for Submission: 01/31/2027",
+      "fullDescription": "The University of Florida Critical Theory Reading Group Conference presents: The 29th Annual University of Florida Critical Theory Reading Group Conference Identity (and) Politics April 22nd-24th, Gainesville (FL) Keynote speakers: Todd McGwan, Zoe Samudzi Nicole LaRose Alumni Keynote Speaker: Michael Mayne Deadline for Submission: 01/31/2027",
+      "relevance": "Automatically surfaced as a likely RCID fit across Theory."
     },
     {
       "title": "6th International Online Conference Media in America, America in Media: Rhetoric of Herstories",
@@ -5485,6 +5288,197 @@
       "excerpt": "Centre for Renaissance and Early Modern Studies Graduate Conference 2027, 23-25 June 2027, University of York. The Centre for Renaissance and Early Modern Studies (CREMS) is the largest forum in the UK devoted to the study of the long 16th and 17th centuries. We house researchers in English, History, History of Art, Archaeology, Philosophy, Politics, Educ...",
       "fullDescription": "Centre for Renaissance and Early Modern Studies Graduate Conference 2027, 23-25 June 2027, University of York. The Centre for Renaissance and Early Modern Studies (CREMS) is the largest forum in the UK devoted to the study of the long 16th and 17th centuries. We house researchers in English, History, History of Art, Archaeology, Philosophy, Politics, Education, and more. Building on our interdisciplinary history, we invite postgraduates in any subject to present papers on any aspect of the early modern period, including (but not limited to): Histories of the book Ecocriticism",
       "relevance": "Automatically surfaced as a strong RCID fit across Theory, Art / Media Practice."
+    },
+    {
+      "title": "Call for Papers: 'Forms, Limits and Future Directions of Storytelling in Migration Research'",
+      "source": "UPenn CFP",
+      "sourceUrl": "https://call-for-papers.sas.upenn.edu/cfp/2026/07/07/call-for-papers-forms-limits-and-future-directions-of-storytelling-in-migration",
+      "type": "Journal CFP",
+      "deadlineType": "Submission",
+      "deadline": "2027-02-28",
+      "eventDate": "",
+      "location": "Crossings: Journal of Migration & Culture",
+      "status": "open",
+      "priority": "low",
+      "confidence": "high",
+      "score": 32,
+      "fields": [
+        "Publication"
+      ],
+      "excerpt": "Call for Papers: Crossings: Journal of Migration & Culture Special Issue: 'Forms, Limits and Future Directions of Storytelling in Migration Research' Issue editors: Lena Englund (University of Eastern Finland) and Kaiju Harinen (Migration Institute of Finland, University of Turku) View the full call here>> https://www.intellectbooks.com/crossings-journal-...",
+      "fullDescription": "Call for Papers: Crossings: Journal of Migration & Culture Special Issue: 'Forms, Limits and Future Directions of Storytelling in Migration Research' Issue editors: Lena Englund (University of Eastern Finland) and Kaiju Harinen (Migration Institute of Finland, University of Turku) View the full call here>> https://www.intellectbooks.com/crossings-journal-of-migration-culture#call-for-papers",
+      "relevance": "Automatically surfaced as a possible RCID fit across Publication."
+    },
+    {
+      "title": "Irish American Gothic in the Twenty-First Century - Haunted Histories, Troubled Identities",
+      "source": "CFPList",
+      "sourceUrl": "https://www.cfplist.com/CFP/50917",
+      "type": "Edited Collection",
+      "deadlineType": "ABSTRACT",
+      "deadline": "2027-02-28",
+      "eventDate": "2027-10-31",
+      "location": "N/A · N/A",
+      "status": "open",
+      "priority": "medium",
+      "confidence": "medium",
+      "score": 30,
+      "fields": [
+        "Film / Media",
+        "Publication"
+      ],
+      "excerpt": "Call for Book Chapters Volume Editors: Cenk Tan, PhD (Pamukkale University, Türkiye) Robert Finnigan, PhD (University of Birmingham, UK) Since the turn of the millennium, the Gothic has become one of the most persistent modes through",
+      "fullDescription": "Call for Book Chapters Volume Editors: Cenk Tan, PhD (Pamukkale University, Türkiye) Robert Finnigan, PhD (University of Birmingham, UK) Since the turn of the millennium, the Gothic has become one of the most persistent modes through",
+      "relevance": "Automatically surfaced as a possible RCID fit across Film / Media, Publication."
+    },
+    {
+      "title": "International Association for the Study of Irish Literature (IASIL) Conference 2027",
+      "source": "UPenn CFP",
+      "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/110567",
+      "type": "Conference CFP",
+      "deadlineType": "Submission",
+      "deadline": "2027-02-28",
+      "eventDate": "",
+      "location": "International Association for the Study of Irish Literature",
+      "status": "open",
+      "priority": "low",
+      "confidence": "high",
+      "score": 28,
+      "fields": [
+        "Interdisciplinary"
+      ],
+      "excerpt": "Children of the Nation International Association for the Study of Irish Literature (IASIL) Conference 28 June–2 July 2027 University of Otago | Ōtākou Whakaihu Waka Aotearoa New Zealand",
+      "fullDescription": "Children of the Nation International Association for the Study of Irish Literature (IASIL) Conference 28 June–2 July 2027 University of Otago | Ōtākou Whakaihu Waka Aotearoa New Zealand",
+      "relevance": "Automatically surfaced as a possible RCID fit across Interdisciplinary."
+    },
+    {
+      "title": "ADE Bulletin Special Issue: State(s) of the English Major",
+      "source": "UPenn CFP",
+      "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/109506",
+      "type": "Journal CFP",
+      "deadlineType": "Submission",
+      "deadline": "2027-03-01",
+      "eventDate": "",
+      "location": "ADE Bulletin / Modern Language Association",
+      "status": "open",
+      "priority": "high",
+      "confidence": "high",
+      "score": 58,
+      "fields": [
+        "Rhetoric",
+        "Pedagogy",
+        "Publication",
+        "Art / Media Practice"
+      ],
+      "excerpt": "In 2018, the MLA published a special issue of the ADE Bulletin on the state of the English major, bringing together essays on pedagogy and practice, partnerships with writing studies, and “Shapes of the English Major Today.” Contributors responded to the concerns of the time with suggestions and interventions from their own institutional contexts, aiming...",
+      "fullDescription": "In 2018, the MLA published a special issue of the ADE Bulletin on the state of the English major, bringing together essays on pedagogy and practice, partnerships with writing studies, and “Shapes of the English Major Today.” Contributors responded to the concerns of the time with suggestions and interventions from their own institutional contexts, aiming “to turn changed times to the discipline’s advantage,” as Doug Steward writes in his introduction to the issue. Since the turn of the decade, there have been significant and swift shifts in and to higher education, including: lasting impacts from the coronavirus pandemic;",
+      "relevance": "Automatically surfaced as a strong RCID fit across Rhetoric, Pedagogy, Publication, Art / Media Practice."
+    },
+    {
+      "title": "Special Issue of The Australasian Journal of Popular Culture",
+      "source": "UPenn CFP",
+      "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/111001",
+      "type": "Journal CFP",
+      "deadlineType": "Submission",
+      "deadline": "2027-03-01",
+      "eventDate": "",
+      "location": "David Chechelashvili",
+      "status": "open",
+      "priority": "high",
+      "confidence": "high",
+      "score": 54,
+      "fields": [
+        "Film / Media",
+        "Digital Humanities / Design",
+        "Publication"
+      ],
+      "excerpt": "Ephemeral Aesthetics in Popular Culture: Transient Forms and the Meanings of Impermanence This special issue invites contributions that interrogate the dynamic forces shaping contemporary societies through the creation, circulation, disappearance, and memorialisation of temporary cultural forms. “Ephemeral aesthetics” describes a wide field of cultural ph...",
+      "fullDescription": "Ephemeral Aesthetics in Popular Culture: Transient Forms and the Meanings of Impermanence This special issue invites contributions that interrogate the dynamic forces shaping contemporary societies through the creation, circulation, disappearance, and memorialisation of temporary cultural forms. “Ephemeral aesthetics” describes a wide field of cultural phenomena: digital, material, performative, environmental, and everyday that foreground impermanence not as a limitation but as an aesthetic, philosophical, and social condition.",
+      "relevance": "Automatically surfaced as a strong RCID fit across Film / Media, Digital Humanities / Design, Publication."
+    },
+    {
+      "title": "Teaching Telling Writing",
+      "source": "CFPList",
+      "sourceUrl": "https://www.cfplist.com/CFP/50590",
+      "type": "CFP",
+      "deadlineType": "ABSTRACT",
+      "deadline": "2027-03-01",
+      "eventDate": "2027-05-01",
+      "location": "CFPList",
+      "status": "open",
+      "priority": "high",
+      "confidence": "medium",
+      "score": 54,
+      "fields": [
+        "Rhetoric",
+        "Pedagogy"
+      ],
+      "excerpt": "Introduction: I teach composition to both undergraduate upperclassmen and first-year graduate students at my university. In both these classes, I have found the curricular material available to me lacking in a couple of ways: either it's outdated or it&rsqu",
+      "fullDescription": "Introduction: I teach composition to both undergraduate upperclassmen and first-year graduate students at my university. In both these classes, I have found the curricular material available to me lacking in a couple of ways: either it's outdated or it&rsqu",
+      "relevance": "Automatically surfaced as a strong RCID fit across Rhetoric, Pedagogy."
+    },
+    {
+      "title": "International Symposium on Exchanges and Mutual Learning Among Civilizations: Pearl S. Buck and the Future of Cross-Cultural Understanding",
+      "source": "UPenn CFP",
+      "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/107092",
+      "type": "Conference CFP",
+      "deadlineType": "Submission",
+      "deadline": "2027-03-01",
+      "eventDate": "",
+      "location": "Nanjing University",
+      "status": "open",
+      "priority": "high",
+      "confidence": "high",
+      "score": 50,
+      "fields": [
+        "Pedagogy",
+        "Art / Media Practice"
+      ],
+      "excerpt": "On the occasion of the 135th birth anniversary of Pearl S. Buck, the winner of the Nobel Prize in Literature (1938), this international symposium seeks to revisit her life and writings from the perspective of exchanges and mutual learning among civilizations. Hailed as “the most influential Westerner to write about China since the 13th century’s Marco Pol...",
+      "fullDescription": "On the occasion of the 135th birth anniversary of Pearl S. Buck, the winner of the Nobel Prize in Literature (1938), this international symposium seeks to revisit her life and writings from the perspective of exchanges and mutual learning among civilizations. Hailed as “the most influential Westerner to write about China since the 13th century’s Marco Polo”, Pearl S. Buck not only introduced Chinese literature and culture to global readers through her literary writings, but also participated actively in transnational cultural dialogue, humanitarian engagement, and the shaping of international understandings of China.",
+      "relevance": "Automatically surfaced as a strong RCID fit across Pedagogy, Art / Media Practice."
+    },
+    {
+      "title": "Linda D. Addison Speculative Poetry Fellowship",
+      "source": "UPenn CFP",
+      "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/110801",
+      "type": "Grant / Fellowship",
+      "deadlineType": "Submission",
+      "deadline": "2027-03-01",
+      "eventDate": "",
+      "location": "Qilin Press",
+      "status": "open",
+      "priority": "medium",
+      "confidence": "high",
+      "score": 46,
+      "fields": [
+        "Publication",
+        "Funding",
+        "Art / Media Practice"
+      ],
+      "excerpt": "The Linda D. Addison Speculative Poetry Fellowship supports BIPOC poets developing unpublished and in‑progress speculative poetry collections. The fellowship awards $1000 to one poet whose work demonstrates visionary depth, thematic strength, and artistic growth potential, recognizing the essential leadership of BIPOC poets in shaping contemporary specula...",
+      "fullDescription": "The Linda D. Addison Speculative Poetry Fellowship supports BIPOC poets developing unpublished and in‑progress speculative poetry collections. The fellowship awards $1000 to one poet whose work demonstrates visionary depth, thematic strength, and artistic growth potential, recognizing the essential leadership of BIPOC poets in shaping contemporary speculative poetry.",
+      "relevance": "Automatically surfaced as a likely RCID fit across Publication, Funding, Art / Media Practice."
+    },
+    {
+      "title": "AI and the Imagination — Call for Papers Withdrawn",
+      "source": "CFPList",
+      "sourceUrl": "https://www.cfplist.com/CFP/50475",
+      "type": "CFP",
+      "deadlineType": "ABSTRACT",
+      "deadline": "2027-03-05",
+      "eventDate": "2027-04-20",
+      "location": "Tulsa, OK · Oral Roberts University",
+      "status": "open",
+      "priority": "medium",
+      "confidence": "medium",
+      "score": 34,
+      "fields": [
+        "AI",
+        "Pedagogy"
+      ],
+      "excerpt": "The public call for papers and presentations for AI and the Imagination has been withdrawn. Proposals and public registrations are closed.",
+      "fullDescription": "The public call for papers and presentations for AI and the Imagination has been withdrawn. Proposals and public registrations are closed.",
+      "relevance": "Automatically surfaced as a likely RCID fit across AI, Pedagogy."
     }
   ]
 }
