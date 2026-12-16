@@ -281,27 +281,6 @@
       "relevance": "Automatically surfaced as a likely RCID fit across Rhetoric, Theory, Pedagogy."
     },
     {
-      "title": "Scholarship Under Attack",
-      "source": "UPenn CFP",
-      "sourceUrl": "https://call-for-papers.sas.upenn.edu/cfp/2026/06/30/scholarship-under-attack",
-      "type": "Journal CFP",
-      "deadlineType": "Submission",
-      "deadline": "2026-12-18",
-      "eventDate": "",
-      "location": "Public Humanities - Cambridge University Press",
-      "status": "open",
-      "priority": "medium",
-      "confidence": "high",
-      "score": 42,
-      "fields": [
-        "Rhetoric",
-        "Publication"
-      ],
-      "excerpt": "This special issue will explore current attacks on scholarship and scholars, and the multiple ways in which law, broadly conceived, is understood and deployed in these attacks with implications for who is allowed to shape and engage in the public sphere.",
-      "fullDescription": "This special issue will explore current attacks on scholarship and scholars, and the multiple ways in which law, broadly conceived, is understood and deployed in these attacks with implications for who is allowed to shape and engage in the public sphere.",
-      "relevance": "Automatically surfaced as a likely RCID fit across Rhetoric, Publication."
-    },
-    {
       "title": "Call for Abstracts: 'Touched' - TXT Magazine 14th Edition.",
       "source": "CFPList",
       "sourceUrl": "https://www.cfplist.com/CFP/50891",
@@ -322,6 +301,27 @@
       "excerpt": "Touched. In a world overrun by artificial intelligence, would it not be wonderful to return to a more grounded approach? And what could be more grounded than our sense of touch ? TXT's fourteenth edition covers the topic of",
       "fullDescription": "Touched. In a world overrun by artificial intelligence, would it not be wonderful to return to a more grounded approach? And what could be more grounded than our sense of touch ? TXT's fourteenth edition covers the topic of",
       "relevance": "Automatically surfaced as a likely RCID fit across Film / Media, AI, Art / Media Practice."
+    },
+    {
+      "title": "Scholarship Under Attack",
+      "source": "UPenn CFP",
+      "sourceUrl": "https://call-for-papers.sas.upenn.edu/cfp/2026/06/30/scholarship-under-attack",
+      "type": "Journal CFP",
+      "deadlineType": "Submission",
+      "deadline": "2026-12-18",
+      "eventDate": "",
+      "location": "Public Humanities - Cambridge University Press",
+      "status": "open",
+      "priority": "medium",
+      "confidence": "high",
+      "score": 42,
+      "fields": [
+        "Rhetoric",
+        "Publication"
+      ],
+      "excerpt": "This special issue will explore current attacks on scholarship and scholars, and the multiple ways in which law, broadly conceived, is understood and deployed in these attacks with implications for who is allowed to shape and engage in the public sphere.",
+      "fullDescription": "This special issue will explore current attacks on scholarship and scholars, and the multiple ways in which law, broadly conceived, is understood and deployed in these attacks with implications for who is allowed to shape and engage in the public sphere.",
+      "relevance": "Automatically surfaced as a likely RCID fit across Rhetoric, Publication."
     },
     {
       "title": "Craft, Critique, Culture Conference 2027: Transformations",
@@ -441,8 +441,8 @@
       "fields": [
         "Rhetoric",
         "AI",
-        "Publication",
         "Digital Humanities / Design",
+        "Publication",
         "Film / Media",
         "Pedagogy"
       ],
@@ -1369,26 +1369,6 @@
       "relevance": "Automatically surfaced as a likely RCID fit across Art / Media Practice."
     },
     {
-      "title": "ALA 2027: Stevens and Humor",
-      "source": "UPenn CFP",
-      "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/110897",
-      "type": "CFP",
-      "deadlineType": "Submission",
-      "deadline": "2026-12-31",
-      "eventDate": "",
-      "location": "Wallace Stevens Society",
-      "status": "open",
-      "priority": "medium",
-      "confidence": "high",
-      "score": 42,
-      "fields": [
-        "Interdisciplinary"
-      ],
-      "excerpt": "Humor shines out from every era of Wallace Stevens’s writing. Already in full display in the eccentric titles (“The Comedian as the Letter C”), funny-peculiar anecdotes, and sardonic squibs of Harmonium (1923), Stevens’s humor infuses even late poems like “Not Ideas about the Thing But the Thing Itself,” with its wittily disproportionate comparison of a b...",
-      "fullDescription": "Humor shines out from every era of Wallace Stevens’s writing. Already in full display in the eccentric titles (“The Comedian as the Letter C”), funny-peculiar anecdotes, and sardonic squibs of Harmonium (1923), Stevens’s humor infuses even late poems like “Not Ideas about the Thing But the Thing Itself,” with its wittily disproportionate comparison of a bird’s “scrawny cry” to “A chorister whose c preceded the choir” ( CPP 452). (That line includes a cryptic-crossword-style pun: the c “pre-c-did” the choir. Don’t read too much into these two examples; Stevens could be funny with letters other than c.)",
-      "relevance": "Automatically surfaced as a likely RCID fit across Interdisciplinary."
-    },
-    {
       "title": "BRIDGING MINDS AND SOCIETIES: PSYCHOLOGICAL AND SOCIAL INTERVENTION IN CONTEMPORARY COMMUNITIES",
       "source": "CFPList",
       "sourceUrl": "https://www.cfplist.com/CFP/50983",
@@ -1408,6 +1388,26 @@
       "excerpt": "This interdisciplinary scientific event aims to bring together researchers, academics, practitioners, and students from the fields of Psychology, Social Work, and Anthropology, providing a platform for academic dialogue, knowledge exchange, and the sharing of good practices. T",
       "fullDescription": "This interdisciplinary scientific event aims to bring together researchers, academics, practitioners, and students from the fields of Psychology, Social Work, and Anthropology, providing a platform for academic dialogue, knowledge exchange, and the sharing of good practices. T",
       "relevance": "Automatically surfaced as a likely RCID fit across Digital Humanities / Design, Pedagogy."
+    },
+    {
+      "title": "ALA 2027: Stevens and Humor",
+      "source": "UPenn CFP",
+      "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/110897",
+      "type": "CFP",
+      "deadlineType": "Submission",
+      "deadline": "2026-12-31",
+      "eventDate": "",
+      "location": "Wallace Stevens Society",
+      "status": "open",
+      "priority": "medium",
+      "confidence": "high",
+      "score": 42,
+      "fields": [
+        "Interdisciplinary"
+      ],
+      "excerpt": "Humor shines out from every era of Wallace Stevens’s writing. Already in full display in the eccentric titles (“The Comedian as the Letter C”), funny-peculiar anecdotes, and sardonic squibs of Harmonium (1923), Stevens’s humor infuses even late poems like “Not Ideas about the Thing But the Thing Itself,” with its wittily disproportionate comparison of a b...",
+      "fullDescription": "Humor shines out from every era of Wallace Stevens’s writing. Already in full display in the eccentric titles (“The Comedian as the Letter C”), funny-peculiar anecdotes, and sardonic squibs of Harmonium (1923), Stevens’s humor infuses even late poems like “Not Ideas about the Thing But the Thing Itself,” with its wittily disproportionate comparison of a bird’s “scrawny cry” to “A chorister whose c preceded the choir” ( CPP 452). (That line includes a cryptic-crossword-style pun: the c “pre-c-did” the choir. Don’t read too much into these two examples; Stevens could be funny with letters other than c.)",
+      "relevance": "Automatically surfaced as a likely RCID fit across Interdisciplinary."
     },
     {
       "title": "Call for Articles: Special Issue on William Faulkner",
@@ -2310,9 +2310,9 @@
       "confidence": "high",
       "score": 58,
       "fields": [
+        "Film / Media",
         "Digital Humanities / Design",
         "Funding",
-        "Film / Media",
         "Interdisciplinary"
       ],
       "excerpt": "Postmigration: Identity, Belonging and Cultural Transformation in Contemporary Societies Migration has profoundly shaped the cultural, social and political landscapes of contemporary societies. However, migration should not be understood merely as a process of geographical movement or as an experience limited to those who have personally migrated. In incr...",
@@ -2355,9 +2355,9 @@
       "confidence": "high",
       "score": 54,
       "fields": [
+        "Film / Media",
         "Digital Humanities / Design",
-        "Interdisciplinary",
-        "Film / Media"
+        "Interdisciplinary"
       ],
       "excerpt": "Call for PapersEnvironmental Studies: Nature, Culture and Society in a Changing World Environmental challenges have become among the most pressing concerns of contemporary societies, profoundly affecting ecological systems, cultural practices, political structures and human relationships with the natural world. Climate change, biodiversity loss, environme...",
       "fullDescription": "Call for PapersEnvironmental Studies: Nature, Culture and Society in a Changing World Environmental challenges have become among the most pressing concerns of contemporary societies, profoundly affecting ecological systems, cultural practices, political structures and human relationships with the natural world. Climate change, biodiversity loss, environmental degradation, resource depletion and increasing ecological inequalities have transformed the ways in which humanity understands its position within the environment. These developments call for critical reflection that extends beyond the natural sciences and considers the cultural, historical, philosophical, ethical and social dimensions of environmental change.",
@@ -2805,6 +2805,28 @@
       "relevance": "Automatically surfaced as a likely RCID fit across Film / Media, Art / Media Practice."
     },
     {
+      "title": "Pre-organized panel on Chekhov at this Moment",
+      "source": "UPenn CFP",
+      "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/111058",
+      "type": "Conference CFP",
+      "deadlineType": "Submission",
+      "deadline": "2027-01-08",
+      "eventDate": "2027-07-07",
+      "location": "Comparative Drama Conference",
+      "status": "open",
+      "priority": "low",
+      "confidence": "high",
+      "score": 32,
+      "fields": [
+        "Film / Media",
+        "Theory",
+        "Pedagogy"
+      ],
+      "excerpt": "The Comparative Drama Conference will be hosting its next meeting July 7-9, 2027 in London. Researchers will present papers on a wide range of subjects, including theatre, drama and performance studies. Comparative Drama Conference 2027 This pre-organized panel invites papers exploring new and renewed ways of understanding, staging, and teaching Chekhov’s...",
+      "fullDescription": "The Comparative Drama Conference will be hosting its next meeting July 7-9, 2027 in London. Researchers will present papers on a wide range of subjects, including theatre, drama and performance studies. Comparative Drama Conference 2027 This pre-organized panel invites papers exploring new and renewed ways of understanding, staging, and teaching Chekhov’s drama today.",
+      "relevance": "Automatically surfaced as a possible RCID fit across Pedagogy."
+    },
+    {
       "title": "Literary Work(s): Labour Entanglements in Literature",
       "source": "UPenn CFP",
       "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/110593",
@@ -2843,28 +2865,6 @@
       "excerpt": "ANTI / AUTHORITARIAN CALL FOR PAPERS It has become a cliché to talk about the rise of authoritarianism and fascism, but we are long past “rising.” They have risen. Comics, historically treated as disposable, have been engaging with authoritarianism for at least a century. Captain America punched Hitler in the face, but the superhero has also always had a...",
       "fullDescription": "ANTI / AUTHORITARIAN CALL FOR PAPERS It has become a cliché to talk about the rise of authoritarianism and fascism, but we are long past “rising.” They have risen. Comics, historically treated as disposable, have been engaging with authoritarianism for at least a century. Captain America punched Hitler in the face, but the superhero has also always had a strain of strong-man fascism within it.",
       "relevance": "Automatically surfaced as a possible RCID fit across Interdisciplinary."
-    },
-    {
-      "title": "Pre-organized panel on Chekhov at this Moment",
-      "source": "UPenn CFP",
-      "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/111058",
-      "type": "Conference CFP",
-      "deadlineType": "Submission",
-      "deadline": "2027-01-08",
-      "eventDate": "2027-07-07",
-      "location": "Comparative Drama Conference",
-      "status": "open",
-      "priority": "low",
-      "confidence": "high",
-      "score": 32,
-      "fields": [
-        "Pedagogy",
-        "Film / Media",
-        "Theory"
-      ],
-      "excerpt": "The Comparative Drama Conference will be hosting its next meeting July 7-9, 2027 in London. Researchers will present papers on a wide range of subjects, including theatre, drama and performance studies. Comparative Drama Conference 2027 This pre-organized panel invites papers exploring new and renewed ways of understanding, staging, and teaching Chekhov’s...",
-      "fullDescription": "The Comparative Drama Conference will be hosting its next meeting July 7-9, 2027 in London. Researchers will present papers on a wide range of subjects, including theatre, drama and performance studies. Comparative Drama Conference 2027 This pre-organized panel invites papers exploring new and renewed ways of understanding, staging, and teaching Chekhov’s drama today.",
-      "relevance": "Automatically surfaced as a possible RCID fit across Pedagogy."
     },
     {
       "title": "EGSO at Cornell Conference 2027: Trans",
@@ -3455,6 +3455,48 @@
       "relevance": "Automatically surfaced as a likely RCID fit across Film / Media, Art / Media Practice."
     },
     {
+      "title": "Heidegger Circle 2027",
+      "source": "CFPList",
+      "sourceUrl": "https://www.cfplist.com/CFP/50675",
+      "type": "CFP",
+      "deadlineType": "ABSTRACT",
+      "deadline": "2027-01-15",
+      "eventDate": "2027-05-14",
+      "location": "Cincinnati, Ohio · Heidegger Circle",
+      "status": "open",
+      "priority": "medium",
+      "confidence": "medium",
+      "score": 42,
+      "fields": [
+        "Digital Humanities / Design",
+        "Theory",
+        "Art / Media Practice"
+      ],
+      "excerpt": "The 61st meeting of the Heidegger Circle will be hosted by Xavier University at the 21c Museum Hotel in downtown Cincinnati, with a rotating exhibit of contemporary art, next door to the Contemporary Arts Center, designed by architect Zaha Hadid. Registration will include a co",
+      "fullDescription": "The 61st meeting of the Heidegger Circle will be hosted by Xavier University at the 21c Museum Hotel in downtown Cincinnati, with a rotating exhibit of contemporary art, next door to the Contemporary Arts Center, designed by architect Zaha Hadid. Registration will include a co",
+      "relevance": "Automatically surfaced as a likely RCID fit across Digital Humanities / Design, Theory, Art / Media Practice."
+    },
+    {
+      "title": "Mundane Religion — 2027 Graduate Student Conference",
+      "source": "UPenn CFP",
+      "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/111043",
+      "type": "Conference CFP",
+      "deadlineType": "Submission",
+      "deadline": "2027-01-15",
+      "eventDate": "2027-03-27",
+      "location": "Syracuse University Religion Graduate Organization",
+      "status": "open",
+      "priority": "medium",
+      "confidence": "high",
+      "score": 42,
+      "fields": [
+        "Art / Media Practice"
+      ],
+      "excerpt": "Syracuse University’s Religion Graduate Organization and Department of Religion invite proposals for their March 27, 2027 graduate student conference. Abstracts are due January 15, 2027. What makes something seem boring or unremarkable? What makes it worthy of attention? How do everyday actions shape how we live, think, and understand ourselves?",
+      "fullDescription": "Syracuse University’s Religion Graduate Organization and Department of Religion invite proposals for their March 27, 2027 graduate student conference. Abstracts are due January 15, 2027. What makes something seem boring or unremarkable? What makes it worthy of attention? How do everyday actions shape how we live, think, and understand ourselves?",
+      "relevance": "Automatically surfaced as a likely RCID fit across Art / Media Practice."
+    },
+    {
       "title": "Affect, Form and Matter in 17th-Century Literature",
       "source": "UPenn CFP",
       "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/109772",
@@ -3495,26 +3537,6 @@
       "excerpt": "FILM REVIEWS FOR THE QUINT",
       "fullDescription": "FILM REVIEWS FOR THE QUINT",
       "relevance": "Automatically surfaced as a likely RCID fit across Film / Media."
-    },
-    {
-      "title": "Mundane Religion — 2027 Graduate Student Conference",
-      "source": "UPenn CFP",
-      "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/111043",
-      "type": "Conference CFP",
-      "deadlineType": "Submission",
-      "deadline": "2027-01-15",
-      "eventDate": "2027-03-27",
-      "location": "Syracuse University Religion Graduate Organization",
-      "status": "open",
-      "priority": "medium",
-      "confidence": "high",
-      "score": 42,
-      "fields": [
-        "Art / Media Practice"
-      ],
-      "excerpt": "Syracuse University’s Religion Graduate Organization and Department of Religion invite proposals for their March 27, 2027 graduate student conference. Abstracts are due January 15, 2027. What makes something seem boring or unremarkable? What makes it worthy of attention? How do everyday actions shape how we live, think, and understand ourselves?",
-      "fullDescription": "Syracuse University’s Religion Graduate Organization and Department of Religion invite proposals for their March 27, 2027 graduate student conference. Abstracts are due January 15, 2027. What makes something seem boring or unremarkable? What makes it worthy of attention? How do everyday actions shape how we live, think, and understand ourselves?",
-      "relevance": "Automatically surfaced as a likely RCID fit across Art / Media Practice."
     },
     {
       "title": "The Bureaucratic Sublime: American Culture and the Federal Imagination (A Symposium)",
@@ -3577,28 +3599,6 @@
       "excerpt": "The Portuguese Association for English and American Studies will hold its forthcoming conference under the title \"The Humanities Write Back: Reclaiming the Value of Critical Thought and Creative Texts.\" The conference will focus on English-speaking or English mediated contexts and will be conducted principally in English, although papers in Portuguese are...",
       "fullDescription": "The Portuguese Association for English and American Studies will hold its forthcoming conference under the title \"The Humanities Write Back: Reclaiming the Value of Critical Thought and Creative Texts.\" The conference will focus on English-speaking or English mediated contexts and will be conducted principally in English, although papers in Portuguese are also welcome. At a time when the value, purpose, and public role of the Humanities are under severe pressure, yet again, this conference asks how the Humanities can respond, intervene, and",
       "relevance": "Automatically surfaced as a likely RCID fit across Interdisciplinary."
-    },
-    {
-      "title": "Heidegger Circle 2027",
-      "source": "CFPList",
-      "sourceUrl": "https://www.cfplist.com/CFP/50675",
-      "type": "CFP",
-      "deadlineType": "ABSTRACT",
-      "deadline": "2027-01-15",
-      "eventDate": "2027-05-14",
-      "location": "Cincinnati, Ohio · Heidegger Circle",
-      "status": "open",
-      "priority": "medium",
-      "confidence": "medium",
-      "score": 42,
-      "fields": [
-        "Digital Humanities / Design",
-        "Theory",
-        "Art / Media Practice"
-      ],
-      "excerpt": "The 61st meeting of the Heidegger Circle will be hosted by Xavier University at the 21c Museum Hotel in downtown Cincinnati, with a rotating exhibit of contemporary art, next door to the Contemporary Arts Center, designed by architect Zaha Hadid. Registration will include a co",
-      "fullDescription": "The 61st meeting of the Heidegger Circle will be hosted by Xavier University at the 21c Museum Hotel in downtown Cincinnati, with a rotating exhibit of contemporary art, next door to the Contemporary Arts Center, designed by architect Zaha Hadid. Registration will include a co",
-      "relevance": "Automatically surfaced as a likely RCID fit across Digital Humanities / Design, Theory, Art / Media Practice."
     },
     {
       "title": "The Museum of Fiction: Materialising Imaginary Worlds as Narratives",
@@ -5374,6 +5374,27 @@
       "relevance": "Automatically surfaced as a strong RCID fit across Rhetoric, Pedagogy, Publication, Art / Media Practice."
     },
     {
+      "title": "Teaching Telling Writing",
+      "source": "CFPList",
+      "sourceUrl": "https://www.cfplist.com/CFP/50590",
+      "type": "CFP",
+      "deadlineType": "ABSTRACT",
+      "deadline": "2027-03-01",
+      "eventDate": "2027-05-01",
+      "location": "CFPList",
+      "status": "open",
+      "priority": "high",
+      "confidence": "medium",
+      "score": 54,
+      "fields": [
+        "Rhetoric",
+        "Pedagogy"
+      ],
+      "excerpt": "Introduction: I teach composition to both undergraduate upperclassmen and first-year graduate students at my university. In both these classes, I have found the curricular material available to me lacking in a couple of ways: either it's outdated or it&rsqu",
+      "fullDescription": "Introduction: I teach composition to both undergraduate upperclassmen and first-year graduate students at my university. In both these classes, I have found the curricular material available to me lacking in a couple of ways: either it's outdated or it&rsqu",
+      "relevance": "Automatically surfaced as a strong RCID fit across Rhetoric, Pedagogy."
+    },
+    {
       "title": "Special Issue of The Australasian Journal of Popular Culture",
       "source": "UPenn CFP",
       "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/111001",
@@ -5394,27 +5415,6 @@
       "excerpt": "Ephemeral Aesthetics in Popular Culture: Transient Forms and the Meanings of Impermanence This special issue invites contributions that interrogate the dynamic forces shaping contemporary societies through the creation, circulation, disappearance, and memorialisation of temporary cultural forms. “Ephemeral aesthetics” describes a wide field of cultural ph...",
       "fullDescription": "Ephemeral Aesthetics in Popular Culture: Transient Forms and the Meanings of Impermanence This special issue invites contributions that interrogate the dynamic forces shaping contemporary societies through the creation, circulation, disappearance, and memorialisation of temporary cultural forms. “Ephemeral aesthetics” describes a wide field of cultural phenomena: digital, material, performative, environmental, and everyday that foreground impermanence not as a limitation but as an aesthetic, philosophical, and social condition.",
       "relevance": "Automatically surfaced as a strong RCID fit across Film / Media, Digital Humanities / Design, Publication."
-    },
-    {
-      "title": "Teaching Telling Writing",
-      "source": "CFPList",
-      "sourceUrl": "https://www.cfplist.com/CFP/50590",
-      "type": "CFP",
-      "deadlineType": "ABSTRACT",
-      "deadline": "2027-03-01",
-      "eventDate": "2027-05-01",
-      "location": "CFPList",
-      "status": "open",
-      "priority": "high",
-      "confidence": "medium",
-      "score": 54,
-      "fields": [
-        "Rhetoric",
-        "Pedagogy"
-      ],
-      "excerpt": "Introduction: I teach composition to both undergraduate upperclassmen and first-year graduate students at my university. In both these classes, I have found the curricular material available to me lacking in a couple of ways: either it's outdated or it&rsqu",
-      "fullDescription": "Introduction: I teach composition to both undergraduate upperclassmen and first-year graduate students at my university. In both these classes, I have found the curricular material available to me lacking in a couple of ways: either it's outdated or it&rsqu",
-      "relevance": "Automatically surfaced as a strong RCID fit across Rhetoric, Pedagogy."
     },
     {
       "title": "International Symposium on Exchanges and Mutual Learning Among Civilizations: Pearl S. Buck and the Future of Cross-Cultural Understanding",
