@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "summary": {
     "kicker": "Generated Opportunities",
     "title": "Candidate pool and automation audit.",
@@ -47,12 +47,12 @@
       "count": 9
     },
     {
-      "source": "UPenn CFP: Science and Culture",
+      "source": "UPenn CFP: Pedagogy",
       "count": 8
     },
     {
-      "source": "UPenn CFP: Pedagogy",
-      "count": 7
+      "source": "UPenn CFP: Science and Culture",
+      "count": 8
     },
     {
       "source": "UPenn CFP: Cultural Studies",
@@ -68,6 +68,10 @@
     },
     {
       "source": "UPenn CFP: Theory",
+      "count": 6
+    },
+    {
+      "source": "UPenn CFP: African American",
       "count": 6
     },
     {
@@ -91,16 +95,12 @@
       "count": 5
     },
     {
-      "source": "UPenn CFP: African American",
-      "count": 5
-    },
-    {
       "source": "UPenn CFP: Translation Studies",
       "count": 5
     },
     {
       "source": "CFPList",
-      "count": 4
+      "count": 5
     },
     {
       "source": "ACLS Competitions and Deadlines",
@@ -151,7 +151,7 @@
       "sourceUrl": "https://www.cfplist.com/CFP/50937",
       "type": "Conference CFP",
       "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-22",
+      "deadline": "2026-12-23",
       "eventDate": "2027-01-18",
       "location": "Bangalore · Mount Carmel(Deemed to be University)",
       "status": "open",
@@ -176,7 +176,7 @@
       "sourceUrl": "https://www.cfplist.com/CFP/50366",
       "type": "Edited Collection",
       "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-22",
+      "deadline": "2026-12-23",
       "eventDate": "2027-02-10",
       "location": "N/A · N/A",
       "status": "open",
@@ -202,7 +202,7 @@
       "sourceUrl": "https://www.cfplist.com/CFP/50383",
       "type": "Conference CFP",
       "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-22",
+      "deadline": "2026-12-23",
       "eventDate": "2027-04-01",
       "location": "St. Louis, MO · College English Association (CEA)",
       "status": "open",
@@ -225,7 +225,7 @@
       "sourceUrl": "https://www.cfplist.com/CFP/50202",
       "type": "Conference CFP",
       "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-22",
+      "deadline": "2026-12-23",
       "eventDate": "2027-04-01",
       "location": "St. Louis, Missouri · College English Association",
       "status": "open",
@@ -248,7 +248,7 @@
       "sourceUrl": "https://www.cfplist.com/CFP/50201",
       "type": "Conference CFP",
       "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-22",
+      "deadline": "2026-12-23",
       "eventDate": "2027-04-01",
       "location": "St. Louis, MO · College English Association (CEA)",
       "status": "open",
@@ -271,7 +271,7 @@
       "sourceUrl": "https://www.cfplist.com/CFP/47101",
       "type": "Edited Collection",
       "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-22",
+      "deadline": "2026-12-23",
       "eventDate": "2027-03-31",
       "location": "· University of Madeira",
       "status": "open",
@@ -297,7 +297,7 @@
       "sourceUrl": "https://www.cfplist.com/CFP/49815",
       "type": "Conference CFP",
       "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-22",
+      "deadline": "2026-12-23",
       "eventDate": "2027-04-01",
       "location": "St. Louis, MO · College English Association/CEA",
       "status": "open",
@@ -320,7 +320,7 @@
       "sourceUrl": "https://www.cfplist.com/CFP/49243",
       "type": "Journal CFP",
       "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-22",
+      "deadline": "2026-12-23",
       "eventDate": "2027-06-01",
       "location": "CFPList",
       "status": "open",
@@ -1366,7 +1366,8 @@
       "publishMode": "auto",
       "score": 54,
       "fields": [
-        "Digital Humanities / Design"
+        "Digital Humanities / Design",
+        "Interdisciplinary"
       ],
       "excerpt": "Call for PapersEnvironmental Studies: Nature, Culture and Society in a Changing World Environmental challenges have become among the most pressing concerns of contemporary societies, profoundly affecting ecological systems, cultural practices, political structures and human relationships with the natural world. Climate change, biodiversity loss, environme...",
       "fullDescription": "Call for PapersEnvironmental Studies: Nature, Culture and Society in a Changing World Environmental challenges have become among the most pressing concerns of contemporary societies, profoundly affecting ecological systems, cultural practices, political structures and human relationships with the natural world. Climate change, biodiversity loss, environmental degradation, resource depletion and increasing ecological inequalities have transformed the ways in which humanity understands its position within the environment. These developments call for critical reflection that extends beyond the natural sciences and considers the cultural, historical, philosophical, ethical and social dimensions of environmental change.",
@@ -1536,6 +1537,29 @@
       "excerpt": "The 2027 Symposium of the Applied Rhetoric Collaborative will be held in a fully virtual format on April 23 and April 24, 2027. Proposals will be due January 5, 2027.",
       "fullDescription": "The 2027 Symposium of the Applied Rhetoric Collaborative will be held in a fully virtual format on April 23 and April 24, 2027. Proposals will be due January 5, 2027.",
       "relevance": "Automatically surfaced as a strong RCID fit across Rhetoric, Digital Humanities / Design.",
+      "publish": true
+    },
+    {
+      "title": "The Stories We Carry: African American Life Writing and Collective Memory",
+      "source": "UPenn CFP",
+      "sourceName": "UPenn CFP: African American",
+      "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/110501",
+      "type": "CFP",
+      "deadlineType": "Submission",
+      "deadline": "2027-01-05",
+      "eventDate": "2027-03-04",
+      "location": "Kajsa Henry/FAMU English & Modern Languages",
+      "status": "open",
+      "priority": "medium",
+      "confidence": "high",
+      "publishMode": "auto",
+      "score": 42,
+      "fields": [
+        "Art / Media Practice"
+      ],
+      "excerpt": "Call for Participants: English & Modern Languages Department @ FAMU 19th Annual Spring Literary Forum, March 4-6, 2027 The Stories We Carry: African American Life Writing and Collective Memory",
+      "fullDescription": "Call for Participants: English & Modern Languages Department @ FAMU 19th Annual Spring Literary Forum, March 4-6, 2027 The Stories We Carry: African American Life Writing and Collective Memory",
+      "relevance": "Automatically surfaced as a likely RCID fit across Art / Media Practice.",
       "publish": true
     },
     {
@@ -2780,6 +2804,29 @@
       "publish": true
     },
     {
+      "title": "\"Emerson and Poetry\" at ALA",
+      "source": "UPenn CFP",
+      "sourceName": "UPenn CFP: Pedagogy",
+      "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/110473",
+      "type": "Conference CFP",
+      "deadlineType": "Submission",
+      "deadline": "2027-01-15",
+      "eventDate": "2027-05-26",
+      "location": "Ralph Waldo Emerson Society",
+      "status": "open",
+      "priority": "low",
+      "confidence": "high",
+      "publishMode": "auto",
+      "score": 32,
+      "fields": [
+        "Pedagogy"
+      ],
+      "excerpt": "The Ralph Waldo Emerson Society invites proposals for a panel on “Emerson and Poetry” at the American Literature Association’s 38th Annual Conference, to be held May 26–29, 2027, in Boston at the Westin Copley Place, 10 Huntington Avenue, Boston, MA. In “Circles” (1841), Emerson describes “the poet” as a representative seer who breaks the reader’s “whole...",
+      "fullDescription": "The Ralph Waldo Emerson Society invites proposals for a panel on “Emerson and Poetry” at the American Literature Association’s 38th Annual Conference, to be held May 26–29, 2027, in Boston at the Westin Copley Place, 10 Huntington Avenue, Boston, MA. In “Circles” (1841), Emerson describes “the poet” as a representative seer who breaks the reader’s “whole chain of habits” while opening up new possibilities.",
+      "relevance": "Automatically surfaced as a possible RCID fit across Pedagogy.",
+      "publish": true
+    },
+    {
       "title": "New Possibilities for Mutual Tolerance among Christians, Muslims, and Jews: With Special Reference to the Status of Christian and Muslim Communities i",
       "source": "CFPList",
       "sourceName": "CFPList: Film, TV & Media",
@@ -3131,6 +3178,29 @@
       "fullDescription": "The Roger Mudd Center for Ethics at Washington and Lee University is pleased to invite undergraduate submissions to the yearly Mudd Undergraduate Journal of Ethics (MUJE), one of the nation’s few undergraduate journal productions focused on ethics. MUJE values diverse topics in ethics that engage interdisciplinary content and readership across all academic curricula in the exploration of human well-being and values.",
       "relevance": "Automatically surfaced as a likely RCID fit across Rhetoric, Publication.",
       "publish": true
+    },
+    {
+      "title": "Protest, participate, democratise: Comparative perspectives on student mobilisations, from the 1960s to the 2020s",
+      "source": "CFPList",
+      "sourceName": "CFPList",
+      "sourceUrl": "https://www.cfplist.com/CFP/51262",
+      "type": "Conference CFP",
+      "deadlineType": "ABSTRACT",
+      "deadline": "2027-01-25",
+      "eventDate": "2027-02-11",
+      "location": "Yerevan · Université de Poitiers and Université Française en Arménie",
+      "status": "open",
+      "priority": "medium",
+      "confidence": "medium",
+      "publishMode": "candidate",
+      "score": 34,
+      "fields": [
+        "Art / Media Practice"
+      ],
+      "excerpt": "The call for papers is available in all six conference languages (French, English, German, Spanish, Italian and Portuguese) at the official link: https://networks.h-net.org/group/announcements/20174028/protest-participate-democratise-comparative-perspecti",
+      "fullDescription": "The call for papers is available in all six conference languages (French, English, German, Spanish, Italian and Portuguese) at the official link: https://networks.h-net.org/group/announcements/20174028/protest-participate-democratise-comparative-perspecti",
+      "relevance": "Automatically surfaced as a likely RCID fit across Art / Media Practice.",
+      "publish": false
     },
     {
       "title": "Wilson College Humanities Conference: The Human in the Humanities",
@@ -5073,7 +5143,7 @@
       "type": "CFP",
       "deadlineType": "Submission",
       "deadline": "2027-04-01",
-      "eventDate": "2027-10-07",
+      "eventDate": "",
       "location": "RMMLA/Rocky Mountain Modern Language Association",
       "status": "open",
       "priority": "medium",
@@ -5081,8 +5151,7 @@
       "publishMode": "auto",
       "score": 46,
       "fields": [
-        "Art / Media Practice",
-        "Interdisciplinary"
+        "Art / Media Practice"
       ],
       "excerpt": "Call for Papers The Poetics of Liminality: The Poet and the State In Martin Heidegger’s essay, “What are Poets for?” Heidegger draws upon the poet, Hölderlin, who asks in his poem “Bread and Wine,” “…and what are poets for in a destitute time?” He explains, “To be a poet in a destitute time means: to attend, singing, to the trace of the fugitive gods.” He...",
       "fullDescription": "Call for Papers The Poetics of Liminality: The Poet and the State In Martin Heidegger’s essay, “What are Poets for?” Heidegger draws upon the poet, Hölderlin, who asks in his poem “Bread and Wine,” “…and what are poets for in a destitute time?” He explains, “To be a poet in a destitute time means: to attend, singing, to the trace of the fugitive gods.” He does this during what we are told, “Long is the destitute time of the world’s night.” The Poet in his wandering seeks to recover this tracing across the liminal night.",
