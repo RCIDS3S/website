@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "summary": {
     "kicker": "Generated Opportunities",
     "title": "Candidate pool and automation audit.",
@@ -19,12 +19,12 @@
       "count": 14
     },
     {
-      "source": "CFPList: Philosophy",
+      "source": "UPenn CFP: Modernist Studies",
       "count": 14
     },
     {
-      "source": "UPenn CFP: Modernist Studies",
-      "count": 13
+      "source": "CFPList: Philosophy",
+      "count": 14
     },
     {
       "source": "CFPList: Pedagogy",
@@ -39,6 +39,10 @@
       "count": 11
     },
     {
+      "source": "UPenn CFP: Pedagogy",
+      "count": 9
+    },
+    {
       "source": "UPenn CFP: Theatre and Performance Studies",
       "count": 9
     },
@@ -47,20 +51,16 @@
       "count": 9
     },
     {
-      "source": "UPenn CFP: Pedagogy",
+      "source": "UPenn CFP: Cultural Studies",
+      "count": 8
+    },
+    {
+      "source": "UPenn CFP: Film and Television",
       "count": 8
     },
     {
       "source": "UPenn CFP: Science and Culture",
       "count": 8
-    },
-    {
-      "source": "UPenn CFP: Cultural Studies",
-      "count": 7
-    },
-    {
-      "source": "UPenn CFP: Film and Television",
-      "count": 7
     },
     {
       "source": "UPenn CFP: Professional Topics",
@@ -151,7 +151,7 @@
       "sourceUrl": "https://www.cfplist.com/CFP/50937",
       "type": "Conference CFP",
       "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-23",
+      "deadline": "2026-12-24",
       "eventDate": "2027-01-18",
       "location": "Bangalore · Mount Carmel(Deemed to be University)",
       "status": "open",
@@ -176,7 +176,7 @@
       "sourceUrl": "https://www.cfplist.com/CFP/50366",
       "type": "Edited Collection",
       "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-23",
+      "deadline": "2026-12-24",
       "eventDate": "2027-02-10",
       "location": "N/A · N/A",
       "status": "open",
@@ -202,7 +202,7 @@
       "sourceUrl": "https://www.cfplist.com/CFP/50383",
       "type": "Conference CFP",
       "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-23",
+      "deadline": "2026-12-24",
       "eventDate": "2027-04-01",
       "location": "St. Louis, MO · College English Association (CEA)",
       "status": "open",
@@ -225,7 +225,7 @@
       "sourceUrl": "https://www.cfplist.com/CFP/50202",
       "type": "Conference CFP",
       "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-23",
+      "deadline": "2026-12-24",
       "eventDate": "2027-04-01",
       "location": "St. Louis, Missouri · College English Association",
       "status": "open",
@@ -248,7 +248,7 @@
       "sourceUrl": "https://www.cfplist.com/CFP/50201",
       "type": "Conference CFP",
       "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-23",
+      "deadline": "2026-12-24",
       "eventDate": "2027-04-01",
       "location": "St. Louis, MO · College English Association (CEA)",
       "status": "open",
@@ -271,7 +271,7 @@
       "sourceUrl": "https://www.cfplist.com/CFP/47101",
       "type": "Edited Collection",
       "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-23",
+      "deadline": "2026-12-24",
       "eventDate": "2027-03-31",
       "location": "· University of Madeira",
       "status": "open",
@@ -297,7 +297,7 @@
       "sourceUrl": "https://www.cfplist.com/CFP/49815",
       "type": "Conference CFP",
       "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-23",
+      "deadline": "2026-12-24",
       "eventDate": "2027-04-01",
       "location": "St. Louis, MO · College English Association/CEA",
       "status": "open",
@@ -320,7 +320,7 @@
       "sourceUrl": "https://www.cfplist.com/CFP/49243",
       "type": "Journal CFP",
       "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-23",
+      "deadline": "2026-12-24",
       "eventDate": "2027-06-01",
       "location": "CFPList",
       "status": "open",
@@ -2827,6 +2827,29 @@
       "publish": true
     },
     {
+      "title": "Recovery and Re-Enchantment: Romantic and Modernist Traits in Contemporary British Fiction",
+      "source": "UPenn CFP",
+      "sourceName": "UPenn CFP: Modernist Studies",
+      "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/111310",
+      "type": "Journal CFP",
+      "deadlineType": "Submission",
+      "deadline": "2027-01-15",
+      "eventDate": "",
+      "location": "European Journal of English Studies",
+      "status": "open",
+      "priority": "low",
+      "confidence": "high",
+      "publishMode": "auto",
+      "score": 32,
+      "fields": [
+        "Publication"
+      ],
+      "excerpt": "Call for Papers Recovery and Re-Enchantment: Romantic and Modernist Traits in Contemporary British Fiction European Journal of English Studies , volume 32 (2028) Guest Editors : Susana Onega (University of Zaragoza) and Gerd Bayer (University of Erlangen) This special issue seeks to explore the ways in which contemporary British fiction writers are imagin...",
+      "fullDescription": "Call for Papers Recovery and Re-Enchantment: Romantic and Modernist Traits in Contemporary British Fiction European Journal of English Studies , volume 32 (2028) Guest Editors : Susana Onega (University of Zaragoza) and Gerd Bayer (University of Erlangen) This special issue seeks to explore the ways in which contemporary British fiction writers are imagining hopeful alternatives to the generalised perception that we are living in a state of alienation, fostered by the technological and scientific revolutions",
+      "relevance": "Automatically surfaced as a possible RCID fit across Publication.",
+      "publish": true
+    },
+    {
       "title": "New Possibilities for Mutual Tolerance among Christians, Muslims, and Jews: With Special Reference to the Status of Christian and Muslim Communities i",
       "source": "CFPList",
       "sourceName": "CFPList: Film, TV & Media",
@@ -3915,6 +3938,30 @@
       "publish": true
     },
     {
+      "title": "Call for Submissions: Central Asian Women’s Cinema",
+      "source": "UPenn CFP",
+      "sourceName": "UPenn CFP: Film and Television",
+      "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/111297",
+      "type": "Journal CFP",
+      "deadlineType": "Submission",
+      "deadline": "2027-02-01",
+      "eventDate": "",
+      "location": "Nace Zavrl (Editor, Senses of Cinema)",
+      "status": "open",
+      "priority": "medium",
+      "confidence": "high",
+      "publishMode": "auto",
+      "score": 46,
+      "fields": [
+        "Film / Media",
+        "Publication"
+      ],
+      "excerpt": "Senses of Cinema is inviting proposals for a dossier on Central Asian Women’s Cinema, slated for publication in August 2027, in Issue 122 of the journal.",
+      "fullDescription": "Senses of Cinema is inviting proposals for a dossier on Central Asian Women’s Cinema, slated for publication in August 2027, in Issue 122 of the journal.",
+      "relevance": "Automatically surfaced as a likely RCID fit across Film / Media, Publication.",
+      "publish": true
+    },
+    {
       "title": "Call for Papers: Journal of Illustration Volume 15",
       "source": "UPenn CFP",
       "sourceName": "UPenn CFP: Journals and Collections",
@@ -4076,6 +4123,29 @@
       "excerpt": "Call for Book Chapters: The Handbook of Witchcraft and Sorcery Volume Editors: Assoc. Prof. Cenk Tan (Pamukkale University, Türkiye) Assoc. Prof. Milena &Scaron;kobo (Sinergija University, Bosnia and Herzegovina) Assoc. Prof. Nazan Y?ld?z &Cce",
       "fullDescription": "Call for Book Chapters: The Handbook of Witchcraft and Sorcery Volume Editors: Assoc. Prof. Cenk Tan (Pamukkale University, Türkiye) Assoc. Prof. Milena &Scaron;kobo (Sinergija University, Bosnia and Herzegovina) Assoc. Prof. Nazan Y?ld?z &Cce",
       "relevance": "Automatically surfaced as a possible RCID fit across Film / Media, Publication.",
+      "publish": true
+    },
+    {
+      "title": "Haunted Landscapes 3 Conference: Falmouth University, June 30 to 2nd July 2027",
+      "source": "UPenn CFP",
+      "sourceName": "UPenn CFP: Cultural Studies",
+      "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/111281",
+      "type": "Conference CFP",
+      "deadlineType": "Submission",
+      "deadline": "2027-02-01",
+      "eventDate": "",
+      "location": "Falmouth University/Dark Economies",
+      "status": "open",
+      "priority": "low",
+      "confidence": "high",
+      "publishMode": "auto",
+      "score": 28,
+      "fields": [
+        "Interdisciplinary"
+      ],
+      "excerpt": "In 2014 and 2023, Falmouth University hosted two of its most successful conferences: Haunted Landscapes. This conference is round three of that event, which will again be held in beautiful Cornwall on the Falmouth Campus, set in lush tropical gardens and only a few minutes’ walk away from its picturesque town and beaches.",
+      "fullDescription": "In 2014 and 2023, Falmouth University hosted two of its most successful conferences: Haunted Landscapes. This conference is round three of that event, which will again be held in beautiful Cornwall on the Falmouth Campus, set in lush tropical gardens and only a few minutes’ walk away from its picturesque town and beaches.",
+      "relevance": "Automatically surfaced as a possible RCID fit across Interdisciplinary.",
       "publish": true
     },
     {
@@ -4362,6 +4432,30 @@
       "fullDescription": "ENERGY & MEMORY Forget Sustainability, Think Multiple Realisability A Cross-Disciplinary Conference Arnolifini, Bristol, UK 27 — 29 May 2027 'Sustainability' is per",
       "relevance": "Automatically surfaced as a possible RCID fit across Theory.",
       "publish": false
+    },
+    {
+      "title": "Rethinking Second Language Acquisition and Cognitive Science in the Age of AI",
+      "source": "UPenn CFP",
+      "sourceName": "UPenn CFP: Pedagogy",
+      "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/111285",
+      "type": "Conference CFP",
+      "deadlineType": "Submission",
+      "deadline": "2027-02-17",
+      "eventDate": "",
+      "location": "Faculty of Letters and Human Sciences (FLSH), Cadi Ayyad University,",
+      "status": "open",
+      "priority": "medium",
+      "confidence": "high",
+      "publishMode": "auto",
+      "score": 46,
+      "fields": [
+        "AI",
+        "Pedagogy"
+      ],
+      "excerpt": "Call for Papers First International Conference in the Series: Rethinking Knowledge and Language in the Age of AI Rethinking Second Language Acquisition and Cognitive Science in the Age of AI Faculty of Letters and Human Sciences (FLSH), Cadi Ayyad University, Marrakech, Morocco Dates: April 6 to 7, 2027",
+      "fullDescription": "Call for Papers First International Conference in the Series: Rethinking Knowledge and Language in the Age of AI Rethinking Second Language Acquisition and Cognitive Science in the Age of AI Faculty of Letters and Human Sciences (FLSH), Cadi Ayyad University, Marrakech, Morocco Dates: April 6 to 7, 2027",
+      "relevance": "Automatically surfaced as a likely RCID fit across AI, Pedagogy.",
+      "publish": true
     },
     {
       "title": "2027 Imagining Social WorldsOnline Symposium, 17–18 March 2027",
