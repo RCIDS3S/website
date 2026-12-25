@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "summary": {
     "kicker": "Generated Opportunities",
     "title": "Candidate pool and automation audit.",
@@ -8,7 +8,7 @@
   "sourceSummary": [
     {
       "source": "UPenn CFP: Humanities Computing and the Internet",
-      "count": 31
+      "count": 30
     },
     {
       "source": "CFPList: Film, TV & Media",
@@ -39,11 +39,11 @@
       "count": 11
     },
     {
-      "source": "UPenn CFP: Pedagogy",
-      "count": 9
+      "source": "UPenn CFP: Theatre and Performance Studies",
+      "count": 10
     },
     {
-      "source": "UPenn CFP: Theatre and Performance Studies",
+      "source": "UPenn CFP: Pedagogy",
       "count": 9
     },
     {
@@ -59,20 +59,16 @@
       "count": 8
     },
     {
-      "source": "UPenn CFP: Science and Culture",
-      "count": 8
-    },
-    {
-      "source": "UPenn CFP: Professional Topics",
-      "count": 6
-    },
-    {
       "source": "UPenn CFP: Theory",
-      "count": 6
+      "count": 7
     },
     {
       "source": "UPenn CFP: African American",
-      "count": 6
+      "count": 7
+    },
+    {
+      "source": "UPenn CFP: Science and Culture",
+      "count": 7
     },
     {
       "source": "UPenn CFP: Graduate Conferences",
@@ -95,12 +91,16 @@
       "count": 5
     },
     {
-      "source": "UPenn CFP: Translation Studies",
+      "source": "UPenn CFP: Professional Topics",
       "count": 5
     },
     {
       "source": "CFPList",
       "count": 5
+    },
+    {
+      "source": "UPenn CFP: Translation Studies",
+      "count": 4
     },
     {
       "source": "ACLS Competitions and Deadlines",
@@ -115,15 +115,11 @@
       "count": 3
     },
     {
-      "source": "UPenn CFP: Ethnicity and National Identity",
+      "source": "UPenn CFP: Online Conferences",
       "count": 2
     },
     {
       "source": "CFPList: Professional Communication Search",
-      "count": 1
-    },
-    {
-      "source": "UPenn CFP: Online Conferences",
       "count": 1
     },
     {
@@ -139,204 +135,15 @@
       "count": 1
     },
     {
+      "source": "UPenn CFP: Ethnicity and National Identity",
+      "count": 1
+    },
+    {
       "source": "UPenn CFP: International Conferences",
       "count": 1
     }
   ],
   "items": [
-    {
-      "title": "The Political Influencer: Practices, Mediation and Effects in Digital Spaces",
-      "source": "CFPList",
-      "sourceName": "CFPList: Communication Studies Search",
-      "sourceUrl": "https://www.cfplist.com/CFP/50937",
-      "type": "Conference CFP",
-      "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-24",
-      "eventDate": "2027-01-18",
-      "location": "Bangalore · Mount Carmel(Deemed to be University)",
-      "status": "open",
-      "priority": "medium",
-      "confidence": "medium",
-      "publishMode": "auto",
-      "score": 42,
-      "fields": [
-        "Communication",
-        "Digital Humanities / Design",
-        "Art / Media Practice"
-      ],
-      "excerpt": "Discourses is an annual two-day academic conference organized by the Department of Communication Studies at Mount Carmel (Deemed to be University). The Political Influencer: This conference is our attempt to examine this new subject outside their preferred habitat o",
-      "fullDescription": "Discourses is an annual two-day academic conference organized by the Department of Communication Studies at Mount Carmel (Deemed to be University). The Political Influencer: This conference is our attempt to examine this new subject outside their preferred habitat o",
-      "relevance": "Automatically surfaced as a likely RCID fit across Communication, Digital Humanities / Design, Art / Media Practice.",
-      "publish": true
-    },
-    {
-      "title": "The Ghost in the Machine Learns to Speak for the Dead: AI, Rhetorical Resurrection, the the Injustice of Synthetic Voice",
-      "source": "CFPList",
-      "sourceName": "CFPList: Technical Communication Search",
-      "sourceUrl": "https://www.cfplist.com/CFP/50366",
-      "type": "Edited Collection",
-      "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-24",
-      "eventDate": "2027-02-10",
-      "location": "N/A · N/A",
-      "status": "open",
-      "priority": "medium",
-      "confidence": "medium",
-      "publishMode": "auto",
-      "score": 38,
-      "fields": [
-        "Rhetoric",
-        "Technical Communication",
-        "AI",
-        "Publication"
-      ],
-      "excerpt": "CALL FOR CHAPTER PROPOSAL The Ghost in the Machine Learns to Speak for the Dead: AI, Rhetorical Resurrection, the the Injustice of Synthetic Voice An edited Collection, edited by Shiva Hari Mainaly, PhD, University of Memphis",
-      "fullDescription": "CALL FOR CHAPTER PROPOSAL The Ghost in the Machine Learns to Speak for the Dead: AI, Rhetorical Resurrection, the the Injustice of Synthetic Voice An edited Collection, edited by Shiva Hari Mainaly, PhD, University of Memphis",
-      "relevance": "Automatically surfaced as a likely RCID fit across Rhetoric, Technical Communication, AI, Publication.",
-      "publish": true
-    },
-    {
-      "title": "British Literature, pre-1660 (Due 11/1 for CEA 2027: Apr. 1-3)",
-      "source": "CFPList",
-      "sourceName": "CFPList: Technical Communication Search",
-      "sourceUrl": "https://www.cfplist.com/CFP/50383",
-      "type": "Conference CFP",
-      "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-24",
-      "eventDate": "2027-04-01",
-      "location": "St. Louis, MO · College English Association (CEA)",
-      "status": "open",
-      "priority": "medium",
-      "confidence": "medium",
-      "publishMode": "auto",
-      "score": 30,
-      "fields": [
-        "Technical Communication"
-      ],
-      "excerpt": "Call for Papers: British Literature, pre-1600 at CEA 2027 Apr. 1-3, 2027 | St. Louis, Missouri The Westin St. Louis Hotel https://cea-web.org/the-conference-hotel The College English Association, a gathering of sc",
-      "fullDescription": "Call for Papers: British Literature, pre-1600 at CEA 2027 Apr. 1-3, 2027 | St. Louis, Missouri The Westin St. Louis Hotel https://cea-web.org/the-conference-hotel The College English Association, a gathering of sc",
-      "relevance": "Automatically surfaced as a possible RCID fit across Technical Communication.",
-      "publish": true
-    },
-    {
-      "title": "Call for Papers: Children’s and Young Adult Literature at CEA 2027",
-      "source": "CFPList",
-      "sourceName": "CFPList: Technical Communication Search",
-      "sourceUrl": "https://www.cfplist.com/CFP/50202",
-      "type": "Conference CFP",
-      "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-24",
-      "eventDate": "2027-04-01",
-      "location": "St. Louis, Missouri · College English Association",
-      "status": "open",
-      "priority": "medium",
-      "confidence": "medium",
-      "publishMode": "auto",
-      "score": 30,
-      "fields": [
-        "Technical Communication"
-      ],
-      "excerpt": "Call for Papers: [Children's and Young Adult Literature] at CEA 2027 Apr. 1-3, 2027 | St. Louis, Missouri The Westin St. Louis Hotel https://cea-web.org/the-conference-hotel The College English Association, a gathering of scholar-teach",
-      "fullDescription": "Call for Papers: [Children's and Young Adult Literature] at CEA 2027 Apr. 1-3, 2027 | St. Louis, Missouri The Westin St. Louis Hotel https://cea-web.org/the-conference-hotel The College English Association, a gathering of scholar-teach",
-      "relevance": "Automatically surfaced as a possible RCID fit across Technical Communication.",
-      "publish": true
-    },
-    {
-      "title": "BIPOC & Asian American Literature (CEA 4/1-4/3/27)",
-      "source": "CFPList",
-      "sourceName": "CFPList: Technical Communication Search",
-      "sourceUrl": "https://www.cfplist.com/CFP/50201",
-      "type": "Conference CFP",
-      "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-24",
-      "eventDate": "2027-04-01",
-      "location": "St. Louis, MO · College English Association (CEA)",
-      "status": "open",
-      "priority": "medium",
-      "confidence": "medium",
-      "publishMode": "auto",
-      "score": 30,
-      "fields": [
-        "Technical Communication"
-      ],
-      "excerpt": "Call for Papers: BIPOC & Asian American Literature at CEA 2027 (4/1-4/3/27) Apr. 1-3, 2027 | St. Louis, Missouri The Westin St. Louis Hotel https://cea-web.org/the-conference-hotel The College English Association, a gather",
-      "fullDescription": "Call for Papers: BIPOC & Asian American Literature at CEA 2027 (4/1-4/3/27) Apr. 1-3, 2027 | St. Louis, Missouri The Westin St. Louis Hotel https://cea-web.org/the-conference-hotel The College English Association, a gather",
-      "relevance": "Automatically surfaced as a possible RCID fit across Technical Communication.",
-      "publish": true
-    },
-    {
-      "title": "Call for Chapters: Rhetoric and Communication. Interdisciplinary Studies in the Humanities",
-      "source": "CFPList",
-      "sourceName": "CFPList: Communication Studies Search",
-      "sourceUrl": "https://www.cfplist.com/CFP/47101",
-      "type": "Edited Collection",
-      "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-24",
-      "eventDate": "2027-03-31",
-      "location": "· University of Madeira",
-      "status": "open",
-      "priority": "medium",
-      "confidence": "medium",
-      "publishMode": "auto",
-      "score": 30,
-      "fields": [
-        "Rhetoric",
-        "Communication",
-        "Publication",
-        "Art / Media Practice"
-      ],
-      "excerpt": "Call for Chapters Rhetoric and Communication. Interdisciplinary Studies in the Humanities The intersection of Rhetoric and Communication continues to attract the interest of many scholars, particularly within the",
-      "fullDescription": "Call for Chapters Rhetoric and Communication. Interdisciplinary Studies in the Humanities The intersection of Rhetoric and Communication continues to attract the interest of many scholars, particularly within the",
-      "relevance": "Automatically surfaced as a possible RCID fit across Rhetoric, Communication, Publication, Art / Media Practice.",
-      "publish": true
-    },
-    {
-      "title": "CEA 2027 : COLLEGE ENGLISH ASSOCIATION ANNUAL CONFERENCE",
-      "source": "CFPList",
-      "sourceName": "CFPList: Technical Communication Search",
-      "sourceUrl": "https://www.cfplist.com/CFP/49815",
-      "type": "Conference CFP",
-      "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-24",
-      "eventDate": "2027-04-01",
-      "location": "St. Louis, MO · College English Association/CEA",
-      "status": "open",
-      "priority": "medium",
-      "confidence": "medium",
-      "publishMode": "auto",
-      "score": 26,
-      "fields": [
-        "Technical Communication"
-      ],
-      "excerpt": "56TH ANNUAL COLLEGE ENGLISH ASSOCIATION CONFERENCE CEA 2027/GATEWAYS WESTIN HOTEL/ST. LOUIS, MO. APRIL1-3,2027 CONFERENCE THEME:GATEWAYS PAPERS ON GENERAL TOPICS ALSO WELCOMED For its 2027 annual conference, the College English Association (",
-      "fullDescription": "56TH ANNUAL COLLEGE ENGLISH ASSOCIATION CONFERENCE CEA 2027/GATEWAYS WESTIN HOTEL/ST. LOUIS, MO. APRIL1-3,2027 CONFERENCE THEME:GATEWAYS PAPERS ON GENERAL TOPICS ALSO WELCOMED For its 2027 annual conference, the College English Association (",
-      "relevance": "Automatically surfaced as a possible RCID fit across Technical Communication.",
-      "publish": false
-    },
-    {
-      "title": "Litera: Journal of Language, Literature and Culture Studies-Call for Papers Volume 37, Issues 1 & 2, 2027",
-      "source": "CFPList",
-      "sourceName": "CFPList: Communication Studies Search",
-      "sourceUrl": "https://www.cfplist.com/CFP/49243",
-      "type": "Journal CFP",
-      "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-24",
-      "eventDate": "2027-06-01",
-      "location": "CFPList",
-      "status": "open",
-      "priority": "medium",
-      "confidence": "medium",
-      "publishMode": "auto",
-      "score": 16,
-      "fields": [
-        "Communication",
-        "Publication"
-      ],
-      "excerpt": "Call for Papers — Volume 37, Issue 1 & 2 (2027) Dear Colleagues, Litera: Journal of Language, Literature and Culture Studies,",
-      "fullDescription": "Call for Papers — Volume 37, Issue 1 & 2 (2027) Dear Colleagues, Litera: Journal of Language, Literature and Culture Studies,",
-      "relevance": "Automatically surfaced as a possible RCID fit across Communication, Publication.",
-      "publish": false
-    },
     {
       "title": "Call for Papers — Digital Culture and Education in the December 2026 IRP Issue",
       "source": "UPenn CFP",
@@ -390,6 +197,175 @@
       "publish": true
     },
     {
+      "title": "The Political Influencer: Practices, Mediation and Effects in Digital Spaces",
+      "source": "CFPList",
+      "sourceName": "CFPList: Communication Studies Search",
+      "sourceUrl": "https://www.cfplist.com/CFP/50937",
+      "type": "Conference CFP",
+      "deadlineType": "ABSTRACT",
+      "deadline": "2026-12-25",
+      "eventDate": "2027-01-18",
+      "location": "Bangalore · Mount Carmel(Deemed to be University)",
+      "status": "open",
+      "priority": "medium",
+      "confidence": "medium",
+      "publishMode": "auto",
+      "score": 42,
+      "fields": [
+        "Communication",
+        "Digital Humanities / Design",
+        "Art / Media Practice"
+      ],
+      "excerpt": "Discourses is an annual two-day academic conference organized by the Department of Communication Studies at Mount Carmel (Deemed to be University). The Political Influencer: This conference is our attempt to examine this new subject outside their preferred habitat o",
+      "fullDescription": "Discourses is an annual two-day academic conference organized by the Department of Communication Studies at Mount Carmel (Deemed to be University). The Political Influencer: This conference is our attempt to examine this new subject outside their preferred habitat o",
+      "relevance": "Automatically surfaced as a likely RCID fit across Communication, Digital Humanities / Design, Art / Media Practice.",
+      "publish": true
+    },
+    {
+      "title": "The Ghost in the Machine Learns to Speak for the Dead: AI, Rhetorical Resurrection, the the Injustice of Synthetic Voice",
+      "source": "CFPList",
+      "sourceName": "CFPList: Technical Communication Search",
+      "sourceUrl": "https://www.cfplist.com/CFP/50366",
+      "type": "Edited Collection",
+      "deadlineType": "ABSTRACT",
+      "deadline": "2026-12-25",
+      "eventDate": "2027-02-10",
+      "location": "N/A · N/A",
+      "status": "open",
+      "priority": "medium",
+      "confidence": "medium",
+      "publishMode": "auto",
+      "score": 38,
+      "fields": [
+        "Rhetoric",
+        "Technical Communication",
+        "AI",
+        "Publication"
+      ],
+      "excerpt": "CALL FOR CHAPTER PROPOSAL The Ghost in the Machine Learns to Speak for the Dead: AI, Rhetorical Resurrection, the the Injustice of Synthetic Voice An edited Collection, edited by Shiva Hari Mainaly, PhD, University of Memphis",
+      "fullDescription": "CALL FOR CHAPTER PROPOSAL The Ghost in the Machine Learns to Speak for the Dead: AI, Rhetorical Resurrection, the the Injustice of Synthetic Voice An edited Collection, edited by Shiva Hari Mainaly, PhD, University of Memphis",
+      "relevance": "Automatically surfaced as a likely RCID fit across Rhetoric, Technical Communication, AI, Publication.",
+      "publish": true
+    },
+    {
+      "title": "British Literature, pre-1660 (Due 11/1 for CEA 2027: Apr. 1-3)",
+      "source": "CFPList",
+      "sourceName": "CFPList: Technical Communication Search",
+      "sourceUrl": "https://www.cfplist.com/CFP/50383",
+      "type": "Conference CFP",
+      "deadlineType": "ABSTRACT",
+      "deadline": "2026-12-25",
+      "eventDate": "2027-04-01",
+      "location": "St. Louis, MO · College English Association (CEA)",
+      "status": "open",
+      "priority": "medium",
+      "confidence": "medium",
+      "publishMode": "auto",
+      "score": 30,
+      "fields": [
+        "Technical Communication"
+      ],
+      "excerpt": "Call for Papers: British Literature, pre-1600 at CEA 2027 Apr. 1-3, 2027 | St. Louis, Missouri The Westin St. Louis Hotel https://cea-web.org/the-conference-hotel The College English Association, a gathering of sc",
+      "fullDescription": "Call for Papers: British Literature, pre-1600 at CEA 2027 Apr. 1-3, 2027 | St. Louis, Missouri The Westin St. Louis Hotel https://cea-web.org/the-conference-hotel The College English Association, a gathering of sc",
+      "relevance": "Automatically surfaced as a possible RCID fit across Technical Communication.",
+      "publish": true
+    },
+    {
+      "title": "Call for Papers: Children’s and Young Adult Literature at CEA 2027",
+      "source": "CFPList",
+      "sourceName": "CFPList: Technical Communication Search",
+      "sourceUrl": "https://www.cfplist.com/CFP/50202",
+      "type": "Conference CFP",
+      "deadlineType": "ABSTRACT",
+      "deadline": "2026-12-25",
+      "eventDate": "2027-04-01",
+      "location": "St. Louis, Missouri · College English Association",
+      "status": "open",
+      "priority": "medium",
+      "confidence": "medium",
+      "publishMode": "auto",
+      "score": 30,
+      "fields": [
+        "Technical Communication"
+      ],
+      "excerpt": "Call for Papers: [Children's and Young Adult Literature] at CEA 2027 Apr. 1-3, 2027 | St. Louis, Missouri The Westin St. Louis Hotel https://cea-web.org/the-conference-hotel The College English Association, a gathering of scholar-teach",
+      "fullDescription": "Call for Papers: [Children's and Young Adult Literature] at CEA 2027 Apr. 1-3, 2027 | St. Louis, Missouri The Westin St. Louis Hotel https://cea-web.org/the-conference-hotel The College English Association, a gathering of scholar-teach",
+      "relevance": "Automatically surfaced as a possible RCID fit across Technical Communication.",
+      "publish": true
+    },
+    {
+      "title": "BIPOC & Asian American Literature (CEA 4/1-4/3/27)",
+      "source": "CFPList",
+      "sourceName": "CFPList: Technical Communication Search",
+      "sourceUrl": "https://www.cfplist.com/CFP/50201",
+      "type": "Conference CFP",
+      "deadlineType": "ABSTRACT",
+      "deadline": "2026-12-25",
+      "eventDate": "2027-04-01",
+      "location": "St. Louis, MO · College English Association (CEA)",
+      "status": "open",
+      "priority": "medium",
+      "confidence": "medium",
+      "publishMode": "auto",
+      "score": 30,
+      "fields": [
+        "Technical Communication"
+      ],
+      "excerpt": "Call for Papers: BIPOC & Asian American Literature at CEA 2027 (4/1-4/3/27) Apr. 1-3, 2027 | St. Louis, Missouri The Westin St. Louis Hotel https://cea-web.org/the-conference-hotel The College English Association, a gather",
+      "fullDescription": "Call for Papers: BIPOC & Asian American Literature at CEA 2027 (4/1-4/3/27) Apr. 1-3, 2027 | St. Louis, Missouri The Westin St. Louis Hotel https://cea-web.org/the-conference-hotel The College English Association, a gather",
+      "relevance": "Automatically surfaced as a possible RCID fit across Technical Communication.",
+      "publish": true
+    },
+    {
+      "title": "Call for Chapters: Rhetoric and Communication. Interdisciplinary Studies in the Humanities",
+      "source": "CFPList",
+      "sourceName": "CFPList: Communication Studies Search",
+      "sourceUrl": "https://www.cfplist.com/CFP/47101",
+      "type": "Edited Collection",
+      "deadlineType": "ABSTRACT",
+      "deadline": "2026-12-25",
+      "eventDate": "2027-03-31",
+      "location": "· University of Madeira",
+      "status": "open",
+      "priority": "medium",
+      "confidence": "medium",
+      "publishMode": "auto",
+      "score": 30,
+      "fields": [
+        "Rhetoric",
+        "Communication",
+        "Publication",
+        "Art / Media Practice"
+      ],
+      "excerpt": "Call for Chapters Rhetoric and Communication. Interdisciplinary Studies in the Humanities The intersection of Rhetoric and Communication continues to attract the interest of many scholars, particularly within the",
+      "fullDescription": "Call for Chapters Rhetoric and Communication. Interdisciplinary Studies in the Humanities The intersection of Rhetoric and Communication continues to attract the interest of many scholars, particularly within the",
+      "relevance": "Automatically surfaced as a possible RCID fit across Rhetoric, Communication, Publication, Art / Media Practice.",
+      "publish": true
+    },
+    {
+      "title": "CEA 2027 : COLLEGE ENGLISH ASSOCIATION ANNUAL CONFERENCE",
+      "source": "CFPList",
+      "sourceName": "CFPList: Technical Communication Search",
+      "sourceUrl": "https://www.cfplist.com/CFP/49815",
+      "type": "Conference CFP",
+      "deadlineType": "ABSTRACT",
+      "deadline": "2026-12-25",
+      "eventDate": "2027-04-01",
+      "location": "St. Louis, MO · College English Association/CEA",
+      "status": "open",
+      "priority": "medium",
+      "confidence": "medium",
+      "publishMode": "auto",
+      "score": 26,
+      "fields": [
+        "Technical Communication"
+      ],
+      "excerpt": "56TH ANNUAL COLLEGE ENGLISH ASSOCIATION CONFERENCE CEA 2027/GATEWAYS WESTIN HOTEL/ST. LOUIS, MO. APRIL1-3,2027 CONFERENCE THEME:GATEWAYS PAPERS ON GENERAL TOPICS ALSO WELCOMED For its 2027 annual conference, the College English Association (",
+      "fullDescription": "56TH ANNUAL COLLEGE ENGLISH ASSOCIATION CONFERENCE CEA 2027/GATEWAYS WESTIN HOTEL/ST. LOUIS, MO. APRIL1-3,2027 CONFERENCE THEME:GATEWAYS PAPERS ON GENERAL TOPICS ALSO WELCOMED For its 2027 annual conference, the College English Association (",
+      "relevance": "Automatically surfaced as a possible RCID fit across Technical Communication.",
+      "publish": false
+    },
+    {
       "title": "International Research Perspectives: Theory, Practice and Innovation — December 2026 journal issue",
       "source": "CFPList",
       "sourceName": "CFPList: Pedagogy",
@@ -415,27 +391,28 @@
       "publish": false
     },
     {
-      "title": "2027 Imagining Human Worlds Online Symposium, 27–28 January 2027",
-      "source": "UPenn CFP",
-      "sourceName": "UPenn CFP: Pedagogy",
-      "sourceUrl": "https://call-for-papers.sas.upenn.edu/cfp/2026/06/27/2027-imagining-human-worlds-online-symposium-27%E2%80%9328-january-2027",
-      "type": "Conference CFP",
-      "deadlineType": "Submission",
-      "deadline": "2026-12-27",
-      "eventDate": "2027-01-27",
-      "location": "Common Ground Research Networks",
+      "title": "Litera: Journal of Language, Literature and Culture Studies-Call for Papers Volume 37, Issues 1 & 2, 2027",
+      "source": "CFPList",
+      "sourceName": "CFPList: Communication Studies Search",
+      "sourceUrl": "https://www.cfplist.com/CFP/49243",
+      "type": "Journal CFP",
+      "deadlineType": "ABSTRACT",
+      "deadline": "2026-12-25",
+      "eventDate": "2027-06-01",
+      "location": "CFPList",
       "status": "open",
       "priority": "medium",
-      "confidence": "high",
+      "confidence": "medium",
       "publishMode": "auto",
-      "score": 42,
+      "score": 16,
       "fields": [
-        "Pedagogy"
+        "Communication",
+        "Publication"
       ],
-      "excerpt": "2027 Imagining Human Worlds Online Symposium, 27–28 January 2027 We invite proposals for 2027 Imagining Human Worlds, an annual online symposium in the Common Ground Imagining Futures Series, taking place 27–28 January 2027, online on CGScholar. The symposium brings together scholars, researchers, educators, humanities scholars, learning specialists, tech...",
-      "fullDescription": "2027 Imagining Human Worlds Online Symposium, 27–28 January 2027 We invite proposals for 2027 Imagining Human Worlds, an annual online symposium in the Common Ground Imagining Futures Series, taking place 27–28 January 2027, online on CGScholar. The symposium brings together scholars, researchers, educators, humanities scholars, learning specialists, technologists, practitioners, and community-engaged professionals working across questions of culture, learning, identity, meaning, communication, ethics, and human development. We welcome proposals that explore how human worlds are formed, interpreted, taught, experienced, mediated, and transformed.",
-      "relevance": "Automatically surfaced as a likely RCID fit across Pedagogy.",
-      "publish": true
+      "excerpt": "Call for Papers — Volume 37, Issue 1 & 2 (2027) Dear Colleagues, Litera: Journal of Language, Literature and Culture Studies,",
+      "fullDescription": "Call for Papers — Volume 37, Issue 1 & 2 (2027) Dear Colleagues, Litera: Journal of Language, Literature and Culture Studies,",
+      "relevance": "Automatically surfaced as a possible RCID fit across Communication, Publication.",
+      "publish": false
     },
     {
       "title": "DISCOURSES 2027 [The Political Influencer: Practices, Mediation and Effects in Digital Spaces",
@@ -485,30 +462,6 @@
       "excerpt": "James Baldwin Review American Literature Association 2027 Calls for Papers CFP 1: Baldwin’s Late Style In “Thoughts on Late Style,” Edward Said describes how an artist’s late works cannot be reconciled or resolved, since their irresolution and fragmentariness are constitutive, neither ornamental nor symbolic of something else. The late works are about ‘lo...",
       "fullDescription": "James Baldwin Review American Literature Association 2027 Calls for Papers CFP 1: Baldwin’s Late Style In “Thoughts on Late Style,” Edward Said describes how an artist’s late works cannot be reconciled or resolved, since their irresolution and fragmentariness are constitutive, neither ornamental nor symbolic of something else. The late works are about ‘lost totality’, and it is in this sense that they are catastrophic.",
       "relevance": "Automatically surfaced as a strong RCID fit across Rhetoric, Art / Media Practice.",
-      "publish": true
-    },
-    {
-      "title": "Digital Social Sciences (Volume 3, Issue 2 (2026)",
-      "source": "UPenn CFP",
-      "sourceName": "UPenn CFP: Humanities Computing and the Internet",
-      "sourceUrl": "https://call-for-papers.sas.upenn.edu/cfp/2026/06/27/digital-social-sciences-volume-3-issue-2-2026",
-      "type": "Journal CFP",
-      "deadlineType": "Submission",
-      "deadline": "2026-12-30",
-      "eventDate": "",
-      "location": "Innovative Insights",
-      "status": "open",
-      "priority": "medium",
-      "confidence": "high",
-      "publishMode": "auto",
-      "score": 46,
-      "fields": [
-        "Digital Humanities / Design",
-        "Publication"
-      ],
-      "excerpt": "Digital Social Sciences (ISSN: 3078-4980 (Online), 3078-4972 (Print) is an international, peer-reviewed, open-access journal dedicated to advancing interdisciplinary research on the transformative impact of digital technologies on society. The journal provides a global platform for scholars, researchers, policymakers, and practitioners to examine the oppo...",
-      "fullDescription": "Digital Social Sciences (ISSN: 3078-4980 (Online), 3078-4972 (Print) is an international, peer-reviewed, open-access journal dedicated to advancing interdisciplinary research on the transformative impact of digital technologies on society. The journal provides a global platform for scholars, researchers, policymakers, and practitioners to examine the opportunities, challenges, and implications of digital transformation across the social sciences. The Editorial Board invites original, unpublished, and high-quality manuscripts for Volume 3, Issue 2 (2026) . Themes of Interest",
-      "relevance": "Automatically surfaced as a likely RCID fit across Digital Humanities / Design, Publication.",
       "publish": true
     },
     {
@@ -1423,7 +1376,7 @@
     {
       "title": "College English Association--Middle Atlantic Group Conference 2027",
       "source": "UPenn CFP",
-      "sourceName": "UPenn CFP: Professional Topics",
+      "sourceName": "UPenn CFP: Pedagogy",
       "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/110054",
       "type": "Conference CFP",
       "deadlineType": "Submission",
@@ -1431,16 +1384,17 @@
       "eventDate": "",
       "location": "College English Association--Middle Atlantic Group",
       "status": "open",
-      "priority": "low",
+      "priority": "medium",
       "confidence": "high",
       "publishMode": "auto",
-      "score": 32,
+      "score": 36,
       "fields": [
+        "Pedagogy",
         "Interdisciplinary"
       ],
       "excerpt": "College English Association – Middle Atlantic Group 69th ANNUAL SPRING CONFERENCE 2027 Call for Papers “GATEWAYS & GUARDRAILS” 19 March 2027 Keynote Speaker: Dr. Jack Dudley of Mount St. Mary’s University",
       "fullDescription": "College English Association – Middle Atlantic Group 69th ANNUAL SPRING CONFERENCE 2027 Call for Papers “GATEWAYS & GUARDRAILS” 19 March 2027 Keynote Speaker: Dr. Jack Dudley of Mount St. Mary’s University",
-      "relevance": "Automatically surfaced as a possible RCID fit across Interdisciplinary.",
+      "relevance": "Automatically surfaced as a likely RCID fit across Pedagogy.",
       "publish": true
     },
     {
@@ -4245,6 +4199,29 @@
       "publish": true
     },
     {
+      "title": "Media in Full Bloom: A Central Valley Interdisciplinary Conference for Graduate and Undergraduate Students on Film, Television, and Media Studies",
+      "source": "UPenn CFP",
+      "sourceName": "UPenn CFP: Theatre and Performance Studies",
+      "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/110375",
+      "type": "Conference CFP",
+      "deadlineType": "Submission",
+      "deadline": "2027-02-11",
+      "eventDate": "",
+      "location": "Warrior Bookworms & Wordsmiths, the English Club at Stanislaus State University",
+      "status": "open",
+      "priority": "high",
+      "confidence": "high",
+      "publishMode": "auto",
+      "score": 62,
+      "fields": [
+        "Film / Media"
+      ],
+      "excerpt": "Media in Full Bloom A Central Valley Interdisciplinary Conference for Graduate and Undergraduate Students on Film, Television, and Media Studies Sponsored by the Warrior Bookworms & Wordsmiths, the English Club at Stan State Contact Email: Warriorwordsmiths@gmail.com Conference Date: April 23rd, 2027 Location: Stanislaus State University, Turlock, CA Dead...",
+      "fullDescription": "Media in Full Bloom A Central Valley Interdisciplinary Conference for Graduate and Undergraduate Students on Film, Television, and Media Studies Sponsored by the Warrior Bookworms & Wordsmiths, the English Club at Stan State Contact Email: Warriorwordsmiths@gmail.com Conference Date: April 23rd, 2027 Location: Stanislaus State University, Turlock, CA Deadline for Submissions: February 11th, 2027",
+      "relevance": "Automatically surfaced as a strong RCID fit across Film / Media.",
+      "publish": true
+    },
+    {
       "title": "Postcolonial Futures, Artificial Intelligence, and the Decolonization of Knowledge",
       "source": "UPenn CFP",
       "sourceName": "UPenn CFP: Humanities Computing and the Internet",
@@ -4455,29 +4432,6 @@
       "excerpt": "Call for Papers First International Conference in the Series: Rethinking Knowledge and Language in the Age of AI Rethinking Second Language Acquisition and Cognitive Science in the Age of AI Faculty of Letters and Human Sciences (FLSH), Cadi Ayyad University, Marrakech, Morocco Dates: April 6 to 7, 2027",
       "fullDescription": "Call for Papers First International Conference in the Series: Rethinking Knowledge and Language in the Age of AI Rethinking Second Language Acquisition and Cognitive Science in the Age of AI Faculty of Letters and Human Sciences (FLSH), Cadi Ayyad University, Marrakech, Morocco Dates: April 6 to 7, 2027",
       "relevance": "Automatically surfaced as a likely RCID fit across AI, Pedagogy.",
-      "publish": true
-    },
-    {
-      "title": "2027 Imagining Social WorldsOnline Symposium, 17–18 March 2027",
-      "source": "UPenn CFP",
-      "sourceName": "UPenn CFP: Ethnicity and National Identity",
-      "sourceUrl": "https://call-for-papers.sas.upenn.edu/cfp/2026/06/27/2027-imagining-social-worldsonline-symposium-17%E2%80%9318-march-2027",
-      "type": "Conference CFP",
-      "deadlineType": "Submission",
-      "deadline": "2027-02-17",
-      "eventDate": "2027-03-17",
-      "location": "Common Ground Research Networks",
-      "status": "open",
-      "priority": "low",
-      "confidence": "high",
-      "publishMode": "auto",
-      "score": 28,
-      "fields": [
-        "Interdisciplinary"
-      ],
-      "excerpt": "2027 Imagining Social WorldsOnline Symposium, 17–18 March 2027 We invite proposals for 2027 Imagining Social Worlds, an annual online symposium in the Common Ground Imagining Futures Series, taking place 17–18 March 2027. The symposium brings together scholars, researchers, educators, policy thinkers, practitioners, community leaders, organizers, and publ...",
-      "fullDescription": "2027 Imagining Social WorldsOnline Symposium, 17–18 March 2027 We invite proposals for 2027 Imagining Social Worlds, an annual online symposium in the Common Ground Imagining Futures Series, taking place 17–18 March 2027. The symposium brings together scholars, researchers, educators, policy thinkers, practitioners, community leaders, organizers, and public-facing professionals working across social, political, civic, organizational, and global fields. We welcome proposals that explore how social worlds are formed, governed, connected, contested, sustained, and transformed.",
-      "relevance": "Automatically surfaced as a possible RCID fit across Interdisciplinary.",
       "publish": true
     },
     {
@@ -5372,29 +5326,6 @@
       "publish": false
     },
     {
-      "title": "2027 Imagining Sustainable Worlds Online Symposium, 12–13 May 2027",
-      "source": "UPenn CFP",
-      "sourceName": "UPenn CFP: Science and Culture",
-      "sourceUrl": "https://call-for-papers.sas.upenn.edu/cfp/2026/06/27/2027-imagining-sustainable-worlds-online-symposium-12%E2%80%9313-may-2027",
-      "type": "Conference CFP",
-      "deadlineType": "Submission",
-      "deadline": "2027-04-12",
-      "eventDate": "2027-05-12",
-      "location": "Common Ground Research Networks",
-      "status": "open",
-      "priority": "high",
-      "confidence": "high",
-      "publishMode": "auto",
-      "score": 50,
-      "fields": [
-        "Digital Humanities / Design"
-      ],
-      "excerpt": "2027 Imagining Sustainable Worlds Online Symposium, 12–13 May 2027 We invite proposals for 2027 Imagining Sustainable Worlds, an annual online symposium in the Common Ground Imagining Futures Series, taking place 12–13 May 2027, online on CGScholar. The symposium brings together scholars, researchers, designers, planners, educators, policy thinkers, pract...",
-      "fullDescription": "2027 Imagining Sustainable Worlds Online Symposium, 12–13 May 2027 We invite proposals for 2027 Imagining Sustainable Worlds, an annual online symposium in the Common Ground Imagining Futures Series, taking place 12–13 May 2027, online on CGScholar. The symposium brings together scholars, researchers, designers, planners, educators, policy thinkers, practitioners, health and care professionals, environmental researchers, and community-engaged professionals working across questions of sustainability, climate, infrastructure, food systems, mobility, aging, health, wellbeing, and the built environment. We welcome proposals that explore how sustainable worlds are designed, inhabited, maintained, challenged, and transformed.",
-      "relevance": "Automatically surfaced as a strong RCID fit across Digital Humanities / Design.",
-      "publish": true
-    },
-    {
       "title": "Call for Chapter Proposals: Critical Perspectives on the Life, Work, and Legacy of Armistead Maupin",
       "source": "CFPList",
       "sourceName": "CFPList: Film, TV & Media",
@@ -5446,7 +5377,7 @@
     {
       "title": "Reading Spells (second annual student conference) Texts, tabletops, morality: cross-cultural translation and mythology in modern transmedia craft",
       "source": "UPenn CFP",
-      "sourceName": "UPenn CFP: Translation Studies",
+      "sourceName": "UPenn CFP: Online Conferences",
       "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/110068",
       "type": "Conference CFP",
       "deadlineType": "Submission",
@@ -5883,6 +5814,30 @@
       "publish": true
     },
     {
+      "title": "Breaking Commentary for the Pittsburgh Review of Books",
+      "source": "UPenn CFP",
+      "sourceName": "UPenn CFP: Theory",
+      "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/106260",
+      "type": "CFP",
+      "deadlineType": "Submission",
+      "deadline": "2027-08-02",
+      "eventDate": "",
+      "location": "Carnegie Mellon University",
+      "status": "open",
+      "priority": "high",
+      "confidence": "high",
+      "publishMode": "auto",
+      "score": 50,
+      "fields": [
+        "Theory",
+        "Art / Media Practice"
+      ],
+      "excerpt": "Since September of 2025 the English Department at Carnegie Mellon University has housed a new publication called T he Pittsburgh Review of Books (or PRoB ), available at http://www.pghrev.com We are particularly interested in pieces by scholars that analyze or contextualize breaking news - be it political, cultural, or social events - that can be publishe...",
+      "fullDescription": "Since September of 2025 the English Department at Carnegie Mellon University has housed a new publication called T he Pittsburgh Review of Books (or PRoB ), available at http://www.pghrev.com We are particularly interested in pieces by scholars that analyze or contextualize breaking news - be it political, cultural, or social events - that can be published quickly. Edited by author and Public Humanities Special Faculty Ed Simon, PRoB is a home for engaged, creative, and interdisciplinary cultural criticism and analysis across the humanities. The tone of the publication is similar to other para-academic publications intended for both specialists and a general audience.",
+      "relevance": "Automatically surfaced as a strong RCID fit across Theory, Art / Media Practice.",
+      "publish": true
+    },
+    {
       "title": "Joint ISCSS + ISCAH 2027 — International Scientific Conferences on Social Sciences, Arts and Humanities",
       "source": "CFPList",
       "sourceName": "CFPList: Philosophy",
@@ -6048,6 +6003,29 @@
       "excerpt": "Call for Papers: Second Algorithmacy Conference (2027) Decision Experience Design The Second Algorithmacy Conference invites work on Decision Experience Design, read through animation. The conference starts from a simple claim: the person deciding is human. A separate literature on machine-to-machine agent experience is out of scope.",
       "fullDescription": "Call for Papers: Second Algorithmacy Conference (2027) Decision Experience Design The Second Algorithmacy Conference invites work on Decision Experience Design, read through animation. The conference starts from a simple claim: the person deciding is human. A separate literature on machine-to-machine agent experience is out of scope.",
       "relevance": "Automatically surfaced as a strong RCID fit across Digital Humanities / Design, Art / Media Practice.",
+      "publish": true
+    },
+    {
+      "title": "The Dial: A Journal of the Ralph Waldo Emerson Society",
+      "source": "UPenn CFP",
+      "sourceName": "UPenn CFP: African American",
+      "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/110475",
+      "type": "Journal CFP",
+      "deadlineType": "Submission",
+      "deadline": "2027-11-30",
+      "eventDate": "",
+      "location": "The Dial: A Journal of the Ralph Waldo Emerson Society",
+      "status": "open",
+      "priority": "low",
+      "confidence": "high",
+      "publishMode": "auto",
+      "score": 28,
+      "fields": [
+        "Publication"
+      ],
+      "excerpt": "“A political victory, a rise of rents, the recovery of your sick, or the return of your absent friend, or some other favorable event, raises your spirits, and you think good days are preparing for you. Do not believe it. Nothing can bring you peace but yourself. Nothing can bring you peace but the triumph of principles.” The sentences closing Emerson’s 18...",
+      "fullDescription": "“A political victory, a rise of rents, the recovery of your sick, or the return of your absent friend, or some other favorable event, raises your spirits, and you think good days are preparing for you. Do not believe it. Nothing can bring you peace but yourself. Nothing can bring you peace but the triumph of principles.” The sentences closing Emerson’s 1841 “Self-Reliance,” registering distrust of the optimism “a political victory” might otherwise instill, may speak to our own affective moment as well as the dizzying and pendular political shifts that conditioned ante-, bellum, and postbellum America.",
+      "relevance": "Automatically surfaced as a possible RCID fit across Publication.",
       "publish": true
     },
     {
