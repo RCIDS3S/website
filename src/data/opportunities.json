@@ -1,51 +1,26 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "items": [
     {
-      "title": "Call for Papers — Digital Culture and Education in the December 2026 IRP Issue",
-      "source": "UPenn CFP",
-      "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/110738",
-      "type": "Journal CFP",
-      "deadlineType": "Submission",
-      "deadline": "2026-12-25",
-      "eventDate": "",
-      "location": "Damir Khismatullin, International Research Perspectives",
+      "title": "International Roundtable for Early- and Mid-Career Scholars: Carbon Neutrality, Energy and the Environment, Computing Infrastructure, and the AI Econo",
+      "source": "CFPList",
+      "sourceUrl": "https://www.cfplist.com/CFP/50922",
+      "type": "Conference CFP",
+      "deadlineType": "ABSTRACT",
+      "deadline": "2026-12-26",
+      "eventDate": "2027-12-26",
+      "location": "Beijing, China · School of Economics and Management, Beijing University of Technology",
       "status": "open",
-      "priority": "high",
-      "confidence": "high",
-      "score": 66,
+      "priority": "medium",
+      "confidence": "medium",
+      "score": 46,
       "fields": [
         "AI",
-        "Digital Humanities / Design",
-        "Theory",
-        "Pedagogy",
-        "Publication"
+        "Digital Humanities / Design"
       ],
-      "excerpt": "International Research Perspectives: Theory, Practice and Innovation (ISSN 3144-623X) is accepting submissions for its regular December 2026 issue. For readers in the humanities and education, relevant topics include how digital tools change the way people interpret and teach texts, the use of digital archives in cultural research, and how educators asses...",
-      "fullDescription": "International Research Perspectives: Theory, Practice and Innovation (ISSN 3144-623X) is accepting submissions for its regular December 2026 issue. For readers in the humanities and education, relevant topics include how digital tools change the way people interpret and teach texts, the use of digital archives in cultural research, and how educators assess student learning in courses that use generative AI. The multidisciplinary journal is peer-reviewed, open access, and published in the United States by Infinity Academic Publishing, LLC.",
-      "relevance": "Automatically surfaced as a strong RCID fit across AI, Digital Humanities / Design, Theory, Pedagogy, Publication."
-    },
-    {
-      "title": "Call for Manifestos | Untranslated Dreams: Uneven Manifestos",
-      "source": "UPenn CFP",
-      "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/110387",
-      "type": "CFP",
-      "deadlineType": "Submission",
-      "deadline": "2026-12-25",
-      "eventDate": "",
-      "location": "AI for ALL / ALL for AI: Cross-Disciplinary Partnerships in Arts, Humanities, and Engineering",
-      "status": "open",
-      "priority": "high",
-      "confidence": "high",
-      "score": 54,
-      "fields": [
-        "AI",
-        "Digital Humanities / Design",
-        "Art / Media Practice"
-      ],
-      "excerpt": "Project Overview",
-      "fullDescription": "Project Overview",
-      "relevance": "Automatically surfaced as a strong RCID fit across AI, Digital Humanities / Design, Art / Media Practice."
+      "excerpt": "Call for Abstracts International Roundtable for Early- and Mid-Career Scholars Carbon Neutrality, Energy and the Environment, Computing Infrastructure, and the AI Economy Saturday, 26 December 2026 | 13:30—20:00 Beijing time | Beijing, China",
+      "fullDescription": "Call for Abstracts International Roundtable for Early- and Mid-Career Scholars Carbon Neutrality, Energy and the Environment, Computing Infrastructure, and the AI Economy Saturday, 26 December 2026 | 13:30—20:00 Beijing time | Beijing, China",
+      "relevance": "Automatically surfaced as a likely RCID fit across AI, Digital Humanities / Design."
     },
     {
       "title": "The Political Influencer: Practices, Mediation and Effects in Digital Spaces",
@@ -53,7 +28,7 @@
       "sourceUrl": "https://www.cfplist.com/CFP/50937",
       "type": "Conference CFP",
       "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-25",
+      "deadline": "2026-12-26",
       "eventDate": "2027-01-18",
       "location": "Bangalore · Mount Carmel(Deemed to be University)",
       "status": "open",
@@ -75,7 +50,7 @@
       "sourceUrl": "https://www.cfplist.com/CFP/50366",
       "type": "Edited Collection",
       "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-25",
+      "deadline": "2026-12-26",
       "eventDate": "2027-02-10",
       "location": "N/A · N/A",
       "status": "open",
@@ -98,7 +73,7 @@
       "sourceUrl": "https://www.cfplist.com/CFP/50383",
       "type": "Conference CFP",
       "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-25",
+      "deadline": "2026-12-26",
       "eventDate": "2027-04-01",
       "location": "St. Louis, MO · College English Association (CEA)",
       "status": "open",
@@ -118,7 +93,7 @@
       "sourceUrl": "https://www.cfplist.com/CFP/50202",
       "type": "Conference CFP",
       "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-25",
+      "deadline": "2026-12-26",
       "eventDate": "2027-04-01",
       "location": "St. Louis, Missouri · College English Association",
       "status": "open",
@@ -138,7 +113,7 @@
       "sourceUrl": "https://www.cfplist.com/CFP/50201",
       "type": "Conference CFP",
       "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-25",
+      "deadline": "2026-12-26",
       "eventDate": "2027-04-01",
       "location": "St. Louis, MO · College English Association (CEA)",
       "status": "open",
@@ -158,7 +133,7 @@
       "sourceUrl": "https://www.cfplist.com/CFP/47101",
       "type": "Edited Collection",
       "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-25",
+      "deadline": "2026-12-26",
       "eventDate": "2027-03-31",
       "location": "· University of Madeira",
       "status": "open",
@@ -174,27 +149,6 @@
       "excerpt": "Call for Chapters Rhetoric and Communication. Interdisciplinary Studies in the Humanities The intersection of Rhetoric and Communication continues to attract the interest of many scholars, particularly within the",
       "fullDescription": "Call for Chapters Rhetoric and Communication. Interdisciplinary Studies in the Humanities The intersection of Rhetoric and Communication continues to attract the interest of many scholars, particularly within the",
       "relevance": "Automatically surfaced as a possible RCID fit across Rhetoric, Communication, Publication, Art / Media Practice."
-    },
-    {
-      "title": "International Roundtable for Early- and Mid-Career Scholars: Carbon Neutrality, Energy and the Environment, Computing Infrastructure, and the AI Econo",
-      "source": "CFPList",
-      "sourceUrl": "https://www.cfplist.com/CFP/50922",
-      "type": "Conference CFP",
-      "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-26",
-      "eventDate": "2027-12-26",
-      "location": "Beijing, China · School of Economics and Management, Beijing University of Technology",
-      "status": "open",
-      "priority": "medium",
-      "confidence": "medium",
-      "score": 46,
-      "fields": [
-        "AI",
-        "Digital Humanities / Design"
-      ],
-      "excerpt": "Call for Abstracts International Roundtable for Early- and Mid-Career Scholars Carbon Neutrality, Energy and the Environment, Computing Infrastructure, and the AI Economy Saturday, 26 December 2026 | 13:30—20:00 Beijing time | Beijing, China",
-      "fullDescription": "Call for Abstracts International Roundtable for Early- and Mid-Career Scholars Carbon Neutrality, Energy and the Environment, Computing Infrastructure, and the AI Economy Saturday, 26 December 2026 | 13:30—20:00 Beijing time | Beijing, China",
-      "relevance": "Automatically surfaced as a likely RCID fit across AI, Digital Humanities / Design."
     },
     {
       "title": "International Roundtable for Early- and Mid-Career Scholars: Carbon Neutrality, Energy and the Environment, Computing Infrastructure, and the AI Econo",
@@ -5461,6 +5415,50 @@
       "excerpt": "ACLS Leading Edge Fellowships is listed by ACLS under upcoming fellowship and grant deadlines.",
       "fullDescription": "ACLS Leading Edge Fellowships is listed by ACLS under upcoming fellowship and grant deadlines.",
       "relevance": "Automatically surfaced as a likely RCID fit across Funding."
+    },
+    {
+      "title": "Kate Chopin Essay Award",
+      "source": "UPenn CFP",
+      "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/110347",
+      "type": "CFP",
+      "deadlineType": "Submission",
+      "deadline": "2027-03-15",
+      "eventDate": "",
+      "location": "The Kate Chopin International Society",
+      "status": "open",
+      "priority": "high",
+      "confidence": "high",
+      "score": 62,
+      "fields": [
+        "Technical Communication",
+        "AI",
+        "Art / Media Practice"
+      ],
+      "excerpt": "The Kate Chopin International Society invites published and unpublished essays of 5,000 to 7,000 words on Kate Chopin and her work. Guidelines: Essays should be completed within the past year. To submit an essay, the author should be a member of the Kate Chopin International Society (which is free). Submissions written with the assistance of generative ar...",
+      "fullDescription": "The Kate Chopin International Society invites published and unpublished essays of 5,000 to 7,000 words on Kate Chopin and her work. Guidelines: Essays should be completed within the past year. To submit an essay, the author should be a member of the Kate Chopin International Society (which is free). Submissions written with the assistance of generative artificial intelligence will not be considered, although tools that support grammar, spelling, and reference documentation are excluded from this criteria. Essays should be accompanied with a statement that affirms no generative artificial intelligence tools was used for the development and writing of the manuscript.",
+      "relevance": "Automatically surfaced as a strong RCID fit across Technical Communication, AI, Art / Media Practice."
+    },
+    {
+      "title": "The Kate Chopin Essay Prize",
+      "source": "UPenn CFP",
+      "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/110343",
+      "type": "CFP",
+      "deadlineType": "Submission",
+      "deadline": "2027-03-15",
+      "eventDate": "",
+      "location": "The Kate Chopin International Society",
+      "status": "open",
+      "priority": "high",
+      "confidence": "high",
+      "score": 62,
+      "fields": [
+        "Technical Communication",
+        "AI",
+        "Art / Media Practice"
+      ],
+      "excerpt": "The Per Seyersted Prize for an Outstanding Essay on Kate Chopin and Her WritingPresented by the Kate Chopin International SocietyThe Kate Chopin International Society invites published and unpublished essays of 5,000 to 7,000 words on Kate Chopin and her work. Guidelines: Essays should be completed within the past year. To submit an essay, the author shou...",
+      "fullDescription": "The Per Seyersted Prize for an Outstanding Essay on Kate Chopin and Her WritingPresented by the Kate Chopin International SocietyThe Kate Chopin International Society invites published and unpublished essays of 5,000 to 7,000 words on Kate Chopin and her work. Guidelines: Essays should be completed within the past year. To submit an essay, the author should be a member of the Kate Chopin International Society (which is free). Submissions written with the assistance of generative artificial intelligence will not be considered, although tools that support grammar, spelling, and reference documentation are excluded from this criteria.",
+      "relevance": "Automatically surfaced as a strong RCID fit across Technical Communication, AI, Art / Media Practice."
     }
   ]
 }

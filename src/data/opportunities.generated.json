@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "summary": {
     "kicker": "Generated Opportunities",
     "title": "Candidate pool and automation audit.",
@@ -8,7 +8,7 @@
   "sourceSummary": [
     {
       "source": "UPenn CFP: Humanities Computing and the Internet",
-      "count": 30
+      "count": 28
     },
     {
       "source": "CFPList: Film, TV & Media",
@@ -16,7 +16,7 @@
     },
     {
       "source": "UPenn CFP: Journals and Collections",
-      "count": 14
+      "count": 15
     },
     {
       "source": "UPenn CFP: Modernist Studies",
@@ -135,67 +135,11 @@
       "count": 1
     },
     {
-      "source": "UPenn CFP: Ethnicity and National Identity",
-      "count": 1
-    },
-    {
       "source": "UPenn CFP: International Conferences",
       "count": 1
     }
   ],
   "items": [
-    {
-      "title": "Call for Papers — Digital Culture and Education in the December 2026 IRP Issue",
-      "source": "UPenn CFP",
-      "sourceName": "UPenn CFP: Humanities Computing and the Internet",
-      "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/110738",
-      "type": "Journal CFP",
-      "deadlineType": "Submission",
-      "deadline": "2026-12-25",
-      "eventDate": "",
-      "location": "Damir Khismatullin, International Research Perspectives",
-      "status": "open",
-      "priority": "high",
-      "confidence": "high",
-      "publishMode": "auto",
-      "score": 66,
-      "fields": [
-        "AI",
-        "Digital Humanities / Design",
-        "Theory",
-        "Pedagogy",
-        "Publication"
-      ],
-      "excerpt": "International Research Perspectives: Theory, Practice and Innovation (ISSN 3144-623X) is accepting submissions for its regular December 2026 issue. For readers in the humanities and education, relevant topics include how digital tools change the way people interpret and teach texts, the use of digital archives in cultural research, and how educators asses...",
-      "fullDescription": "International Research Perspectives: Theory, Practice and Innovation (ISSN 3144-623X) is accepting submissions for its regular December 2026 issue. For readers in the humanities and education, relevant topics include how digital tools change the way people interpret and teach texts, the use of digital archives in cultural research, and how educators assess student learning in courses that use generative AI. The multidisciplinary journal is peer-reviewed, open access, and published in the United States by Infinity Academic Publishing, LLC.",
-      "relevance": "Automatically surfaced as a strong RCID fit across AI, Digital Humanities / Design, Theory, Pedagogy, Publication.",
-      "publish": true
-    },
-    {
-      "title": "Call for Manifestos | Untranslated Dreams: Uneven Manifestos",
-      "source": "UPenn CFP",
-      "sourceName": "UPenn CFP: Humanities Computing and the Internet",
-      "sourceUrl": "https://call-for-papers.sas.upenn.edu/node/110387",
-      "type": "CFP",
-      "deadlineType": "Submission",
-      "deadline": "2026-12-25",
-      "eventDate": "",
-      "location": "AI for ALL / ALL for AI: Cross-Disciplinary Partnerships in Arts, Humanities, and Engineering",
-      "status": "open",
-      "priority": "high",
-      "confidence": "high",
-      "publishMode": "auto",
-      "score": 54,
-      "fields": [
-        "AI",
-        "Digital Humanities / Design",
-        "Art / Media Practice"
-      ],
-      "excerpt": "Project Overview",
-      "fullDescription": "Project Overview",
-      "relevance": "Automatically surfaced as a strong RCID fit across AI, Digital Humanities / Design, Art / Media Practice.",
-      "publish": true
-    },
     {
       "title": "The Political Influencer: Practices, Mediation and Effects in Digital Spaces",
       "source": "CFPList",
@@ -203,7 +147,7 @@
       "sourceUrl": "https://www.cfplist.com/CFP/50937",
       "type": "Conference CFP",
       "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-25",
+      "deadline": "2026-12-26",
       "eventDate": "2027-01-18",
       "location": "Bangalore · Mount Carmel(Deemed to be University)",
       "status": "open",
@@ -228,7 +172,7 @@
       "sourceUrl": "https://www.cfplist.com/CFP/50366",
       "type": "Edited Collection",
       "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-25",
+      "deadline": "2026-12-26",
       "eventDate": "2027-02-10",
       "location": "N/A · N/A",
       "status": "open",
@@ -254,7 +198,7 @@
       "sourceUrl": "https://www.cfplist.com/CFP/50383",
       "type": "Conference CFP",
       "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-25",
+      "deadline": "2026-12-26",
       "eventDate": "2027-04-01",
       "location": "St. Louis, MO · College English Association (CEA)",
       "status": "open",
@@ -277,7 +221,7 @@
       "sourceUrl": "https://www.cfplist.com/CFP/50202",
       "type": "Conference CFP",
       "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-25",
+      "deadline": "2026-12-26",
       "eventDate": "2027-04-01",
       "location": "St. Louis, Missouri · College English Association",
       "status": "open",
@@ -300,7 +244,7 @@
       "sourceUrl": "https://www.cfplist.com/CFP/50201",
       "type": "Conference CFP",
       "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-25",
+      "deadline": "2026-12-26",
       "eventDate": "2027-04-01",
       "location": "St. Louis, MO · College English Association (CEA)",
       "status": "open",
@@ -323,7 +267,7 @@
       "sourceUrl": "https://www.cfplist.com/CFP/47101",
       "type": "Edited Collection",
       "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-25",
+      "deadline": "2026-12-26",
       "eventDate": "2027-03-31",
       "location": "· University of Madeira",
       "status": "open",
@@ -349,7 +293,7 @@
       "sourceUrl": "https://www.cfplist.com/CFP/49815",
       "type": "Conference CFP",
       "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-25",
+      "deadline": "2026-12-26",
       "eventDate": "2027-04-01",
       "location": "St. Louis, MO · College English Association/CEA",
       "status": "open",
@@ -366,38 +310,13 @@
       "publish": false
     },
     {
-      "title": "International Research Perspectives: Theory, Practice and Innovation — December 2026 journal issue",
-      "source": "CFPList",
-      "sourceName": "CFPList: Pedagogy",
-      "sourceUrl": "https://www.cfplist.com/CFP/50988",
-      "type": "Journal CFP",
-      "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-25",
-      "eventDate": "2026-12-30",
-      "location": "N/A (online journal issue) · Infinity Academic Publishing, LLC",
-      "status": "open",
-      "priority": "medium",
-      "confidence": "medium",
-      "publishMode": "auto",
-      "score": 20,
-      "fields": [
-        "Theory",
-        "Pedagogy",
-        "Publication"
-      ],
-      "excerpt": "International Research Perspectives: Theory, Practice and Innovation (ISSN 3144-623X) invites original research manuscripts for its December 2026 issue. The journal is published in Florida, USA, by Infinity Academic Publishing, LLC. We welcome research in education and",
-      "fullDescription": "International Research Perspectives: Theory, Practice and Innovation (ISSN 3144-623X) invites original research manuscripts for its December 2026 issue. The journal is published in Florida, USA, by Infinity Academic Publishing, LLC. We welcome research in education and",
-      "relevance": "Automatically surfaced as a possible RCID fit across Theory, Pedagogy, Publication.",
-      "publish": false
-    },
-    {
       "title": "Litera: Journal of Language, Literature and Culture Studies-Call for Papers Volume 37, Issues 1 & 2, 2027",
       "source": "CFPList",
       "sourceName": "CFPList: Communication Studies Search",
       "sourceUrl": "https://www.cfplist.com/CFP/49243",
       "type": "Journal CFP",
       "deadlineType": "ABSTRACT",
-      "deadline": "2026-12-25",
+      "deadline": "2026-12-26",
       "eventDate": "2027-06-01",
       "location": "CFPList",
       "status": "open",
@@ -4557,7 +4476,7 @@
     {
       "title": "Call for Papers: 'Forms, Limits and Future Directions of Storytelling in Migration Research'",
       "source": "UPenn CFP",
-      "sourceName": "UPenn CFP: Ethnicity and National Identity",
+      "sourceName": "UPenn CFP: Journals and Collections",
       "sourceUrl": "https://call-for-papers.sas.upenn.edu/cfp/2026/07/07/call-for-papers-forms-limits-and-future-directions-of-storytelling-in-migration",
       "type": "Journal CFP",
       "deadlineType": "Submission",
@@ -4840,6 +4759,30 @@
       "excerpt": "CALL FOR SUBMISSIONS — Mini Plays Review | March 2027 IssueTheme: THE ART OF DISAPPEARING Website: https://sites.google.com/view/the-mini-plays-magazine/submit Submission Email: miniplaysmag@gmail.com What does it mean to disappear? Is it an act of escape, a desperate attempt to be noticed, a refusal to exist, or simply the consequence of being forgotten?...",
       "fullDescription": "CALL FOR SUBMISSIONS — Mini Plays Review | March 2027 IssueTheme: THE ART OF DISAPPEARING Website: https://sites.google.com/view/the-mini-plays-magazine/submit Submission Email: miniplaysmag@gmail.com What does it mean to disappear? Is it an act of escape, a desperate attempt to be noticed, a refusal to exist, or simply the consequence of being forgotten? For its March 2027 issue, Mini Plays Review invites playwrights to explore the theme \"The Art of Disappearing\" through short plays, soliloquies, and monologues.",
       "relevance": "Automatically surfaced as a likely RCID fit across Art / Media Practice.",
+      "publish": true
+    },
+    {
+      "title": "AI and the Imagination — Call for Papers Withdrawn",
+      "source": "CFPList",
+      "sourceName": "CFPList: Pedagogy",
+      "sourceUrl": "https://www.cfplist.com/CFP/50475",
+      "type": "CFP",
+      "deadlineType": "ABSTRACT",
+      "deadline": "2027-03-05",
+      "eventDate": "2027-04-20",
+      "location": "Tulsa, OK · Oral Roberts University",
+      "status": "open",
+      "priority": "medium",
+      "confidence": "medium",
+      "publishMode": "auto",
+      "score": 34,
+      "fields": [
+        "AI",
+        "Pedagogy"
+      ],
+      "excerpt": "The public call for papers and presentations for AI and the Imagination has been withdrawn. Proposals and public registrations are closed.",
+      "fullDescription": "The public call for papers and presentations for AI and the Imagination has been withdrawn. Proposals and public registrations are closed.",
+      "relevance": "Automatically surfaced as a likely RCID fit across AI, Pedagogy.",
       "publish": true
     },
     {
